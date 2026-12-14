@@ -1,0 +1,6009 @@
+{
+  "world_trend": [
+    {
+      "year": 2000,
+      "u5mr": 76.7
+    },
+    {
+      "year": 2001,
+      "u5mr": 74.3
+    },
+    {
+      "year": 2002,
+      "u5mr": 71.3
+    },
+    {
+      "year": 2003,
+      "u5mr": 68.3
+    },
+    {
+      "year": 2004,
+      "u5mr": 65.8
+    },
+    {
+      "year": 2005,
+      "u5mr": 62.3
+    },
+    {
+      "year": 2006,
+      "u5mr": 59.6
+    },
+    {
+      "year": 2007,
+      "u5mr": 57.0
+    },
+    {
+      "year": 2008,
+      "u5mr": 54.7
+    },
+    {
+      "year": 2009,
+      "u5mr": 52.9
+    },
+    {
+      "year": 2010,
+      "u5mr": 50.6
+    },
+    {
+      "year": 2011,
+      "u5mr": 49.5
+    },
+    {
+      "year": 2012,
+      "u5mr": 46.7
+    },
+    {
+      "year": 2013,
+      "u5mr": 45.1
+    },
+    {
+      "year": 2014,
+      "u5mr": 43.9
+    },
+    {
+      "year": 2015,
+      "u5mr": 42.9
+    },
+    {
+      "year": 2016,
+      "u5mr": 41.7
+    },
+    {
+      "year": 2017,
+      "u5mr": 40.9
+    },
+    {
+      "year": 2018,
+      "u5mr": 40.0
+    },
+    {
+      "year": 2019,
+      "u5mr": 39.6
+    },
+    {
+      "year": 2020,
+      "u5mr": 39.2
+    },
+    {
+      "year": 2021,
+      "u5mr": 39.6
+    },
+    {
+      "year": 2022,
+      "u5mr": 40.0
+    },
+    {
+      "year": 2023,
+      "u5mr": 38.3
+    },
+    {
+      "year": 2024,
+      "u5mr": 37.4
+    }
+  ],
+  "world_pct_decline": -51.2,
+  "regions": [
+    {
+      "region": "East Asia & Pacific",
+      "iso3": "EAS",
+      "u5mr_2000": 39.6,
+      "u5mr_latest": 13.2,
+      "latest_year": 2024,
+      "pct_change": -66.7,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 39.6
+        },
+        {
+          "year": 2001,
+          "u5mr": 37.5
+        },
+        {
+          "year": 2002,
+          "u5mr": 35.5
+        },
+        {
+          "year": 2003,
+          "u5mr": 32.6
+        },
+        {
+          "year": 2004,
+          "u5mr": 31.5
+        },
+        {
+          "year": 2005,
+          "u5mr": 28.7
+        },
+        {
+          "year": 2006,
+          "u5mr": 27.0
+        },
+        {
+          "year": 2007,
+          "u5mr": 25.4
+        },
+        {
+          "year": 2008,
+          "u5mr": 24.9
+        },
+        {
+          "year": 2009,
+          "u5mr": 22.5
+        },
+        {
+          "year": 2010,
+          "u5mr": 21.4
+        },
+        {
+          "year": 2011,
+          "u5mr": 20.3
+        },
+        {
+          "year": 2012,
+          "u5mr": 19.1
+        },
+        {
+          "year": 2013,
+          "u5mr": 18.2
+        },
+        {
+          "year": 2014,
+          "u5mr": 17.2
+        },
+        {
+          "year": 2015,
+          "u5mr": 16.6
+        },
+        {
+          "year": 2016,
+          "u5mr": 15.7
+        },
+        {
+          "year": 2017,
+          "u5mr": 15.0
+        },
+        {
+          "year": 2018,
+          "u5mr": 14.8
+        },
+        {
+          "year": 2019,
+          "u5mr": 14.3
+        },
+        {
+          "year": 2020,
+          "u5mr": 14.4
+        },
+        {
+          "year": 2021,
+          "u5mr": 14.2
+        },
+        {
+          "year": 2022,
+          "u5mr": 14.0
+        },
+        {
+          "year": 2023,
+          "u5mr": 13.7
+        },
+        {
+          "year": 2024,
+          "u5mr": 13.2
+        }
+      ]
+    },
+    {
+      "region": "Europe & Central Asia",
+      "iso3": "ECS",
+      "u5mr_2000": 20.9,
+      "u5mr_latest": 7.8,
+      "latest_year": 2024,
+      "pct_change": -62.7,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 20.9
+        },
+        {
+          "year": 2001,
+          "u5mr": 19.7
+        },
+        {
+          "year": 2002,
+          "u5mr": 18.5
+        },
+        {
+          "year": 2003,
+          "u5mr": 17.4
+        },
+        {
+          "year": 2004,
+          "u5mr": 16.4
+        },
+        {
+          "year": 2005,
+          "u5mr": 15.5
+        },
+        {
+          "year": 2006,
+          "u5mr": 14.6
+        },
+        {
+          "year": 2007,
+          "u5mr": 13.8
+        },
+        {
+          "year": 2008,
+          "u5mr": 13.0
+        },
+        {
+          "year": 2009,
+          "u5mr": 12.3
+        },
+        {
+          "year": 2010,
+          "u5mr": 11.7
+        },
+        {
+          "year": 2011,
+          "u5mr": 11.2
+        },
+        {
+          "year": 2012,
+          "u5mr": 10.8
+        },
+        {
+          "year": 2013,
+          "u5mr": 10.4
+        },
+        {
+          "year": 2014,
+          "u5mr": 10.0
+        },
+        {
+          "year": 2015,
+          "u5mr": 9.6
+        },
+        {
+          "year": 2016,
+          "u5mr": 9.2
+        },
+        {
+          "year": 2017,
+          "u5mr": 8.8
+        },
+        {
+          "year": 2018,
+          "u5mr": 8.6
+        },
+        {
+          "year": 2019,
+          "u5mr": 8.5
+        },
+        {
+          "year": 2020,
+          "u5mr": 8.3
+        },
+        {
+          "year": 2021,
+          "u5mr": 8.1
+        },
+        {
+          "year": 2022,
+          "u5mr": 8.0
+        },
+        {
+          "year": 2023,
+          "u5mr": 8.4
+        },
+        {
+          "year": 2024,
+          "u5mr": 7.8
+        }
+      ]
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "iso3": "LCN",
+      "u5mr_2000": 32.7,
+      "u5mr_latest": 15.4,
+      "latest_year": 2024,
+      "pct_change": -52.9,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 32.7
+        },
+        {
+          "year": 2001,
+          "u5mr": 31.0
+        },
+        {
+          "year": 2002,
+          "u5mr": 29.5
+        },
+        {
+          "year": 2003,
+          "u5mr": 28.1
+        },
+        {
+          "year": 2004,
+          "u5mr": 26.8
+        },
+        {
+          "year": 2005,
+          "u5mr": 25.6
+        },
+        {
+          "year": 2006,
+          "u5mr": 24.6
+        },
+        {
+          "year": 2007,
+          "u5mr": 23.6
+        },
+        {
+          "year": 2008,
+          "u5mr": 22.7
+        },
+        {
+          "year": 2009,
+          "u5mr": 21.8
+        },
+        {
+          "year": 2010,
+          "u5mr": 22.7
+        },
+        {
+          "year": 2011,
+          "u5mr": 20.4
+        },
+        {
+          "year": 2012,
+          "u5mr": 19.8
+        },
+        {
+          "year": 2013,
+          "u5mr": 19.2
+        },
+        {
+          "year": 2014,
+          "u5mr": 18.7
+        },
+        {
+          "year": 2015,
+          "u5mr": 18.3
+        },
+        {
+          "year": 2016,
+          "u5mr": 18.5
+        },
+        {
+          "year": 2017,
+          "u5mr": 17.8
+        },
+        {
+          "year": 2018,
+          "u5mr": 17.4
+        },
+        {
+          "year": 2019,
+          "u5mr": 17.0
+        },
+        {
+          "year": 2020,
+          "u5mr": 16.7
+        },
+        {
+          "year": 2021,
+          "u5mr": 16.4
+        },
+        {
+          "year": 2022,
+          "u5mr": 16.0
+        },
+        {
+          "year": 2023,
+          "u5mr": 15.7
+        },
+        {
+          "year": 2024,
+          "u5mr": 15.4
+        }
+      ]
+    },
+    {
+      "region": "Middle East & North Africa",
+      "iso3": "MEA",
+      "u5mr_2000": 75.0,
+      "u5mr_latest": 36.4,
+      "latest_year": 2024,
+      "pct_change": -51.5,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 75.0
+        },
+        {
+          "year": 2001,
+          "u5mr": 72.4
+        },
+        {
+          "year": 2002,
+          "u5mr": 69.9
+        },
+        {
+          "year": 2003,
+          "u5mr": 67.7
+        },
+        {
+          "year": 2004,
+          "u5mr": 65.4
+        },
+        {
+          "year": 2005,
+          "u5mr": 63.2
+        },
+        {
+          "year": 2006,
+          "u5mr": 61.3
+        },
+        {
+          "year": 2007,
+          "u5mr": 59.4
+        },
+        {
+          "year": 2008,
+          "u5mr": 57.6
+        },
+        {
+          "year": 2009,
+          "u5mr": 55.9
+        },
+        {
+          "year": 2010,
+          "u5mr": 54.2
+        },
+        {
+          "year": 2011,
+          "u5mr": 52.5
+        },
+        {
+          "year": 2012,
+          "u5mr": 51.1
+        },
+        {
+          "year": 2013,
+          "u5mr": 49.4
+        },
+        {
+          "year": 2014,
+          "u5mr": 47.6
+        },
+        {
+          "year": 2015,
+          "u5mr": 46.2
+        },
+        {
+          "year": 2016,
+          "u5mr": 44.6
+        },
+        {
+          "year": 2017,
+          "u5mr": 43.5
+        },
+        {
+          "year": 2018,
+          "u5mr": 42.7
+        },
+        {
+          "year": 2019,
+          "u5mr": 41.9
+        },
+        {
+          "year": 2020,
+          "u5mr": 40.8
+        },
+        {
+          "year": 2021,
+          "u5mr": 39.8
+        },
+        {
+          "year": 2022,
+          "u5mr": 38.7
+        },
+        {
+          "year": 2023,
+          "u5mr": 37.8
+        },
+        {
+          "year": 2024,
+          "u5mr": 36.4
+        }
+      ]
+    },
+    {
+      "region": "North America",
+      "iso3": "NAC",
+      "u5mr_2000": 8.3,
+      "u5mr_latest": 6.4,
+      "latest_year": 2024,
+      "pct_change": -22.9,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 8.3
+        },
+        {
+          "year": 2001,
+          "u5mr": 8.2
+        },
+        {
+          "year": 2002,
+          "u5mr": 8.1
+        },
+        {
+          "year": 2003,
+          "u5mr": 8.0
+        },
+        {
+          "year": 2004,
+          "u5mr": 7.9
+        },
+        {
+          "year": 2005,
+          "u5mr": 7.8
+        },
+        {
+          "year": 2006,
+          "u5mr": 7.7
+        },
+        {
+          "year": 2007,
+          "u5mr": 7.6
+        },
+        {
+          "year": 2008,
+          "u5mr": 7.5
+        },
+        {
+          "year": 2009,
+          "u5mr": 7.3
+        },
+        {
+          "year": 2010,
+          "u5mr": 7.2
+        },
+        {
+          "year": 2011,
+          "u5mr": 7.0
+        },
+        {
+          "year": 2012,
+          "u5mr": 6.9
+        },
+        {
+          "year": 2013,
+          "u5mr": 6.8
+        },
+        {
+          "year": 2014,
+          "u5mr": 6.7
+        },
+        {
+          "year": 2015,
+          "u5mr": 6.6
+        },
+        {
+          "year": 2016,
+          "u5mr": 6.6
+        },
+        {
+          "year": 2017,
+          "u5mr": 6.5
+        },
+        {
+          "year": 2018,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2019,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2020,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2021,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2022,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2023,
+          "u5mr": 6.4
+        },
+        {
+          "year": 2024,
+          "u5mr": 6.4
+        }
+      ]
+    },
+    {
+      "region": "South Asia",
+      "iso3": "SAS",
+      "u5mr_2000": 90.0,
+      "u5mr_latest": 26.8,
+      "latest_year": 2024,
+      "pct_change": -70.2,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 90.0
+        },
+        {
+          "year": 2001,
+          "u5mr": 86.1
+        },
+        {
+          "year": 2002,
+          "u5mr": 82.4
+        },
+        {
+          "year": 2003,
+          "u5mr": 78.9
+        },
+        {
+          "year": 2004,
+          "u5mr": 75.6
+        },
+        {
+          "year": 2005,
+          "u5mr": 72.0
+        },
+        {
+          "year": 2006,
+          "u5mr": 68.7
+        },
+        {
+          "year": 2007,
+          "u5mr": 65.5
+        },
+        {
+          "year": 2008,
+          "u5mr": 62.4
+        },
+        {
+          "year": 2009,
+          "u5mr": 59.4
+        },
+        {
+          "year": 2010,
+          "u5mr": 56.3
+        },
+        {
+          "year": 2011,
+          "u5mr": 53.4
+        },
+        {
+          "year": 2012,
+          "u5mr": 50.5
+        },
+        {
+          "year": 2013,
+          "u5mr": 47.7
+        },
+        {
+          "year": 2014,
+          "u5mr": 45.1
+        },
+        {
+          "year": 2015,
+          "u5mr": 42.6
+        },
+        {
+          "year": 2016,
+          "u5mr": 40.3
+        },
+        {
+          "year": 2017,
+          "u5mr": 38.1
+        },
+        {
+          "year": 2018,
+          "u5mr": 36.0
+        },
+        {
+          "year": 2019,
+          "u5mr": 34.1
+        },
+        {
+          "year": 2020,
+          "u5mr": 32.4
+        },
+        {
+          "year": 2021,
+          "u5mr": 30.8
+        },
+        {
+          "year": 2022,
+          "u5mr": 29.3
+        },
+        {
+          "year": 2023,
+          "u5mr": 28.0
+        },
+        {
+          "year": 2024,
+          "u5mr": 26.8
+        }
+      ]
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "iso3": "SSF",
+      "u5mr_2000": 150.4,
+      "u5mr_latest": 71.2,
+      "latest_year": 2024,
+      "pct_change": -52.7,
+      "trend": [
+        {
+          "year": 2000,
+          "u5mr": 150.4
+        },
+        {
+          "year": 2001,
+          "u5mr": 146.3
+        },
+        {
+          "year": 2002,
+          "u5mr": 138.9
+        },
+        {
+          "year": 2003,
+          "u5mr": 133.0
+        },
+        {
+          "year": 2004,
+          "u5mr": 127.7
+        },
+        {
+          "year": 2005,
+          "u5mr": 119.8
+        },
+        {
+          "year": 2006,
+          "u5mr": 114.0
+        },
+        {
+          "year": 2007,
+          "u5mr": 109.1
+        },
+        {
+          "year": 2008,
+          "u5mr": 104.5
+        },
+        {
+          "year": 2009,
+          "u5mr": 102.8
+        },
+        {
+          "year": 2010,
+          "u5mr": 97.2
+        },
+        {
+          "year": 2011,
+          "u5mr": 97.1
+        },
+        {
+          "year": 2012,
+          "u5mr": 90.7
+        },
+        {
+          "year": 2013,
+          "u5mr": 87.6
+        },
+        {
+          "year": 2014,
+          "u5mr": 86.8
+        },
+        {
+          "year": 2015,
+          "u5mr": 85.0
+        },
+        {
+          "year": 2016,
+          "u5mr": 83.4
+        },
+        {
+          "year": 2017,
+          "u5mr": 82.5
+        },
+        {
+          "year": 2018,
+          "u5mr": 79.0
+        },
+        {
+          "year": 2019,
+          "u5mr": 78.0
+        },
+        {
+          "year": 2020,
+          "u5mr": 75.9
+        },
+        {
+          "year": 2021,
+          "u5mr": 77.1
+        },
+        {
+          "year": 2022,
+          "u5mr": 78.3
+        },
+        {
+          "year": 2023,
+          "u5mr": 73.2
+        },
+        {
+          "year": 2024,
+          "u5mr": 71.2
+        }
+      ]
+    }
+  ],
+  "projections": [
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "u5mr_2015": 71.9,
+      "u5mr_latest": 53.0,
+      "latest_year": 2024,
+      "arr_pct": 3.33,
+      "projected_2030": 43.2,
+      "u5_deaths": 77768.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Angola",
+      "iso3": "AGO",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 61.8,
+      "u5mr_latest": 49.0,
+      "latest_year": 2024,
+      "arr_pct": 2.55,
+      "projected_2030": 42.0,
+      "u5_deaths": 67003.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Albania",
+      "iso3": "ALB",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 9.6,
+      "u5mr_latest": 9.2,
+      "latest_year": 2024,
+      "arr_pct": 0.47,
+      "projected_2030": 8.9,
+      "u5_deaths": 264.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Andorra",
+      "iso3": "AND",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.5,
+      "u5mr_latest": 2.5,
+      "latest_year": 2024,
+      "arr_pct": 3.67,
+      "projected_2030": 2.0,
+      "u5_deaths": 1.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso3": "ARE",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 7.6,
+      "u5mr_latest": 4.8,
+      "latest_year": 2024,
+      "arr_pct": 4.98,
+      "projected_2030": 3.5,
+      "u5_deaths": 498.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Argentina",
+      "iso3": "ARG",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 11.7,
+      "u5mr_latest": 9.5,
+      "latest_year": 2024,
+      "arr_pct": 2.29,
+      "projected_2030": 8.3,
+      "u5_deaths": 4839.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Armenia",
+      "iso3": "ARM",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 14.7,
+      "u5mr_latest": 9.6,
+      "latest_year": 2024,
+      "arr_pct": 4.62,
+      "projected_2030": 7.2,
+      "u5_deaths": 339.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "iso3": "ATG",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 11.0,
+      "u5mr_latest": 9.1,
+      "latest_year": 2024,
+      "arr_pct": 2.08,
+      "projected_2030": 8.0,
+      "u5_deaths": 10.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Australia",
+      "iso3": "AUS",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 3.9,
+      "u5mr_latest": 3.6,
+      "latest_year": 2024,
+      "arr_pct": 0.89,
+      "projected_2030": 3.4,
+      "u5_deaths": 1097.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Austria",
+      "iso3": "AUT",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.7,
+      "u5mr_latest": 3.3,
+      "latest_year": 2024,
+      "arr_pct": 1.26,
+      "projected_2030": 3.1,
+      "u5_deaths": 258.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Azerbaijan",
+      "iso3": "AZE",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 27.9,
+      "u5mr_latest": 17.9,
+      "latest_year": 2024,
+      "arr_pct": 4.81,
+      "projected_2030": 13.3,
+      "u5_deaths": 2272.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Burundi",
+      "iso3": "BDI",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 66.9,
+      "u5mr_latest": 47.1,
+      "latest_year": 2024,
+      "arr_pct": 3.82,
+      "projected_2030": 37.3,
+      "u5_deaths": 21573.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Belgium",
+      "iso3": "BEL",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.1,
+      "u5mr_latest": 3.7,
+      "latest_year": 2024,
+      "arr_pct": 1.13,
+      "projected_2030": 3.5,
+      "u5_deaths": 385.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Benin",
+      "iso3": "BEN",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 96.1,
+      "u5mr_latest": 74.7,
+      "latest_year": 2024,
+      "arr_pct": 2.76,
+      "projected_2030": 63.2,
+      "u5_deaths": 35304.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Burkina Faso",
+      "iso3": "BFA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 100.8,
+      "u5mr_latest": 74.9,
+      "latest_year": 2024,
+      "arr_pct": 3.25,
+      "projected_2030": 61.4,
+      "u5_deaths": 54009.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Bangladesh",
+      "iso3": "BGD",
+      "region": "South Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 38.5,
+      "u5mr_latest": 30.5,
+      "latest_year": 2024,
+      "arr_pct": 2.55,
+      "projected_2030": 26.1,
+      "u5_deaths": 105414.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Bulgaria",
+      "iso3": "BGR",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 8.2,
+      "u5mr_latest": 5.7,
+      "latest_year": 2024,
+      "arr_pct": 3.96,
+      "projected_2030": 4.5,
+      "u5_deaths": 354.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Bahrain",
+      "iso3": "BHR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 7.7,
+      "u5mr_latest": 8.8,
+      "latest_year": 2024,
+      "arr_pct": -1.49,
+      "projected_2030": 9.6,
+      "u5_deaths": 171.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Bahamas, The",
+      "iso3": "BHS",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 14.0,
+      "u5mr_latest": 12.4,
+      "latest_year": 2024,
+      "arr_pct": 1.34,
+      "projected_2030": 11.4,
+      "u5_deaths": 54.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "iso3": "BIH",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 6.7,
+      "u5mr_latest": 6.9,
+      "latest_year": 2024,
+      "arr_pct": -0.33,
+      "projected_2030": 7.0,
+      "u5_deaths": 172.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 4.1,
+      "u5mr_latest": 2.3,
+      "latest_year": 2024,
+      "arr_pct": 6.22,
+      "projected_2030": 1.6,
+      "u5_deaths": 157.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Belize",
+      "iso3": "BLZ",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 15.6,
+      "u5mr_latest": 12.7,
+      "latest_year": 2024,
+      "arr_pct": 2.26,
+      "projected_2030": 11.1,
+      "u5_deaths": 94.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "region": "Latin America & Caribbean",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 26.7,
+      "u5mr_latest": 15.7,
+      "latest_year": 2024,
+      "arr_pct": 5.73,
+      "projected_2030": 11.0,
+      "u5_deaths": 4080.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Brazil",
+      "iso3": "BRA",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 16.0,
+      "u5mr_latest": 14.2,
+      "latest_year": 2024,
+      "arr_pct": 1.32,
+      "projected_2030": 13.1,
+      "u5_deaths": 36892.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Barbados",
+      "iso3": "BRB",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 12.8,
+      "u5mr_latest": 9.8,
+      "latest_year": 2024,
+      "arr_pct": 2.92,
+      "projected_2030": 8.2,
+      "u5_deaths": 31.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Brunei Darussalam",
+      "iso3": "BRN",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 10.7,
+      "u5mr_latest": 9.9,
+      "latest_year": 2024,
+      "arr_pct": 0.86,
+      "projected_2030": 9.4,
+      "u5_deaths": 62.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Bhutan",
+      "iso3": "BTN",
+      "region": "South Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 29.2,
+      "u5mr_latest": 17.2,
+      "latest_year": 2024,
+      "arr_pct": 5.71,
+      "projected_2030": 12.1,
+      "u5_deaths": 170.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Botswana",
+      "iso3": "BWA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 46.7,
+      "u5mr_latest": 33.3,
+      "latest_year": 2024,
+      "arr_pct": 3.69,
+      "projected_2030": 26.6,
+      "u5_deaths": 2032.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 113.7,
+      "u5mr_latest": 89.7,
+      "latest_year": 2024,
+      "arr_pct": 2.6,
+      "projected_2030": 76.6,
+      "u5_deaths": 20555.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Canada",
+      "iso3": "CAN",
+      "region": "North America",
+      "income_level": "High income",
+      "u5mr_2015": 5.3,
+      "u5mr_latest": 5.4,
+      "latest_year": 2024,
+      "arr_pct": -0.21,
+      "projected_2030": 5.5,
+      "u5_deaths": 1949.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Switzerland",
+      "iso3": "CHE",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.3,
+      "u5mr_latest": 3.9,
+      "latest_year": 2024,
+      "arr_pct": 1.08,
+      "projected_2030": 3.7,
+      "u5_deaths": 323.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Chile",
+      "iso3": "CHL",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 7.9,
+      "u5mr_latest": 6.8,
+      "latest_year": 2024,
+      "arr_pct": 1.65,
+      "projected_2030": 6.2,
+      "u5_deaths": 1189.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 10.7,
+      "u5mr_latest": 5.7,
+      "latest_year": 2024,
+      "arr_pct": 6.76,
+      "projected_2030": 3.7,
+      "u5_deaths": 53968.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Cote d'Ivoire",
+      "iso3": "CIV",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 85.5,
+      "u5mr_latest": 64.5,
+      "latest_year": 2024,
+      "arr_pct": 3.08,
+      "projected_2030": 53.5,
+      "u5_deaths": 63784.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Cameroon",
+      "iso3": "CMR",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 88.5,
+      "u5mr_latest": 64.8,
+      "latest_year": 2024,
+      "arr_pct": 3.4,
+      "projected_2030": 52.6,
+      "u5_deaths": 61508.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Congo, Dem. Rep.",
+      "iso3": "COD",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 91.9,
+      "u5mr_latest": 89.7,
+      "latest_year": 2024,
+      "arr_pct": 0.27,
+      "projected_2030": 88.3,
+      "u5_deaths": 385039.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Congo, Rep.",
+      "iso3": "COG",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 52.7,
+      "u5mr_latest": 39.1,
+      "latest_year": 2024,
+      "arr_pct": 3.26,
+      "projected_2030": 32.0,
+      "u5_deaths": 7367.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Colombia",
+      "iso3": "COL",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 15.5,
+      "u5mr_latest": 11.5,
+      "latest_year": 2024,
+      "arr_pct": 3.26,
+      "projected_2030": 9.4,
+      "u5_deaths": 8107.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Comoros",
+      "iso3": "COM",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 48.9,
+      "u5mr_latest": 39.0,
+      "latest_year": 2024,
+      "arr_pct": 2.48,
+      "projected_2030": 33.5,
+      "u5_deaths": 945.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Cabo Verde",
+      "iso3": "CPV",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 19.2,
+      "u5mr_latest": 11.1,
+      "latest_year": 2024,
+      "arr_pct": 5.91,
+      "projected_2030": 7.7,
+      "u5_deaths": 72.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Costa Rica",
+      "iso3": "CRI",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 9.0,
+      "u5mr_latest": 10.4,
+      "latest_year": 2024,
+      "arr_pct": -1.62,
+      "projected_2030": 11.5,
+      "u5_deaths": 541.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Cuba",
+      "iso3": "CUB",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 6.1,
+      "u5mr_latest": 8.6,
+      "latest_year": 2024,
+      "arr_pct": -3.89,
+      "projected_2030": 10.8,
+      "u5_deaths": 823.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Cyprus",
+      "iso3": "CYP",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.5,
+      "u5mr_latest": 5.0,
+      "latest_year": 2024,
+      "arr_pct": -8.01,
+      "projected_2030": 7.9,
+      "u5_deaths": 72.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Czechia",
+      "iso3": "CZE",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.2,
+      "u5mr_latest": 2.6,
+      "latest_year": 2024,
+      "arr_pct": 2.28,
+      "projected_2030": 2.3,
+      "u5_deaths": 243.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Germany",
+      "iso3": "DEU",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.9,
+      "u5mr_latest": 3.7,
+      "latest_year": 2024,
+      "arr_pct": 0.58,
+      "projected_2030": 3.6,
+      "u5_deaths": 2691.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Djibouti",
+      "iso3": "DJI",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 65.2,
+      "u5mr_latest": 48.9,
+      "latest_year": 2024,
+      "arr_pct": 3.15,
+      "projected_2030": 40.4,
+      "u5_deaths": 1173.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Dominica",
+      "iso3": "DMA",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 29.2,
+      "u5mr_latest": 35.7,
+      "latest_year": 2024,
+      "arr_pct": -2.26,
+      "projected_2030": 40.8,
+      "u5_deaths": 26.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Denmark",
+      "iso3": "DNK",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.1,
+      "u5mr_latest": 4.0,
+      "latest_year": 2024,
+      "arr_pct": 0.27,
+      "projected_2030": 3.9,
+      "u5_deaths": 231.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Dominican Republic",
+      "iso3": "DOM",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 34.9,
+      "u5mr_latest": 30.6,
+      "latest_year": 2024,
+      "arr_pct": 1.45,
+      "projected_2030": 28.0,
+      "u5_deaths": 6181.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Algeria",
+      "iso3": "DZA",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 24.9,
+      "u5mr_latest": 21.6,
+      "latest_year": 2024,
+      "arr_pct": 1.57,
+      "projected_2030": 19.6,
+      "u5_deaths": 19422.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 15.3,
+      "u5mr_latest": 12.9,
+      "latest_year": 2024,
+      "arr_pct": 1.88,
+      "projected_2030": 11.5,
+      "u5_deaths": 3489.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Egypt, Arab Rep.",
+      "iso3": "EGY",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 26.5,
+      "u5mr_latest": 22.4,
+      "latest_year": 2024,
+      "arr_pct": 1.85,
+      "projected_2030": 20.0,
+      "u5_deaths": 53943.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Eritrea",
+      "iso3": "ERI",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 46.4,
+      "u5mr_latest": 34.3,
+      "latest_year": 2024,
+      "arr_pct": 3.3,
+      "projected_2030": 28.0,
+      "u5_deaths": 3392.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Spain",
+      "iso3": "ESP",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.3,
+      "u5mr_latest": 3.2,
+      "latest_year": 2024,
+      "arr_pct": 0.34,
+      "projected_2030": 3.1,
+      "u5_deaths": 1073.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Estonia",
+      "iso3": "EST",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.2,
+      "u5mr_latest": 2.0,
+      "latest_year": 2024,
+      "arr_pct": 5.09,
+      "projected_2030": 1.5,
+      "u5_deaths": 23.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Ethiopia",
+      "iso3": "ETH",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 64.4,
+      "u5mr_latest": 44.5,
+      "latest_year": 2024,
+      "arr_pct": 4.02,
+      "projected_2030": 34.8,
+      "u5_deaths": 181228.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Finland",
+      "iso3": "FIN",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.5,
+      "u5mr_latest": 2.4,
+      "latest_year": 2024,
+      "arr_pct": 0.45,
+      "projected_2030": 2.3,
+      "u5_deaths": 104.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Fiji",
+      "iso3": "FJI",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 20.9,
+      "u5mr_latest": 29.1,
+      "latest_year": 2024,
+      "arr_pct": -3.75,
+      "projected_2030": 36.3,
+      "u5_deaths": 485.0,
+      "status": "Off track"
+    },
+    {
+      "country": "France",
+      "iso3": "FRA",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.2,
+      "u5mr_latest": 4.3,
+      "latest_year": 2024,
+      "arr_pct": -0.26,
+      "projected_2030": 4.4,
+      "u5_deaths": 2815.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Micronesia, Fed. Sts.",
+      "iso3": "FSM",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 29.8,
+      "u5mr_latest": 22.4,
+      "latest_year": 2024,
+      "arr_pct": 3.12,
+      "projected_2030": 18.5,
+      "u5_deaths": 56.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Gabon",
+      "iso3": "GAB",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 44.4,
+      "u5mr_latest": 32.6,
+      "latest_year": 2024,
+      "arr_pct": 3.37,
+      "projected_2030": 26.5,
+      "u5_deaths": 2235.0,
+      "status": "Off track"
+    },
+    {
+      "country": "United Kingdom",
+      "iso3": "GBR",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.5,
+      "u5mr_latest": 4.7,
+      "latest_year": 2024,
+      "arr_pct": -0.48,
+      "projected_2030": 4.8,
+      "u5_deaths": 3213.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Georgia",
+      "iso3": "GEO",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 10.6,
+      "u5mr_latest": 8.6,
+      "latest_year": 2024,
+      "arr_pct": 2.3,
+      "projected_2030": 7.5,
+      "u5_deaths": 377.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Ghana",
+      "iso3": "GHA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 52.5,
+      "u5mr_latest": 35.9,
+      "latest_year": 2024,
+      "arr_pct": 4.14,
+      "projected_2030": 27.9,
+      "u5_deaths": 31720.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Guinea",
+      "iso3": "GIN",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 113.7,
+      "u5mr_latest": 92.1,
+      "latest_year": 2024,
+      "arr_pct": 2.31,
+      "projected_2030": 80.0,
+      "u5_deaths": 44394.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Gambia, The",
+      "iso3": "GMB",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 58.9,
+      "u5mr_latest": 42.4,
+      "latest_year": 2024,
+      "arr_pct": 3.59,
+      "projected_2030": 34.1,
+      "u5_deaths": 3451.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 91.6,
+      "u5mr_latest": 67.3,
+      "latest_year": 2024,
+      "arr_pct": 3.37,
+      "projected_2030": 54.8,
+      "u5_deaths": 4312.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 92.1,
+      "u5mr_latest": 68.0,
+      "latest_year": 2024,
+      "arr_pct": 3.31,
+      "projected_2030": 55.5,
+      "u5_deaths": 3727.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Greece",
+      "iso3": "GRC",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.3,
+      "u5mr_latest": 3.8,
+      "latest_year": 2024,
+      "arr_pct": 1.36,
+      "projected_2030": 3.5,
+      "u5_deaths": 282.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Grenada",
+      "iso3": "GRD",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 17.5,
+      "u5mr_latest": 18.0,
+      "latest_year": 2024,
+      "arr_pct": -0.31,
+      "projected_2030": 18.3,
+      "u5_deaths": 24.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Guatemala",
+      "iso3": "GTM",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 28.1,
+      "u5mr_latest": 20.5,
+      "latest_year": 2024,
+      "arr_pct": 3.44,
+      "projected_2030": 16.6,
+      "u5_deaths": 7745.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Guyana",
+      "iso3": "GUY",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 33.3,
+      "u5mr_latest": 25.2,
+      "latest_year": 2024,
+      "arr_pct": 3.05,
+      "projected_2030": 20.9,
+      "u5_deaths": 419.0,
+      "status": "On track"
+    },
+    {
+      "country": "Honduras",
+      "iso3": "HND",
+      "region": "Latin America & Caribbean",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 20.3,
+      "u5mr_latest": 15.0,
+      "latest_year": 2024,
+      "arr_pct": 3.31,
+      "projected_2030": 12.3,
+      "u5_deaths": 3489.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Croatia",
+      "iso3": "HRV",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.9,
+      "u5mr_latest": 5.6,
+      "latest_year": 2024,
+      "arr_pct": -1.49,
+      "projected_2030": 6.1,
+      "u5_deaths": 181.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Haiti",
+      "iso3": "HTI",
+      "region": "Latin America & Caribbean",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 69.1,
+      "u5mr_latest": 52.8,
+      "latest_year": 2024,
+      "arr_pct": 2.95,
+      "projected_2030": 44.1,
+      "u5_deaths": 13583.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Hungary",
+      "iso3": "HUN",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 5.1,
+      "u5mr_latest": 3.7,
+      "latest_year": 2024,
+      "arr_pct": 3.5,
+      "projected_2030": 3.0,
+      "u5_deaths": 319.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 26.1,
+      "u5mr_latest": 17.7,
+      "latest_year": 2024,
+      "arr_pct": 4.22,
+      "projected_2030": 13.7,
+      "u5_deaths": 79142.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "India",
+      "iso3": "IND",
+      "region": "South Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 43.7,
+      "u5mr_latest": 26.6,
+      "latest_year": 2024,
+      "arr_pct": 5.37,
+      "projected_2030": 19.1,
+      "u5_deaths": 615030.0,
+      "status": "On track"
+    },
+    {
+      "country": "Ireland",
+      "iso3": "IRL",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.7,
+      "u5mr_latest": 3.9,
+      "latest_year": 2024,
+      "arr_pct": -0.59,
+      "projected_2030": 4.0,
+      "u5_deaths": 206.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Iran, Islamic Rep.",
+      "iso3": "IRN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 15.5,
+      "u5mr_latest": 11.3,
+      "latest_year": 2024,
+      "arr_pct": 3.45,
+      "projected_2030": 9.2,
+      "u5_deaths": 13192.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Iraq",
+      "iso3": "IRQ",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 29.3,
+      "u5mr_latest": 21.8,
+      "latest_year": 2024,
+      "arr_pct": 3.23,
+      "projected_2030": 17.9,
+      "u5_deaths": 25396.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Iceland",
+      "iso3": "ISL",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.6,
+      "u5mr_latest": 2.8,
+      "latest_year": 2024,
+      "arr_pct": -0.83,
+      "projected_2030": 2.9,
+      "u5_deaths": 12.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Israel",
+      "iso3": "ISR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 3.9,
+      "u5mr_latest": 3.3,
+      "latest_year": 2024,
+      "arr_pct": 1.84,
+      "projected_2030": 3.0,
+      "u5_deaths": 576.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Italy",
+      "iso3": "ITA",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.5,
+      "u5mr_latest": 2.7,
+      "latest_year": 2024,
+      "arr_pct": 2.84,
+      "projected_2030": 2.3,
+      "u5_deaths": 1047.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Jamaica",
+      "iso3": "JAM",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 18.7,
+      "u5mr_latest": 17.8,
+      "latest_year": 2024,
+      "arr_pct": 0.55,
+      "projected_2030": 17.2,
+      "u5_deaths": 583.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Jordan",
+      "iso3": "JOR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 16.5,
+      "u5mr_latest": 12.9,
+      "latest_year": 2024,
+      "arr_pct": 2.7,
+      "projected_2030": 10.9,
+      "u5_deaths": 3048.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Japan",
+      "iso3": "JPN",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 2.8,
+      "u5mr_latest": 2.4,
+      "latest_year": 2024,
+      "arr_pct": 1.7,
+      "projected_2030": 2.2,
+      "u5_deaths": 1863.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Kazakhstan",
+      "iso3": "KAZ",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 11.9,
+      "u5mr_latest": 9.4,
+      "latest_year": 2024,
+      "arr_pct": 2.59,
+      "projected_2030": 8.0,
+      "u5_deaths": 3876.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Kenya",
+      "iso3": "KEN",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 46.8,
+      "u5mr_latest": 38.8,
+      "latest_year": 2024,
+      "arr_pct": 2.06,
+      "projected_2030": 34.2,
+      "u5_deaths": 58200.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Kyrgyz Republic",
+      "iso3": "KGZ",
+      "region": "Europe & Central Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 22.3,
+      "u5mr_latest": 16.8,
+      "latest_year": 2024,
+      "arr_pct": 3.1,
+      "projected_2030": 13.9,
+      "u5_deaths": 2532.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Cambodia",
+      "iso3": "KHM",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 29.6,
+      "u5mr_latest": 18.4,
+      "latest_year": 2024,
+      "arr_pct": 5.15,
+      "projected_2030": 13.4,
+      "u5_deaths": 6629.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Kiribati",
+      "iso3": "KIR",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 58.6,
+      "u5mr_latest": 53.1,
+      "latest_year": 2024,
+      "arr_pct": 1.09,
+      "projected_2030": 49.7,
+      "u5_deaths": 181.0,
+      "status": "Off track"
+    },
+    {
+      "country": "St. Kitts and Nevis",
+      "iso3": "KNA",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 19.4,
+      "u5mr_latest": 15.9,
+      "latest_year": 2024,
+      "arr_pct": 2.19,
+      "projected_2030": 13.9,
+      "u5_deaths": 9.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Korea, Rep.",
+      "iso3": "KOR",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 3.5,
+      "u5mr_latest": 2.8,
+      "latest_year": 2024,
+      "arr_pct": 2.45,
+      "projected_2030": 2.4,
+      "u5_deaths": 679.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Kuwait",
+      "iso3": "KWT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 9.1,
+      "u5mr_latest": 8.1,
+      "latest_year": 2024,
+      "arr_pct": 1.29,
+      "projected_2030": 7.5,
+      "u5_deaths": 395.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Lao PDR",
+      "iso3": "LAO",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 44.4,
+      "u5mr_latest": 29.4,
+      "latest_year": 2024,
+      "arr_pct": 4.48,
+      "projected_2030": 22.3,
+      "u5_deaths": 4762.0,
+      "status": "On track"
+    },
+    {
+      "country": "Lebanon",
+      "iso3": "LBN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 12.9,
+      "u5mr_latest": 17.6,
+      "latest_year": 2024,
+      "arr_pct": -3.51,
+      "projected_2030": 21.7,
+      "u5_deaths": 1639.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Liberia",
+      "iso3": "LBR",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 93.2,
+      "u5mr_latest": 86.4,
+      "latest_year": 2024,
+      "arr_pct": 0.84,
+      "projected_2030": 82.1,
+      "u5_deaths": 14534.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Libya",
+      "iso3": "LBY",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 13.3,
+      "u5mr_latest": 9.8,
+      "latest_year": 2024,
+      "arr_pct": 3.34,
+      "projected_2030": 8.0,
+      "u5_deaths": 1209.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "St. Lucia",
+      "iso3": "LCA",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 18.7,
+      "u5mr_latest": 17.2,
+      "latest_year": 2024,
+      "arr_pct": 0.92,
+      "projected_2030": 16.3,
+      "u5_deaths": 35.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Sri Lanka",
+      "iso3": "LKA",
+      "region": "South Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 8.7,
+      "u5mr_latest": 5.9,
+      "latest_year": 2024,
+      "arr_pct": 4.22,
+      "projected_2030": 4.6,
+      "u5_deaths": 1898.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Lesotho",
+      "iso3": "LSO",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 75.1,
+      "u5mr_latest": 60.0,
+      "latest_year": 2024,
+      "arr_pct": 2.46,
+      "projected_2030": 51.7,
+      "u5_deaths": 3308.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Lithuania",
+      "iso3": "LTU",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 5.0,
+      "u5mr_latest": 3.4,
+      "latest_year": 2024,
+      "arr_pct": 4.19,
+      "projected_2030": 2.6,
+      "u5_deaths": 75.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Luxembourg",
+      "iso3": "LUX",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.5,
+      "u5mr_latest": 2.2,
+      "latest_year": 2024,
+      "arr_pct": 1.41,
+      "projected_2030": 2.0,
+      "u5_deaths": 15.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Latvia",
+      "iso3": "LVA",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 5.1,
+      "u5mr_latest": 2.5,
+      "latest_year": 2024,
+      "arr_pct": 7.62,
+      "projected_2030": 1.6,
+      "u5_deaths": 36.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Morocco",
+      "iso3": "MAR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 23.1,
+      "u5mr_latest": 15.7,
+      "latest_year": 2024,
+      "arr_pct": 4.2,
+      "projected_2030": 12.1,
+      "u5_deaths": 9859.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Monaco",
+      "iso3": "MCO",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.5,
+      "u5mr_latest": 2.7,
+      "latest_year": 2024,
+      "arr_pct": 2.84,
+      "projected_2030": 2.3,
+      "u5_deaths": 1.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Moldova",
+      "iso3": "MDA",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 15.6,
+      "u5mr_latest": 16.5,
+      "latest_year": 2024,
+      "arr_pct": -0.63,
+      "projected_2030": 17.1,
+      "u5_deaths": 538.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Madagascar",
+      "iso3": "MDG",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 65.3,
+      "u5mr_latest": 62.4,
+      "latest_year": 2024,
+      "arr_pct": 0.5,
+      "projected_2030": 60.5,
+      "u5_deaths": 61923.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Maldives",
+      "iso3": "MDV",
+      "region": "South Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 9.9,
+      "u5mr_latest": 5.4,
+      "latest_year": 2024,
+      "arr_pct": 6.51,
+      "projected_2030": 3.6,
+      "u5_deaths": 31.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Mexico",
+      "iso3": "MEX",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 16.6,
+      "u5mr_latest": 13.1,
+      "latest_year": 2024,
+      "arr_pct": 2.6,
+      "projected_2030": 11.2,
+      "u5_deaths": 26500.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Marshall Islands",
+      "iso3": "MHL",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 35.2,
+      "u5mr_latest": 26.7,
+      "latest_year": 2024,
+      "arr_pct": 3.02,
+      "projected_2030": 22.2,
+      "u5_deaths": 22.0,
+      "status": "On track"
+    },
+    {
+      "country": "North Macedonia",
+      "iso3": "MKD",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 11.1,
+      "u5mr_latest": 2.8,
+      "latest_year": 2024,
+      "arr_pct": 14.19,
+      "projected_2030": 1.1,
+      "u5_deaths": 48.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Mali",
+      "iso3": "MLI",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 109.7,
+      "u5mr_latest": 73.0,
+      "latest_year": 2024,
+      "arr_pct": 4.42,
+      "projected_2030": 55.6,
+      "u5_deaths": 68264.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Malta",
+      "iso3": "MLT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 6.6,
+      "u5mr_latest": 5.3,
+      "latest_year": 2024,
+      "arr_pct": 2.41,
+      "projected_2030": 4.6,
+      "u5_deaths": 23.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Myanmar",
+      "iso3": "MMR",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 50.5,
+      "u5mr_latest": 36.9,
+      "latest_year": 2024,
+      "arr_pct": 3.43,
+      "projected_2030": 29.9,
+      "u5_deaths": 33151.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Montenegro",
+      "iso3": "MNE",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 4.2,
+      "u5mr_latest": 2.4,
+      "latest_year": 2024,
+      "arr_pct": 6.03,
+      "projected_2030": 1.7,
+      "u5_deaths": 17.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Mongolia",
+      "iso3": "MNG",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 19.4,
+      "u5mr_latest": 13.4,
+      "latest_year": 2024,
+      "arr_pct": 4.03,
+      "projected_2030": 10.5,
+      "u5_deaths": 872.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Mozambique",
+      "iso3": "MOZ",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 75.8,
+      "u5mr_latest": 59.4,
+      "latest_year": 2024,
+      "arr_pct": 2.67,
+      "projected_2030": 50.5,
+      "u5_deaths": 74215.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Mauritania",
+      "iso3": "MRT",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 49.1,
+      "u5mr_latest": 36.9,
+      "latest_year": 2024,
+      "arr_pct": 3.12,
+      "projected_2030": 30.5,
+      "u5_deaths": 6361.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 14.5,
+      "u5mr_latest": 15.4,
+      "latest_year": 2024,
+      "arr_pct": -0.67,
+      "projected_2030": 16.0,
+      "u5_deaths": 181.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Malawi",
+      "iso3": "MWI",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 57.4,
+      "u5mr_latest": 48.8,
+      "latest_year": 2024,
+      "arr_pct": 1.79,
+      "projected_2030": 43.8,
+      "u5_deaths": 32177.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Malaysia",
+      "iso3": "MYS",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 8.2,
+      "u5mr_latest": 8.3,
+      "latest_year": 2024,
+      "arr_pct": -0.13,
+      "projected_2030": 8.4,
+      "u5_deaths": 3638.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Namibia",
+      "iso3": "NAM",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 51.8,
+      "u5mr_latest": 39.5,
+      "latest_year": 2024,
+      "arr_pct": 2.97,
+      "projected_2030": 33.0,
+      "u5_deaths": 3038.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Niger",
+      "iso3": "NER",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 125.4,
+      "u5mr_latest": 110.7,
+      "latest_year": 2024,
+      "arr_pct": 1.38,
+      "projected_2030": 101.9,
+      "u5_deaths": 118445.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 117.8,
+      "u5mr_latest": 115.6,
+      "latest_year": 2024,
+      "arr_pct": 0.21,
+      "projected_2030": 114.2,
+      "u5_deaths": 855676.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Nicaragua",
+      "iso3": "NIC",
+      "region": "Latin America & Caribbean",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 17.2,
+      "u5mr_latest": 11.2,
+      "latest_year": 2024,
+      "arr_pct": 4.65,
+      "projected_2030": 8.4,
+      "u5_deaths": 1486.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.1,
+      "u5mr_latest": 3.9,
+      "latest_year": 2024,
+      "arr_pct": 0.55,
+      "projected_2030": 3.8,
+      "u5_deaths": 661.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Norway",
+      "iso3": "NOR",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.7,
+      "u5mr_latest": 2.5,
+      "latest_year": 2024,
+      "arr_pct": 0.85,
+      "projected_2030": 2.4,
+      "u5_deaths": 130.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Nepal",
+      "iso3": "NPL",
+      "region": "South Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 37.8,
+      "u5mr_latest": 25.1,
+      "latest_year": 2024,
+      "arr_pct": 4.45,
+      "projected_2030": 19.1,
+      "u5_deaths": 14257.0,
+      "status": "On track"
+    },
+    {
+      "country": "Naoero",
+      "iso3": "NRU",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 17.5,
+      "u5mr_latest": 8.3,
+      "latest_year": 2024,
+      "arr_pct": 7.95,
+      "projected_2030": 5.0,
+      "u5_deaths": 2.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "New Zealand",
+      "iso3": "NZL",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 5.6,
+      "u5mr_latest": 4.7,
+      "latest_year": 2024,
+      "arr_pct": 1.93,
+      "projected_2030": 4.2,
+      "u5_deaths": 280.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Oman",
+      "iso3": "OMN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 11.1,
+      "u5mr_latest": 10.3,
+      "latest_year": 2024,
+      "arr_pct": 0.83,
+      "projected_2030": 9.8,
+      "u5_deaths": 884.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Pakistan",
+      "iso3": "PAK",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 74.8,
+      "u5mr_latest": 56.0,
+      "latest_year": 2024,
+      "arr_pct": 3.17,
+      "projected_2030": 46.2,
+      "u5_deaths": 381586.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Panama",
+      "iso3": "PAN",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 17.1,
+      "u5mr_latest": 15.3,
+      "latest_year": 2024,
+      "arr_pct": 1.23,
+      "projected_2030": 14.2,
+      "u5_deaths": 1092.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Peru",
+      "iso3": "PER",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 16.6,
+      "u5mr_latest": 12.9,
+      "latest_year": 2024,
+      "arr_pct": 2.76,
+      "projected_2030": 10.9,
+      "u5_deaths": 6955.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Philippines",
+      "iso3": "PHL",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 27.9,
+      "u5mr_latest": 26.5,
+      "latest_year": 2024,
+      "arr_pct": 0.57,
+      "projected_2030": 25.6,
+      "u5_deaths": 48685.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Palau",
+      "iso3": "PLW",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 21.3,
+      "u5mr_latest": 21.4,
+      "latest_year": 2024,
+      "arr_pct": -0.05,
+      "projected_2030": 21.5,
+      "u5_deaths": 4.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Papua New Guinea",
+      "iso3": "PNG",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 57.3,
+      "u5mr_latest": 39.4,
+      "latest_year": 2024,
+      "arr_pct": 4.08,
+      "projected_2030": 30.7,
+      "u5_deaths": 10037.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Poland",
+      "iso3": "POL",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 4.9,
+      "u5mr_latest": 4.2,
+      "latest_year": 2024,
+      "arr_pct": 1.7,
+      "projected_2030": 3.8,
+      "u5_deaths": 1338.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Korea, Dem. People's Rep.",
+      "iso3": "PRK",
+      "region": "East Asia & Pacific",
+      "income_level": "Low income",
+      "u5mr_2015": 21.4,
+      "u5mr_latest": 16.7,
+      "latest_year": 2024,
+      "arr_pct": 2.72,
+      "projected_2030": 14.2,
+      "u5_deaths": 5697.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Portugal",
+      "iso3": "PRT",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 3.6,
+      "u5mr_latest": 3.2,
+      "latest_year": 2024,
+      "arr_pct": 1.3,
+      "projected_2030": 3.0,
+      "u5_deaths": 277.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Paraguay",
+      "iso3": "PRY",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 21.9,
+      "u5mr_latest": 16.3,
+      "latest_year": 2024,
+      "arr_pct": 3.23,
+      "projected_2030": 13.4,
+      "u5_deaths": 2227.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "West Bank and Gaza",
+      "iso3": "PSE",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 18.2,
+      "u5mr_latest": 37.9,
+      "latest_year": 2024,
+      "arr_pct": -8.49,
+      "projected_2030": 61.8,
+      "u5_deaths": 5544.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Qatar",
+      "iso3": "QAT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 7.8,
+      "u5mr_latest": 5.9,
+      "latest_year": 2024,
+      "arr_pct": 3.05,
+      "projected_2030": 4.9,
+      "u5_deaths": 171.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Romania",
+      "iso3": "ROU",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 9.2,
+      "u5mr_latest": 7.3,
+      "latest_year": 2024,
+      "arr_pct": 2.54,
+      "projected_2030": 6.3,
+      "u5_deaths": 1340.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Russian Federation",
+      "iso3": "RUS",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 8.2,
+      "u5mr_latest": 5.2,
+      "latest_year": 2024,
+      "arr_pct": 4.93,
+      "projected_2030": 3.8,
+      "u5_deaths": 6759.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Rwanda",
+      "iso3": "RWA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 47.3,
+      "u5mr_latest": 37.7,
+      "latest_year": 2024,
+      "arr_pct": 2.49,
+      "projected_2030": 32.4,
+      "u5_deaths": 14910.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso3": "SAU",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "High income",
+      "u5mr_2015": 9.0,
+      "u5mr_latest": 6.0,
+      "latest_year": 2024,
+      "arr_pct": 4.41,
+      "projected_2030": 4.6,
+      "u5_deaths": 3241.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Sudan",
+      "iso3": "SDN",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 63.5,
+      "u5mr_latest": 61.6,
+      "latest_year": 2024,
+      "arr_pct": 0.34,
+      "projected_2030": 60.4,
+      "u5_deaths": 101879.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Senegal",
+      "iso3": "SEN",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 52.2,
+      "u5mr_latest": 36.5,
+      "latest_year": 2024,
+      "arr_pct": 3.9,
+      "projected_2030": 28.8,
+      "u5_deaths": 19308.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Singapore",
+      "iso3": "SGP",
+      "region": "East Asia & Pacific",
+      "income_level": "High income",
+      "u5mr_2015": 2.7,
+      "u5mr_latest": 2.7,
+      "latest_year": 2024,
+      "arr_pct": 0.0,
+      "projected_2030": 2.7,
+      "u5_deaths": 128.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Solomon Islands",
+      "iso3": "SLB",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 25.0,
+      "u5mr_latest": 20.0,
+      "latest_year": 2024,
+      "arr_pct": 2.45,
+      "projected_2030": 17.2,
+      "u5_deaths": 431.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Sierra Leone",
+      "iso3": "SLE",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 136.8,
+      "u5mr_latest": 90.5,
+      "latest_year": 2024,
+      "arr_pct": 4.49,
+      "projected_2030": 68.7,
+      "u5_deaths": 23171.0,
+      "status": "Off track"
+    },
+    {
+      "country": "El Salvador",
+      "iso3": "SLV",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 14.6,
+      "u5mr_latest": 10.0,
+      "latest_year": 2024,
+      "arr_pct": 4.12,
+      "projected_2030": 7.8,
+      "u5_deaths": 997.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "San Marino",
+      "iso3": "SMR",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 1.9,
+      "u5mr_latest": 1.3,
+      "latest_year": 2024,
+      "arr_pct": 4.13,
+      "projected_2030": 1.0,
+      "u5_deaths": 0.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Somalia, Fed. Rep.",
+      "iso3": "SOM",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 134.3,
+      "u5mr_latest": 101.1,
+      "latest_year": 2024,
+      "arr_pct": 3.11,
+      "projected_2030": 83.7,
+      "u5_deaths": 78271.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Serbia",
+      "iso3": "SRB",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 6.3,
+      "u5mr_latest": 5.4,
+      "latest_year": 2024,
+      "arr_pct": 1.7,
+      "projected_2030": 4.9,
+      "u5_deaths": 323.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 240.8,
+      "u5mr_latest": 96.7,
+      "latest_year": 2024,
+      "arr_pct": 9.64,
+      "projected_2030": 52.6,
+      "u5_deaths": 31993.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "iso3": "STP",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 23.3,
+      "u5mr_latest": 13.6,
+      "latest_year": 2024,
+      "arr_pct": 5.81,
+      "projected_2030": 9.5,
+      "u5_deaths": 88.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Suriname",
+      "iso3": "SUR",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 20.6,
+      "u5mr_latest": 15.8,
+      "latest_year": 2024,
+      "arr_pct": 2.9,
+      "projected_2030": 13.2,
+      "u5_deaths": 171.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Slovak Republic",
+      "iso3": "SVK",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 6.2,
+      "u5mr_latest": 6.3,
+      "latest_year": 2024,
+      "arr_pct": -0.18,
+      "projected_2030": 6.4,
+      "u5_deaths": 328.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Slovenia",
+      "iso3": "SVN",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.6,
+      "u5mr_latest": 2.3,
+      "latest_year": 2024,
+      "arr_pct": 1.35,
+      "projected_2030": 2.1,
+      "u5_deaths": 40.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Sweden",
+      "iso3": "SWE",
+      "region": "Europe & Central Asia",
+      "income_level": "High income",
+      "u5mr_2015": 2.9,
+      "u5mr_latest": 2.4,
+      "latest_year": 2024,
+      "arr_pct": 2.08,
+      "projected_2030": 2.1,
+      "u5_deaths": 240.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Eswatini",
+      "iso3": "SWZ",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 57.5,
+      "u5mr_latest": 45.1,
+      "latest_year": 2024,
+      "arr_pct": 2.66,
+      "projected_2030": 38.4,
+      "u5_deaths": 1323.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Seychelles",
+      "iso3": "SYC",
+      "region": "Sub-Saharan Africa",
+      "income_level": "High income",
+      "u5mr_2015": 14.6,
+      "u5mr_latest": 14.0,
+      "latest_year": 2024,
+      "arr_pct": 0.47,
+      "projected_2030": 13.6,
+      "u5_deaths": 24.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Syrian Arab Republic",
+      "iso3": "SYR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "u5mr_2015": 37.1,
+      "u5mr_latest": 18.4,
+      "latest_year": 2024,
+      "arr_pct": 7.5,
+      "projected_2030": 11.5,
+      "u5_deaths": 9991.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Turks and Caicos Islands",
+      "iso3": "TCA",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 6.2,
+      "u5mr_latest": 4.7,
+      "latest_year": 2024,
+      "arr_pct": 3.03,
+      "projected_2030": 3.9,
+      "u5_deaths": 2.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 128.7,
+      "u5mr_latest": 97.3,
+      "latest_year": 2024,
+      "arr_pct": 3.06,
+      "projected_2030": 80.7,
+      "u5_deaths": 78958.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Togo",
+      "iso3": "TGO",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 75.2,
+      "u5mr_latest": 56.1,
+      "latest_year": 2024,
+      "arr_pct": 3.2,
+      "projected_2030": 46.1,
+      "u5_deaths": 16109.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Thailand",
+      "iso3": "THA",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 11.9,
+      "u5mr_latest": 9.0,
+      "latest_year": 2024,
+      "arr_pct": 3.06,
+      "projected_2030": 7.5,
+      "u5_deaths": 5285.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Tajikistan",
+      "iso3": "TJK",
+      "region": "Europe & Central Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 32.2,
+      "u5mr_latest": 28.1,
+      "latest_year": 2024,
+      "arr_pct": 1.5,
+      "projected_2030": 25.7,
+      "u5_deaths": 7590.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Turkmenistan",
+      "iso3": "TKM",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 43.2,
+      "u5mr_latest": 39.0,
+      "latest_year": 2024,
+      "arr_pct": 1.13,
+      "projected_2030": 36.4,
+      "u5_deaths": 6208.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Timor-Leste",
+      "iso3": "TLS",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 60.2,
+      "u5mr_latest": 47.6,
+      "latest_year": 2024,
+      "arr_pct": 2.58,
+      "projected_2030": 40.7,
+      "u5_deaths": 1449.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Tonga",
+      "iso3": "TON",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 11.9,
+      "u5mr_latest": 9.5,
+      "latest_year": 2024,
+      "arr_pct": 2.47,
+      "projected_2030": 8.2,
+      "u5_deaths": 23.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "iso3": "TTO",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 22.7,
+      "u5mr_latest": 18.8,
+      "latest_year": 2024,
+      "arr_pct": 2.07,
+      "projected_2030": 16.6,
+      "u5_deaths": 301.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Tunisia",
+      "iso3": "TUN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 18.2,
+      "u5mr_latest": 12.1,
+      "latest_year": 2024,
+      "arr_pct": 4.43,
+      "projected_2030": 9.2,
+      "u5_deaths": 2027.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Turkiye",
+      "iso3": "TUR",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 13.3,
+      "u5mr_latest": 9.6,
+      "latest_year": 2024,
+      "arr_pct": 3.56,
+      "projected_2030": 7.7,
+      "u5_deaths": 10356.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Tuvalu",
+      "iso3": "TUV",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 26.0,
+      "u5mr_latest": 19.2,
+      "latest_year": 2024,
+      "arr_pct": 3.31,
+      "projected_2030": 15.7,
+      "u5_deaths": 4.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Tanzania",
+      "iso3": "TZA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 54.3,
+      "u5mr_latest": 37.0,
+      "latest_year": 2024,
+      "arr_pct": 4.17,
+      "projected_2030": 28.7,
+      "u5_deaths": 86317.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Uganda",
+      "iso3": "UGA",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Low income",
+      "u5mr_2015": 57.9,
+      "u5mr_latest": 48.7,
+      "latest_year": 2024,
+      "arr_pct": 1.9,
+      "projected_2030": 43.4,
+      "u5_deaths": 82589.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Ukraine",
+      "iso3": "UKR",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 9.5,
+      "u5mr_latest": 7.9,
+      "latest_year": 2024,
+      "arr_pct": 2.03,
+      "projected_2030": 7.0,
+      "u5_deaths": 1672.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Uruguay",
+      "iso3": "URY",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 8.9,
+      "u5mr_latest": 7.4,
+      "latest_year": 2024,
+      "arr_pct": 2.03,
+      "projected_2030": 6.5,
+      "u5_deaths": 250.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "United States",
+      "iso3": "USA",
+      "region": "North America",
+      "income_level": "High income",
+      "u5mr_2015": 6.8,
+      "u5mr_latest": 6.5,
+      "latest_year": 2024,
+      "arr_pct": 0.5,
+      "projected_2030": 6.3,
+      "u5_deaths": 23685.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Uzbekistan",
+      "iso3": "UZB",
+      "region": "Europe & Central Asia",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 19.7,
+      "u5mr_latest": 13.4,
+      "latest_year": 2024,
+      "arr_pct": 4.19,
+      "projected_2030": 10.4,
+      "u5_deaths": 12452.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "St. Vincent and the Grenadines",
+      "iso3": "VCT",
+      "region": "Latin America & Caribbean",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 17.4,
+      "u5mr_latest": 11.3,
+      "latest_year": 2024,
+      "arr_pct": 4.68,
+      "projected_2030": 8.5,
+      "u5_deaths": 14.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Venezuela, RB",
+      "iso3": "VEN",
+      "region": "Latin America & Caribbean",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 19.1,
+      "u5mr_latest": 24.2,
+      "latest_year": 2024,
+      "arr_pct": -2.66,
+      "projected_2030": 28.3,
+      "u5_deaths": 10390.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "British Virgin Islands",
+      "iso3": "VGB",
+      "region": "Latin America & Caribbean",
+      "income_level": "High income",
+      "u5mr_2015": 15.5,
+      "u5mr_latest": 12.4,
+      "latest_year": 2024,
+      "arr_pct": 2.45,
+      "projected_2030": 10.7,
+      "u5_deaths": 4.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Viet Nam",
+      "iso3": "VNM",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 21.6,
+      "u5mr_latest": 17.3,
+      "latest_year": 2024,
+      "arr_pct": 2.44,
+      "projected_2030": 14.9,
+      "u5_deaths": 24085.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Vanuatu",
+      "iso3": "VUT",
+      "region": "East Asia & Pacific",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 18.6,
+      "u5mr_latest": 17.1,
+      "latest_year": 2024,
+      "arr_pct": 0.93,
+      "projected_2030": 16.2,
+      "u5_deaths": 154.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Samoa",
+      "iso3": "WSM",
+      "region": "East Asia & Pacific",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 18.3,
+      "u5mr_latest": 14.9,
+      "latest_year": 2024,
+      "arr_pct": 2.26,
+      "projected_2030": 13.0,
+      "u5_deaths": 82.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Kosovo",
+      "iso3": "XKX",
+      "region": "Europe & Central Asia",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 14.3,
+      "u5mr_latest": 8.7,
+      "latest_year": 2024,
+      "arr_pct": 5.37,
+      "projected_2030": 6.2,
+      "u5_deaths": 177.0,
+      "status": "Achieved"
+    },
+    {
+      "country": "Yemen, Rep.",
+      "iso3": "YEM",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "income_level": "Low income",
+      "u5mr_2015": 49.3,
+      "u5mr_latest": 38.1,
+      "latest_year": 2024,
+      "arr_pct": 2.82,
+      "projected_2030": 32.1,
+      "u5_deaths": 52477.0,
+      "status": "Off track"
+    },
+    {
+      "country": "South Africa",
+      "iso3": "ZAF",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Upper middle income",
+      "u5mr_2015": 38.2,
+      "u5mr_latest": 35.1,
+      "latest_year": 2024,
+      "arr_pct": 0.94,
+      "projected_2030": 33.2,
+      "u5_deaths": 41435.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Zambia",
+      "iso3": "ZMB",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 60.2,
+      "u5mr_latest": 48.4,
+      "latest_year": 2024,
+      "arr_pct": 2.39,
+      "projected_2030": 41.8,
+      "u5_deaths": 32949.0,
+      "status": "Off track"
+    },
+    {
+      "country": "Zimbabwe",
+      "iso3": "ZWE",
+      "region": "Sub-Saharan Africa",
+      "income_level": "Lower middle income",
+      "u5mr_2015": 59.2,
+      "u5mr_latest": 64.7,
+      "latest_year": 2024,
+      "arr_pct": -0.99,
+      "projected_2030": 68.6,
+      "u5_deaths": 31802.0,
+      "status": "Off track"
+    }
+  ],
+  "status_counts": {
+    "Achieved": 130,
+    "Off track": 61,
+    "On track": 5
+  },
+  "off_track_death_share": 75.8,
+  "deaths_by_region": [
+    {
+      "region": "East Asia & Pacific",
+      "value": 1250110.0,
+      "share": 12.4,
+      "period": "2000"
+    },
+    {
+      "region": "Europe & Central Asia",
+      "value": 214246.0,
+      "share": 2.1,
+      "period": "2000"
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "value": 376721.0,
+      "share": 3.7,
+      "period": "2000"
+    },
+    {
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "value": 1073329.0,
+      "share": 10.7,
+      "period": "2000"
+    },
+    {
+      "region": "North America",
+      "value": 35029.0,
+      "share": 0.3,
+      "period": "2000"
+    },
+    {
+      "region": "South Asia",
+      "value": 3022928.0,
+      "share": 30.0,
+      "period": "2000"
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "value": 4090846.0,
+      "share": 40.7,
+      "period": "2000"
+    },
+    {
+      "region": "East Asia & Pacific",
+      "value": 282953.0,
+      "share": 5.8,
+      "period": "latest"
+    },
+    {
+      "region": "Europe & Central Asia",
+      "value": 74443.0,
+      "share": 1.5,
+      "period": "latest"
+    },
+    {
+      "region": "Latin America & Caribbean",
+      "value": 142632.0,
+      "share": 2.9,
+      "period": "latest"
+    },
+    {
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "value": 664233.0,
+      "share": 13.7,
+      "period": "latest"
+    },
+    {
+      "region": "North America",
+      "value": 25634.0,
+      "share": 0.5,
+      "period": "latest"
+    },
+    {
+      "region": "South Asia",
+      "value": 736800.0,
+      "share": 15.2,
+      "period": "latest"
+    },
+    {
+      "region": "Sub-Saharan Africa",
+      "value": 2931098.0,
+      "share": 60.3,
+      "period": "latest"
+    }
+  ],
+  "access_variable": "uhc_index",
+  "access_label": "UHC Service Coverage Index",
+  "access_data": [
+    {
+      "country": "Afghanistan",
+      "iso3": "AFG",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 53.0,
+      "uhc_index": 42.0,
+      "health_spend_pc": 59.06770706,
+      "gdp_pc": 416.871146273728,
+      "physicians": 0.317,
+      "u5_deaths": 77768.0
+    },
+    {
+      "country": "Angola",
+      "iso3": "AGO",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 49.0,
+      "uhc_index": 44.0,
+      "health_spend_pc": 76.07118225,
+      "gdp_pc": 2720.81900669715,
+      "physicians": 0.244,
+      "u5_deaths": 67003.0
+    },
+    {
+      "country": "Albania",
+      "iso3": "ALB",
+      "region": "Europe & Central Asia",
+      "u5mr": 9.2,
+      "uhc_index": 71.0,
+      "health_spend_pc": 590.62799072,
+      "gdp_pc": 11374.0085781236,
+      "physicians": 1.879,
+      "u5_deaths": 264.0
+    },
+    {
+      "country": "Andorra",
+      "iso3": "AND",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.5,
+      "uhc_index": 75.0,
+      "health_spend_pc": 3605.19799805,
+      "gdp_pc": 49357.437070178,
+      "physicians": 5.068,
+      "u5_deaths": 1.0
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso3": "ARE",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 4.8,
+      "uhc_index": 84.0,
+      "health_spend_pc": 2401.52026367,
+      "gdp_pc": 50273.5126243239,
+      "physicians": 2.992,
+      "u5_deaths": 498.0
+    },
+    {
+      "country": "Argentina",
+      "iso3": "ARG",
+      "region": "Latin America & Caribbean",
+      "u5mr": 9.5,
+      "uhc_index": 80.0,
+      "health_spend_pc": 1456.98596191,
+      "gdp_pc": 13969.7836603737,
+      "physicians": 5.106,
+      "u5_deaths": 4839.0
+    },
+    {
+      "country": "Armenia",
+      "iso3": "ARM",
+      "region": "Europe & Central Asia",
+      "u5mr": 9.6,
+      "uhc_index": 69.0,
+      "health_spend_pc": 766.95874023,
+      "gdp_pc": 8556.21406956719,
+      "physicians": 3.36,
+      "u5_deaths": 339.0
+    },
+    {
+      "country": "Antigua and Barbuda",
+      "iso3": "ATG",
+      "region": "Latin America & Caribbean",
+      "u5mr": 9.1,
+      "uhc_index": 81.0,
+      "health_spend_pc": 841.24884033,
+      "gdp_pc": 23059.8330702839,
+      "physicians": 2.917,
+      "u5_deaths": 10.0
+    },
+    {
+      "country": "Australia",
+      "iso3": "AUS",
+      "region": "East Asia & Pacific",
+      "u5mr": 3.6,
+      "uhc_index": 89.0,
+      "health_spend_pc": 6980.38525391,
+      "gdp_pc": 64609.9865116088,
+      "physicians": 4.086,
+      "u5_deaths": 1097.0
+    },
+    {
+      "country": "Austria",
+      "iso3": "AUT",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.3,
+      "uhc_index": 84.0,
+      "health_spend_pc": 6739.30908203,
+      "gdp_pc": 58268.8787651601,
+      "physicians": 5.515,
+      "u5_deaths": 258.0
+    },
+    {
+      "country": "Azerbaijan",
+      "iso3": "AZE",
+      "region": "Europe & Central Asia",
+      "u5mr": 17.9,
+      "uhc_index": 67.0,
+      "health_spend_pc": 299.81060791,
+      "gdp_pc": 7294.64276088105,
+      "physicians": 3.185,
+      "u5_deaths": 2272.0
+    },
+    {
+      "country": "Burundi",
+      "iso3": "BDI",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 47.1,
+      "uhc_index": 48.0,
+      "health_spend_pc": 28.14028931,
+      "gdp_pc": 216.231928531758,
+      "physicians": 0.078,
+      "u5_deaths": 21573.0
+    },
+    {
+      "country": "Belgium",
+      "iso3": "BEL",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.7,
+      "uhc_index": 86.0,
+      "health_spend_pc": 5931.01464844,
+      "gdp_pc": 56581.9375642531,
+      "physicians": 3.574,
+      "u5_deaths": 385.0
+    },
+    {
+      "country": "Benin",
+      "iso3": "BEN",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 74.7,
+      "uhc_index": 38.0,
+      "health_spend_pc": 46.52822113,
+      "gdp_pc": 1485.38018885134,
+      "physicians": 0.216,
+      "u5_deaths": 35304.0
+    },
+    {
+      "country": "Burkina Faso",
+      "iso3": "BFA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 74.9,
+      "uhc_index": 47.0,
+      "health_spend_pc": 71.73455048,
+      "gdp_pc": 982.493100418428,
+      "physicians": 0.148,
+      "u5_deaths": 54009.0
+    },
+    {
+      "country": "Bangladesh",
+      "iso3": "BGD",
+      "region": "South Asia",
+      "u5mr": 30.5,
+      "uhc_index": 54.0,
+      "health_spend_pc": 53.46432495,
+      "gdp_pc": 2593.41611680774,
+      "physicians": 0.722,
+      "u5_deaths": 105414.0
+    },
+    {
+      "country": "Bulgaria",
+      "iso3": "BGR",
+      "region": "Europe & Central Asia",
+      "u5mr": 5.7,
+      "uhc_index": 73.0,
+      "health_spend_pc": 1257.87597656,
+      "gdp_pc": 17596.9167621233,
+      "physicians": 4.328,
+      "u5_deaths": 354.0
+    },
+    {
+      "country": "Bahrain",
+      "iso3": "BHR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 8.8,
+      "uhc_index": 78.0,
+      "health_spend_pc": 1175.81628418,
+      "gdp_pc": 29717.1424605273,
+      "physicians": 0.741,
+      "u5_deaths": 171.0
+    },
+    {
+      "country": "Bahamas, The",
+      "iso3": "BHS",
+      "region": "Latin America & Caribbean",
+      "u5mr": 12.4,
+      "uhc_index": 80.0,
+      "health_spend_pc": 2262.33447266,
+      "gdp_pc": 39455.4466548546,
+      "physicians": 1.895,
+      "u5_deaths": 54.0
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "iso3": "BIH",
+      "region": "Europe & Central Asia",
+      "u5mr": 6.9,
+      "uhc_index": 64.0,
+      "health_spend_pc": 772.88568115,
+      "gdp_pc": 9397.90942855997,
+      "physicians": 2.584,
+      "u5_deaths": 172.0
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.3,
+      "uhc_index": 80.0,
+      "health_spend_pc": 558.22644043,
+      "gdp_pc": 8605.60954569694,
+      "physicians": 4.717,
+      "u5_deaths": 157.0
+    },
+    {
+      "country": "Belize",
+      "iso3": "BLZ",
+      "region": "Latin America & Caribbean",
+      "u5mr": 12.7,
+      "uhc_index": 70.0,
+      "health_spend_pc": 309.40835571,
+      "gdp_pc": 7681.24400583113,
+      "physicians": 1.086,
+      "u5_deaths": 94.0
+    },
+    {
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "region": "Latin America & Caribbean",
+      "u5mr": 15.7,
+      "uhc_index": 67.0,
+      "health_spend_pc": 255.04104614,
+      "gdp_pc": 4421.16609889999,
+      "physicians": 1.284,
+      "u5_deaths": 4080.0
+    },
+    {
+      "country": "Brazil",
+      "iso3": "BRA",
+      "region": "Latin America & Caribbean",
+      "u5mr": 14.2,
+      "uhc_index": 84.0,
+      "health_spend_pc": 1009.83563232,
+      "gdp_pc": 10310.5486973693,
+      "physicians": 2.357,
+      "u5_deaths": 36892.0
+    },
+    {
+      "country": "Barbados",
+      "iso3": "BRB",
+      "region": "Latin America & Caribbean",
+      "u5mr": 9.8,
+      "uhc_index": 82.0,
+      "health_spend_pc": 1286.47680664,
+      "gdp_pc": 26897.2002039176,
+      "physicians": 2.958,
+      "u5_deaths": 31.0
+    },
+    {
+      "country": "Brunei Darussalam",
+      "iso3": "BRN",
+      "region": "East Asia & Pacific",
+      "u5mr": 9.9,
+      "uhc_index": 84.0,
+      "health_spend_pc": 733.00543213,
+      "gdp_pc": 33153.4738913513,
+      "physicians": 1.886,
+      "u5_deaths": 62.0
+    },
+    {
+      "country": "Bhutan",
+      "iso3": "BTN",
+      "region": "South Asia",
+      "u5mr": 17.2,
+      "uhc_index": 69.0,
+      "health_spend_pc": 162.19680786,
+      "gdp_pc": 4228.05102403654,
+      "physicians": 0.553,
+      "u5_deaths": 170.0
+    },
+    {
+      "country": "Botswana",
+      "iso3": "BWA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 33.3,
+      "uhc_index": 60.0,
+      "health_spend_pc": 489.59677124,
+      "gdp_pc": 7649.81663744354,
+      "physicians": 0.379,
+      "u5_deaths": 2032.0
+    },
+    {
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 89.7,
+      "uhc_index": 39.0,
+      "health_spend_pc": 53.81136703,
+      "gdp_pc": 516.160999996036,
+      "physicians": 0.074,
+      "u5_deaths": 20555.0
+    },
+    {
+      "country": "Canada",
+      "iso3": "CAN",
+      "region": "North America",
+      "u5mr": 5.4,
+      "uhc_index": 92.0,
+      "health_spend_pc": 6377.96875,
+      "gdp_pc": 55015.7066917734,
+      "physicians": 2.819,
+      "u5_deaths": 1949.0
+    },
+    {
+      "country": "Switzerland",
+      "iso3": "CHE",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.9,
+      "uhc_index": 87.0,
+      "health_spend_pc": 11783.66992188,
+      "gdp_pc": 107702.065940312,
+      "physicians": 4.477,
+      "u5_deaths": 323.0
+    },
+    {
+      "country": "Chile",
+      "iso3": "CHL",
+      "region": "Latin America & Caribbean",
+      "u5mr": 6.8,
+      "uhc_index": 84.0,
+      "health_spend_pc": 1759.70605469,
+      "gdp_pc": 16658.9652720351,
+      "physicians": 3.334,
+      "u5_deaths": 1189.0
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "region": "East Asia & Pacific",
+      "u5mr": 5.7,
+      "uhc_index": 85.0,
+      "health_spend_pc": 763.37762451,
+      "gdp_pc": 13293.1162269366,
+      "physicians": 3.112,
+      "u5_deaths": 53968.0
+    },
+    {
+      "country": "Cote d'Ivoire",
+      "iso3": "CIV",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 64.5,
+      "uhc_index": 46.0,
+      "health_spend_pc": 87.68105316,
+      "gdp_pc": 2727.8935220697,
+      "physicians": 0.166,
+      "u5_deaths": 63784.0
+    },
+    {
+      "country": "Cameroon",
+      "iso3": "CMR",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 64.8,
+      "uhc_index": 48.0,
+      "health_spend_pc": 79.09996796,
+      "gdp_pc": 1830.00833684727,
+      "physicians": 0.136,
+      "u5_deaths": 61508.0
+    },
+    {
+      "country": "Congo, Dem. Rep.",
+      "iso3": "COD",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 89.7,
+      "uhc_index": 41.0,
+      "health_spend_pc": 23.43148804,
+      "gdp_pc": 692.887665085098,
+      "physicians": 0.208,
+      "u5_deaths": 385039.0
+    },
+    {
+      "country": "Congo, Rep.",
+      "iso3": "COG",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 39.1,
+      "uhc_index": 45.0,
+      "health_spend_pc": 75.55332184,
+      "gdp_pc": 2482.2489948456,
+      "physicians": 0.173,
+      "u5_deaths": 7367.0
+    },
+    {
+      "country": "Colombia",
+      "iso3": "COL",
+      "region": "Latin America & Caribbean",
+      "u5mr": 11.5,
+      "uhc_index": 82.0,
+      "health_spend_pc": 644.30908203,
+      "gdp_pc": 7951.08624019412,
+      "physicians": 2.535,
+      "u5_deaths": 8107.0
+    },
+    {
+      "country": "Comoros",
+      "iso3": "COM",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 39.0,
+      "uhc_index": 52.0,
+      "health_spend_pc": 102.23101807,
+      "gdp_pc": 1857.87060684189,
+      "physicians": 0.424,
+      "u5_deaths": 945.0
+    },
+    {
+      "country": "Cabo Verde",
+      "iso3": "CPV",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 11.1,
+      "uhc_index": 71.0,
+      "health_spend_pc": 290.12619019,
+      "gdp_pc": 5170.20531932535,
+      "physicians": 0.73,
+      "u5_deaths": 72.0
+    },
+    {
+      "country": "Costa Rica",
+      "iso3": "CRI",
+      "region": "Latin America & Caribbean",
+      "u5mr": 10.4,
+      "uhc_index": 84.0,
+      "health_spend_pc": 1163.30224609,
+      "gdp_pc": 18853.2828705886,
+      "physicians": 2.687,
+      "u5_deaths": 541.0
+    },
+    {
+      "country": "Cuba",
+      "iso3": "CUB",
+      "region": "Latin America & Caribbean",
+      "u5mr": 8.6,
+      "uhc_index": 86.0,
+      "health_spend_pc": 1199.35327148,
+      "gdp_pc": 9605.27914559614,
+      "physicians": 9.542,
+      "u5_deaths": 823.0
+    },
+    {
+      "country": "Cyprus",
+      "iso3": "CYP",
+      "region": "Europe & Central Asia",
+      "u5mr": 5.0,
+      "uhc_index": 76.0,
+      "health_spend_pc": 2899.36499023,
+      "gdp_pc": 38674.3125,
+      "physicians": 3.556,
+      "u5_deaths": 72.0
+    },
+    {
+      "country": "Czechia",
+      "iso3": "CZE",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.6,
+      "uhc_index": 83.0,
+      "health_spend_pc": 2692.76416016,
+      "gdp_pc": 31827.7552539413,
+      "physicians": 4.352,
+      "u5_deaths": 243.0
+    },
+    {
+      "country": "Germany",
+      "iso3": "DEU",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.7,
+      "uhc_index": 87.0,
+      "health_spend_pc": 6849.26367188,
+      "gdp_pc": 56103.7323182554,
+      "physicians": 4.534,
+      "u5_deaths": 2691.0
+    },
+    {
+      "country": "Djibouti",
+      "iso3": "DJI",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 48.9,
+      "uhc_index": 47.0,
+      "health_spend_pc": 77.57087708,
+      "gdp_pc": 3552.72335079222,
+      "physicians": 0.211,
+      "u5_deaths": 1173.0
+    },
+    {
+      "country": "Dominica",
+      "iso3": "DMA",
+      "region": "Latin America & Caribbean",
+      "u5mr": 35.7,
+      "uhc_index": 75.0,
+      "health_spend_pc": 492.4524231,
+      "gdp_pc": 10405.2787777582,
+      "physicians": 1.158,
+      "u5_deaths": 26.0
+    },
+    {
+      "country": "Denmark",
+      "iso3": "DNK",
+      "region": "Europe & Central Asia",
+      "u5mr": 4.0,
+      "uhc_index": 85.0,
+      "health_spend_pc": 6745.06152344,
+      "gdp_pc": 71026.4832271897,
+      "physicians": 4.498,
+      "u5_deaths": 231.0
+    },
+    {
+      "country": "Dominican Republic",
+      "iso3": "DOM",
+      "region": "Latin America & Caribbean",
+      "u5mr": 30.6,
+      "uhc_index": 73.0,
+      "health_spend_pc": 488.8727417,
+      "gdp_pc": 10875.6618443092,
+      "physicians": 2.426,
+      "u5_deaths": 6181.0
+    },
+    {
+      "country": "Algeria",
+      "iso3": "DZA",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 21.6,
+      "uhc_index": 70.0,
+      "health_spend_pc": 233.37947083,
+      "gdp_pc": 5752.99076651465,
+      "physicians": 1.66,
+      "u5_deaths": 19422.0
+    },
+    {
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "region": "Latin America & Caribbean",
+      "u5mr": 12.9,
+      "uhc_index": 78.0,
+      "health_spend_pc": 509.49414063,
+      "gdp_pc": 6826.5294137822,
+      "physicians": 2.313,
+      "u5_deaths": 3489.0
+    },
+    {
+      "country": "Egypt, Arab Rep.",
+      "iso3": "EGY",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 22.4,
+      "uhc_index": 71.0,
+      "health_spend_pc": 141.41111755,
+      "gdp_pc": 3338.47371043679,
+      "physicians": 0.671,
+      "u5_deaths": 53943.0
+    },
+    {
+      "country": "Eritrea",
+      "iso3": "ERI",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 34.3,
+      "uhc_index": 40.0,
+      "health_spend_pc": 28.29782677,
+      "gdp_pc": 688.68165957684,
+      "physicians": 0.088,
+      "u5_deaths": 3392.0
+    },
+    {
+      "country": "Spain",
+      "iso3": "ESP",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.2,
+      "uhc_index": 84.0,
+      "health_spend_pc": 3106.62011719,
+      "gdp_pc": 35326.7683069278,
+      "physicians": 4.294,
+      "u5_deaths": 1073.0
+    },
+    {
+      "country": "Estonia",
+      "iso3": "EST",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.0,
+      "uhc_index": 79.0,
+      "health_spend_pc": 2437.83764648,
+      "gdp_pc": 31428.3547816104,
+      "physicians": 3.469,
+      "u5_deaths": 23.0
+    },
+    {
+      "country": "Ethiopia",
+      "iso3": "ETH",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 44.5,
+      "uhc_index": 33.0,
+      "health_spend_pc": 34.79846954,
+      "gdp_pc": 1133.88279681256,
+      "physicians": 0.143,
+      "u5_deaths": 181228.0
+    },
+    {
+      "country": "Finland",
+      "iso3": "FIN",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.4,
+      "uhc_index": 86.0,
+      "health_spend_pc": 5515.40478516,
+      "gdp_pc": 53155.5451165897,
+      "physicians": 3.609,
+      "u5_deaths": 104.0
+    },
+    {
+      "country": "Fiji",
+      "iso3": "FJI",
+      "region": "East Asia & Pacific",
+      "u5mr": 29.1,
+      "uhc_index": 69.0,
+      "health_spend_pc": 212.88697815,
+      "gdp_pc": 6425.74151715712,
+      "physicians": 0.813,
+      "u5_deaths": 485.0
+    },
+    {
+      "country": "France",
+      "iso3": "FRA",
+      "region": "Europe & Central Asia",
+      "u5mr": 4.3,
+      "uhc_index": 82.0,
+      "health_spend_pc": 5327.43359375,
+      "gdp_pc": 46103.0840855884,
+      "physicians": 3.281,
+      "u5_deaths": 2815.0
+    },
+    {
+      "country": "Micronesia, Fed. Sts.",
+      "iso3": "FSM",
+      "region": "East Asia & Pacific",
+      "u5mr": 22.4,
+      "uhc_index": 65.0,
+      "health_spend_pc": 507.7762146,
+      "gdp_pc": 4251.69052668788,
+      "physicians": 0.974,
+      "u5_deaths": 56.0
+    },
+    {
+      "country": "Gabon",
+      "iso3": "GAB",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 32.6,
+      "uhc_index": 48.0,
+      "health_spend_pc": 252.98246765,
+      "gdp_pc": 8230.04311451151,
+      "physicians": 0.521,
+      "u5_deaths": 2235.0
+    },
+    {
+      "country": "United Kingdom",
+      "iso3": "GBR",
+      "region": "Europe & Central Asia",
+      "u5mr": 4.7,
+      "uhc_index": 88.0,
+      "health_spend_pc": 5860.23925781,
+      "gdp_pc": 53341.3131094262,
+      "physicians": 3.301,
+      "u5_deaths": 3213.0
+    },
+    {
+      "country": "Georgia",
+      "iso3": "GEO",
+      "region": "Europe & Central Asia",
+      "u5mr": 8.6,
+      "uhc_index": 71.0,
+      "health_spend_pc": 554.3248291,
+      "gdp_pc": 8967.67525638987,
+      "physicians": 5.642,
+      "u5_deaths": 377.0
+    },
+    {
+      "country": "Ghana",
+      "iso3": "GHA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 35.9,
+      "uhc_index": 56.0,
+      "health_spend_pc": 70.25730896,
+      "gdp_pc": 2419.2518672482,
+      "physicians": 0.266,
+      "u5_deaths": 31720.0
+    },
+    {
+      "country": "Guinea",
+      "iso3": "GIN",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 92.1,
+      "uhc_index": 43.0,
+      "health_spend_pc": 59.33010101,
+      "gdp_pc": 1694.95375862185,
+      "physicians": 0.21,
+      "u5_deaths": 44394.0
+    },
+    {
+      "country": "Gambia, The",
+      "iso3": "GMB",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 42.4,
+      "uhc_index": 53.0,
+      "health_spend_pc": 25.74407768,
+      "gdp_pc": 871.340287547821,
+      "physicians": 0.09,
+      "u5_deaths": 3451.0
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 67.3,
+      "uhc_index": 43.0,
+      "health_spend_pc": 82.13543701,
+      "gdp_pc": 998.376093392688,
+      "physicians": 0.252,
+      "u5_deaths": 4312.0
+    },
+    {
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 68.0,
+      "uhc_index": 49.0,
+      "health_spend_pc": 233.68379211,
+      "gdp_pc": 7003.58055684906,
+      "physicians": 0.153,
+      "u5_deaths": 3727.0
+    },
+    {
+      "country": "Greece",
+      "iso3": "GRC",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.8,
+      "uhc_index": 77.0,
+      "health_spend_pc": 1962.59594727,
+      "gdp_pc": 24626.1481858973,
+      "physicians": 6.576,
+      "u5_deaths": 282.0
+    },
+    {
+      "country": "Grenada",
+      "iso3": "GRD",
+      "region": "Latin America & Caribbean",
+      "u5mr": 18.0,
+      "uhc_index": 78.0,
+      "health_spend_pc": 526.3918457,
+      "gdp_pc": 11528.9220811928,
+      "physicians": 1.383,
+      "u5_deaths": 24.0
+    },
+    {
+      "country": "Guatemala",
+      "iso3": "GTM",
+      "region": "Latin America & Caribbean",
+      "u5mr": 20.5,
+      "uhc_index": 58.0,
+      "health_spend_pc": 392.01223755,
+      "gdp_pc": 6150.89465281457,
+      "physicians": 1.281,
+      "u5_deaths": 7745.0
+    },
+    {
+      "country": "Guyana",
+      "iso3": "GUY",
+      "region": "Latin America & Caribbean",
+      "u5mr": 25.2,
+      "uhc_index": 73.0,
+      "health_spend_pc": 505.03240967,
+      "gdp_pc": 29675.2501582835,
+      "physicians": 1.387,
+      "u5_deaths": 419.0
+    },
+    {
+      "country": "Honduras",
+      "iso3": "HND",
+      "region": "Latin America & Caribbean",
+      "u5mr": 15.0,
+      "uhc_index": 64.0,
+      "health_spend_pc": 249.15301514,
+      "gdp_pc": 3415.96027916712,
+      "physicians": 0.489,
+      "u5_deaths": 3489.0
+    },
+    {
+      "country": "Croatia",
+      "iso3": "HRV",
+      "region": "Europe & Central Asia",
+      "u5mr": 5.6,
+      "uhc_index": 76.0,
+      "health_spend_pc": 1548.33959961,
+      "gdp_pc": 24049.9441746337,
+      "physicians": 3.909,
+      "u5_deaths": 181.0
+    },
+    {
+      "country": "Haiti",
+      "iso3": "HTI",
+      "region": "Latin America & Caribbean",
+      "u5mr": 52.8,
+      "uhc_index": 44.0,
+      "health_spend_pc": 54.4146843,
+      "gdp_pc": 2060.35591768638,
+      "physicians": 0.292,
+      "u5_deaths": 13583.0
+    },
+    {
+      "country": "Hungary",
+      "iso3": "HUN",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.7,
+      "uhc_index": 80.0,
+      "health_spend_pc": 1419.87475586,
+      "gdp_pc": 23305.4482514359,
+      "physicians": 3.456,
+      "u5_deaths": 319.0
+    },
+    {
+      "country": "Indonesia",
+      "iso3": "IDN",
+      "region": "East Asia & Pacific",
+      "u5mr": 17.7,
+      "uhc_index": 67.0,
+      "health_spend_pc": 131.77729797,
+      "gdp_pc": 4925.43644992666,
+      "physicians": 0.524,
+      "u5_deaths": 79142.0
+    },
+    {
+      "country": "India",
+      "iso3": "IND",
+      "region": "South Asia",
+      "u5mr": 26.6,
+      "uhc_index": 69.0,
+      "health_spend_pc": 84.68669891,
+      "gdp_pc": 2591.9916607122,
+      "physicians": 0.723,
+      "u5_deaths": 615030.0
+    },
+    {
+      "country": "Ireland",
+      "iso3": "IRL",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.9,
+      "uhc_index": 82.0,
+      "health_spend_pc": 7394.85009766,
+      "gdp_pc": 112894.953240805,
+      "physicians": 3.875,
+      "u5_deaths": 206.0
+    },
+    {
+      "country": "Iran, Islamic Rep.",
+      "iso3": "IRN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 11.3,
+      "uhc_index": 81.0,
+      "health_spend_pc": 267.059021,
+      "gdp_pc": 5190.16959024821,
+      "physicians": 1.811,
+      "u5_deaths": 13192.0
+    },
+    {
+      "country": "Iraq",
+      "iso3": "IRQ",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 21.8,
+      "uhc_index": 64.0,
+      "health_spend_pc": 333.29360962,
+      "gdp_pc": 6073.61032342708,
+      "physicians": 1.022,
+      "u5_deaths": 25396.0
+    },
+    {
+      "country": "Iceland",
+      "iso3": "ISL",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.8,
+      "uhc_index": 90.0,
+      "health_spend_pc": 7641.57373047,
+      "gdp_pc": 85863.1479330343,
+      "physicians": 4.373,
+      "u5_deaths": 12.0
+    },
+    {
+      "country": "Israel",
+      "iso3": "ISR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 3.3,
+      "uhc_index": 85.0,
+      "health_spend_pc": 3927.69873047,
+      "gdp_pc": 54216.5218142787,
+      "physicians": 3.797,
+      "u5_deaths": 576.0
+    },
+    {
+      "country": "Italy",
+      "iso3": "ITA",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.7,
+      "uhc_index": 82.0,
+      "health_spend_pc": 3397.68798828,
+      "gdp_pc": 40429.6224047352,
+      "physicians": 4.191,
+      "u5_deaths": 1047.0
+    },
+    {
+      "country": "Jamaica",
+      "iso3": "JAM",
+      "region": "Latin America & Caribbean",
+      "u5mr": 17.8,
+      "uhc_index": 74.0,
+      "health_spend_pc": 520.15704346,
+      "gdp_pc": 7753.8119527678,
+      "physicians": 0.46,
+      "u5_deaths": 583.0
+    },
+    {
+      "country": "Jordan",
+      "iso3": "JOR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 12.9,
+      "uhc_index": 74.0,
+      "health_spend_pc": 342.10394287,
+      "gdp_pc": 5073.92103605892,
+      "physicians": 2.851,
+      "u5_deaths": 3048.0
+    },
+    {
+      "country": "Japan",
+      "iso3": "JPN",
+      "region": "East Asia & Pacific",
+      "u5mr": 2.4,
+      "uhc_index": 86.0,
+      "health_spend_pc": 3638.19287109,
+      "gdp_pc": 33797.1014287876,
+      "physicians": 2.649,
+      "u5_deaths": 1863.0
+    },
+    {
+      "country": "Kazakhstan",
+      "iso3": "KAZ",
+      "region": "Europe & Central Asia",
+      "u5mr": 9.4,
+      "uhc_index": 83.0,
+      "health_spend_pc": 489.71456909,
+      "gdp_pc": 14154.6324958076,
+      "physicians": 3.754,
+      "u5_deaths": 3876.0
+    },
+    {
+      "country": "Kenya",
+      "iso3": "KEN",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 38.8,
+      "uhc_index": 57.0,
+      "health_spend_pc": 84.958992,
+      "gdp_pc": 2133.46193404026,
+      "physicians": 0.289,
+      "u5_deaths": 58200.0
+    },
+    {
+      "country": "Kyrgyz Republic",
+      "iso3": "KGZ",
+      "region": "Europe & Central Asia",
+      "u5mr": 16.8,
+      "uhc_index": 74.0,
+      "health_spend_pc": 96.65081787,
+      "gdp_pc": 2514.81066933171,
+      "physicians": 1.568,
+      "u5_deaths": 2532.0
+    },
+    {
+      "country": "Cambodia",
+      "iso3": "KHM",
+      "region": "East Asia & Pacific",
+      "u5mr": 18.4,
+      "uhc_index": 62.0,
+      "health_spend_pc": 114.56295776,
+      "gdp_pc": 2627.87969756224,
+      "physicians": 0.211,
+      "u5_deaths": 6629.0
+    },
+    {
+      "country": "Kiribati",
+      "iso3": "KIR",
+      "region": "East Asia & Pacific",
+      "u5mr": 53.1,
+      "uhc_index": 51.0,
+      "health_spend_pc": 238.12675476,
+      "gdp_pc": 2550.98377226188,
+      "physicians": 0.193,
+      "u5_deaths": 181.0
+    },
+    {
+      "country": "St. Kitts and Nevis",
+      "iso3": "KNA",
+      "region": "Latin America & Caribbean",
+      "u5mr": 15.9,
+      "uhc_index": 80.0,
+      "health_spend_pc": 1294.88391113,
+      "gdp_pc": 23960.6534357084,
+      "physicians": 3.085,
+      "u5_deaths": 9.0
+    },
+    {
+      "country": "Korea, Rep.",
+      "iso3": "KOR",
+      "region": "East Asia & Pacific",
+      "u5mr": 2.8,
+      "uhc_index": 88.0,
+      "health_spend_pc": 3136.78564453,
+      "gdp_pc": 36238.639908315,
+      "physicians": 2.61,
+      "u5_deaths": 679.0
+    },
+    {
+      "country": "Kuwait",
+      "iso3": "KWT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 8.1,
+      "uhc_index": 84.0,
+      "health_spend_pc": 1679.12353516,
+      "gdp_pc": 32855.7209688827,
+      "physicians": 2.273,
+      "u5_deaths": 395.0
+    },
+    {
+      "country": "Lao PDR",
+      "iso3": "LAO",
+      "region": "East Asia & Pacific",
+      "u5mr": 29.4,
+      "uhc_index": 64.0,
+      "health_spend_pc": 27.41773605,
+      "gdp_pc": 2123.97909415109,
+      "physicians": 0.331,
+      "u5_deaths": 4762.0
+    },
+    {
+      "country": "Lebanon",
+      "iso3": "LBN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 17.6,
+      "uhc_index": 67.0,
+      "health_spend_pc": 260.8119812,
+      "gdp_pc": 4473.27134441128,
+      "physicians": 2.68,
+      "u5_deaths": 1639.0
+    },
+    {
+      "country": "Liberia",
+      "iso3": "LBR",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 86.4,
+      "uhc_index": 49.0,
+      "health_spend_pc": 103.94123077,
+      "gdp_pc": 851.497723870206,
+      "physicians": 0.178,
+      "u5_deaths": 14534.0
+    },
+    {
+      "country": "Libya",
+      "iso3": "LBY",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 9.8,
+      "uhc_index": 71.0,
+      "health_spend_pc": 470.4034729,
+      "gdp_pc": 6569.16408678648,
+      "physicians": 2.042,
+      "u5_deaths": 1209.0
+    },
+    {
+      "country": "St. Lucia",
+      "iso3": "LCA",
+      "region": "Latin America & Caribbean",
+      "u5mr": 17.2,
+      "uhc_index": 75.0,
+      "health_spend_pc": 641.07495117,
+      "gdp_pc": 14493.658470648,
+      "physicians": 4.234,
+      "u5_deaths": 35.0
+    },
+    {
+      "country": "Sri Lanka",
+      "iso3": "LKA",
+      "region": "South Asia",
+      "u5mr": 5.9,
+      "uhc_index": 72.0,
+      "health_spend_pc": 134.23654175,
+      "gdp_pc": 4545.36006870612,
+      "physicians": 1.136,
+      "u5_deaths": 1898.0
+    },
+    {
+      "country": "Lesotho",
+      "iso3": "LSO",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 60.0,
+      "uhc_index": 55.0,
+      "health_spend_pc": 122.63982391,
+      "gdp_pc": 1023.04227681523,
+      "physicians": 0.235,
+      "u5_deaths": 3308.0
+    },
+    {
+      "country": "Lithuania",
+      "iso3": "LTU",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.4,
+      "uhc_index": 78.0,
+      "health_spend_pc": 2232.47631836,
+      "gdp_pc": 29603.7772588256,
+      "physicians": 4.466,
+      "u5_deaths": 75.0
+    },
+    {
+      "country": "Luxembourg",
+      "iso3": "LUX",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.2,
+      "uhc_index": 83.0,
+      "health_spend_pc": 8169.91259766,
+      "gdp_pc": 137781.681659123,
+      "physicians": 2.984,
+      "u5_deaths": 15.0
+    },
+    {
+      "country": "Latvia",
+      "iso3": "LVA",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.5,
+      "uhc_index": 77.0,
+      "health_spend_pc": 1645.4152832,
+      "gdp_pc": 23578.9663562625,
+      "physicians": 3.398,
+      "u5_deaths": 36.0
+    },
+    {
+      "country": "Morocco",
+      "iso3": "MAR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 15.7,
+      "uhc_index": 65.0,
+      "health_spend_pc": 232.24751282,
+      "gdp_pc": 4153.1943359375,
+      "physicians": 0.74,
+      "u5_deaths": 9859.0
+    },
+    {
+      "country": "Monaco",
+      "iso3": "MCO",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.7,
+      "uhc_index": 85.0,
+      "health_spend_pc": 8004.16845703,
+      "gdp_pc": 288001.574856495,
+      "physicians": 8.609,
+      "u5_deaths": 1.0
+    },
+    {
+      "country": "Moldova",
+      "iso3": "MDA",
+      "region": "Europe & Central Asia",
+      "u5mr": 16.5,
+      "uhc_index": 71.0,
+      "health_spend_pc": 451.73007202,
+      "gdp_pc": 7578.90216348853,
+      "physicians": 4.016,
+      "u5_deaths": 538.0
+    },
+    {
+      "country": "Madagascar",
+      "iso3": "MDG",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 62.4,
+      "uhc_index": 33.0,
+      "health_spend_pc": 17.44003487,
+      "gdp_pc": 550.37875528856,
+      "physicians": 0.172,
+      "u5_deaths": 61923.0
+    },
+    {
+      "country": "Maldives",
+      "iso3": "MDV",
+      "region": "South Asia",
+      "u5mr": 5.4,
+      "uhc_index": 71.0,
+      "health_spend_pc": 1159.02819824,
+      "gdp_pc": 13379.3513577224,
+      "physicians": 2.235,
+      "u5_deaths": 31.0
+    },
+    {
+      "country": "Mexico",
+      "iso3": "MEX",
+      "region": "Latin America & Caribbean",
+      "u5mr": 13.1,
+      "uhc_index": 79.0,
+      "health_spend_pc": 760.98840332,
+      "gdp_pc": 13988.0423745241,
+      "physicians": 2.588,
+      "u5_deaths": 26500.0
+    },
+    {
+      "country": "Marshall Islands",
+      "iso3": "MHL",
+      "region": "East Asia & Pacific",
+      "u5mr": 26.7,
+      "uhc_index": 66.0,
+      "health_spend_pc": 894.21533203,
+      "gdp_pc": 7590.28443592202,
+      "physicians": 0.467,
+      "u5_deaths": 22.0
+    },
+    {
+      "country": "North Macedonia",
+      "iso3": "MKD",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.8,
+      "uhc_index": 69.0,
+      "health_spend_pc": 639.41693115,
+      "gdp_pc": 9291.8566035502,
+      "physicians": 2.944,
+      "u5_deaths": 48.0
+    },
+    {
+      "country": "Mali",
+      "iso3": "MLI",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 73.0,
+      "uhc_index": 41.0,
+      "health_spend_pc": 33.9802475,
+      "gdp_pc": 1093.2523323649,
+      "physicians": 0.188,
+      "u5_deaths": 68264.0
+    },
+    {
+      "country": "Malta",
+      "iso3": "MLT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 5.3,
+      "uhc_index": 82.0,
+      "health_spend_pc": 3623.4609375,
+      "gdp_pc": 44023.6341078148,
+      "physicians": 4.513,
+      "u5_deaths": 23.0
+    },
+    {
+      "country": "Myanmar",
+      "iso3": "MMR",
+      "region": "East Asia & Pacific",
+      "u5mr": 36.9,
+      "uhc_index": 52.0,
+      "health_spend_pc": 56.18909836,
+      "gdp_pc": 1359.05001560107,
+      "physicians": 0.757,
+      "u5_deaths": 33151.0
+    },
+    {
+      "country": "Montenegro",
+      "iso3": "MNE",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.4,
+      "uhc_index": 70.0,
+      "health_spend_pc": 1147.69787598,
+      "gdp_pc": 13270.1824401005,
+      "physicians": 2.783,
+      "u5_deaths": 17.0
+    },
+    {
+      "country": "Mongolia",
+      "iso3": "MNG",
+      "region": "East Asia & Pacific",
+      "u5mr": 13.4,
+      "uhc_index": 70.0,
+      "health_spend_pc": 359.60980225,
+      "gdp_pc": 6750.6301157724,
+      "physicians": 4.13,
+      "u5_deaths": 872.0
+    },
+    {
+      "country": "Mozambique",
+      "iso3": "MOZ",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 59.4,
+      "uhc_index": 50.0,
+      "health_spend_pc": 52.96166611,
+      "gdp_pc": 656.976148587772,
+      "physicians": 0.175,
+      "u5_deaths": 74215.0
+    },
+    {
+      "country": "Mauritania",
+      "iso3": "MRT",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 36.9,
+      "uhc_index": 40.0,
+      "health_spend_pc": 92.11444092,
+      "gdp_pc": 2104.54260769051,
+      "physicians": 0.261,
+      "u5_deaths": 6361.0
+    },
+    {
+      "country": "Mauritius",
+      "iso3": "MUS",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 15.4,
+      "uhc_index": 75.0,
+      "health_spend_pc": 616.20739746,
+      "gdp_pc": 11990.9355434317,
+      "physicians": 1.436,
+      "u5_deaths": 181.0
+    },
+    {
+      "country": "Malawi",
+      "iso3": "MWI",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 48.8,
+      "uhc_index": 52.0,
+      "health_spend_pc": 41.26664734,
+      "gdp_pc": 522.365366146003,
+      "physicians": 0.054,
+      "u5_deaths": 32177.0
+    },
+    {
+      "country": "Malaysia",
+      "iso3": "MYS",
+      "region": "East Asia & Pacific",
+      "u5mr": 8.3,
+      "uhc_index": 80.0,
+      "health_spend_pc": 450.33853149,
+      "gdp_pc": 11874.4273684245,
+      "physicians": 2.341,
+      "u5_deaths": 3638.0
+    },
+    {
+      "country": "Namibia",
+      "iso3": "NAM",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 39.5,
+      "uhc_index": 66.0,
+      "health_spend_pc": 397.09063721,
+      "gdp_pc": 4501.84849548225,
+      "physicians": 0.553,
+      "u5_deaths": 3038.0
+    },
+    {
+      "country": "Niger",
+      "iso3": "NER",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 110.7,
+      "uhc_index": 39.0,
+      "health_spend_pc": 26.01301575,
+      "gdp_pc": 729.856664168989,
+      "physicians": 0.038,
+      "u5_deaths": 118445.0
+    },
+    {
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 115.6,
+      "uhc_index": 47.0,
+      "health_spend_pc": 66.82009125,
+      "gdp_pc": 1084.16041805058,
+      "physicians": 0.38,
+      "u5_deaths": 855676.0
+    },
+    {
+      "country": "Nicaragua",
+      "iso3": "NIC",
+      "region": "Latin America & Caribbean",
+      "u5mr": 11.2,
+      "uhc_index": 70.0,
+      "health_spend_pc": 216.55238342,
+      "gdp_pc": 2847.87639497305,
+      "physicians": 0.682,
+      "u5_deaths": 1486.0
+    },
+    {
+      "country": "Netherlands",
+      "iso3": "NLD",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.9,
+      "uhc_index": 85.0,
+      "health_spend_pc": 6845.14208984,
+      "gdp_pc": 67465.3208126875,
+      "physicians": 3.876,
+      "u5_deaths": 661.0
+    },
+    {
+      "country": "Norway",
+      "iso3": "NOR",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.5,
+      "uhc_index": 89.0,
+      "health_spend_pc": 8296.35546875,
+      "gdp_pc": 89888.9535204758,
+      "physicians": 4.975,
+      "u5_deaths": 130.0
+    },
+    {
+      "country": "Nepal",
+      "iso3": "NPL",
+      "region": "South Asia",
+      "u5mr": 25.1,
+      "uhc_index": 58.0,
+      "health_spend_pc": 83.96018982,
+      "gdp_pc": 1460.28237984149,
+      "physicians": 1.011,
+      "u5_deaths": 14257.0
+    },
+    {
+      "country": "Naoero",
+      "iso3": "NRU",
+      "region": "East Asia & Pacific",
+      "u5mr": 8.3,
+      "uhc_index": 62.0,
+      "health_spend_pc": 2292.37329102,
+      "gdp_pc": 14048.163961344,
+      "physicians": 1.273,
+      "u5_deaths": 2.0
+    },
+    {
+      "country": "New Zealand",
+      "iso3": "NZL",
+      "region": "East Asia & Pacific",
+      "u5mr": 4.7,
+      "uhc_index": 89.0,
+      "health_spend_pc": 5022.03271484,
+      "gdp_pc": 49432.3626396797,
+      "physicians": 3.611,
+      "u5_deaths": 280.0
+    },
+    {
+      "country": "Oman",
+      "iso3": "OMN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 10.3,
+      "uhc_index": 73.0,
+      "health_spend_pc": 732.04089355,
+      "gdp_pc": 20285.2272765262,
+      "physicians": 1.992,
+      "u5_deaths": 884.0
+    },
+    {
+      "country": "Pakistan",
+      "iso3": "PAK",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 56.0,
+      "uhc_index": 56.0,
+      "health_spend_pc": 30.48608398,
+      "gdp_pc": 1479.47755241191,
+      "physicians": 1.16,
+      "u5_deaths": 381586.0
+    },
+    {
+      "country": "Panama",
+      "iso3": "PAN",
+      "region": "Latin America & Caribbean",
+      "u5mr": 15.3,
+      "uhc_index": 82.0,
+      "health_spend_pc": 1557.81286621,
+      "gdp_pc": 19161.218843129,
+      "physicians": 1.625,
+      "u5_deaths": 1092.0
+    },
+    {
+      "country": "Peru",
+      "iso3": "PER",
+      "region": "Latin America & Caribbean",
+      "u5mr": 12.9,
+      "uhc_index": 68.0,
+      "health_spend_pc": 445.52667236,
+      "gdp_pc": 8526.29665719783,
+      "physicians": 1.688,
+      "u5_deaths": 6955.0
+    },
+    {
+      "country": "Philippines",
+      "iso3": "PHL",
+      "region": "East Asia & Pacific",
+      "u5mr": 26.5,
+      "uhc_index": 69.0,
+      "health_spend_pc": 194.05484009,
+      "gdp_pc": 3985.29464669706,
+      "physicians": 0.792,
+      "u5_deaths": 48685.0
+    },
+    {
+      "country": "Palau",
+      "iso3": "PLW",
+      "region": "East Asia & Pacific",
+      "u5mr": 21.4,
+      "uhc_index": 75.0,
+      "health_spend_pc": 1683.8458252,
+      "gdp_pc": 18169.0767165866,
+      "physicians": 1.808,
+      "u5_deaths": 4.0
+    },
+    {
+      "country": "Papua New Guinea",
+      "iso3": "PNG",
+      "region": "East Asia & Pacific",
+      "u5mr": 39.4,
+      "uhc_index": 32.0,
+      "health_spend_pc": 85.15021515,
+      "gdp_pc": 2912.4914068385,
+      "physicians": 0.061,
+      "u5_deaths": 10037.0
+    },
+    {
+      "country": "Poland",
+      "iso3": "POL",
+      "region": "Europe & Central Asia",
+      "u5mr": 4.2,
+      "uhc_index": 82.0,
+      "health_spend_pc": 2014.12780762,
+      "gdp_pc": 25103.565661423,
+      "physicians": 4.031,
+      "u5_deaths": 1338.0
+    },
+    {
+      "country": "Korea, Dem. People's Rep.",
+      "iso3": "PRK",
+      "region": "East Asia & Pacific",
+      "u5mr": 16.7,
+      "uhc_index": 77.0,
+      "health_spend_pc": NaN,
+      "gdp_pc": NaN,
+      "physicians": 3.628,
+      "u5_deaths": 5697.0
+    },
+    {
+      "country": "Portugal",
+      "iso3": "PRT",
+      "region": "Europe & Central Asia",
+      "u5mr": 3.2,
+      "uhc_index": 83.0,
+      "health_spend_pc": 2971.03930664,
+      "gdp_pc": 29328.3067415343,
+      "physicians": 5.851,
+      "u5_deaths": 277.0
+    },
+    {
+      "country": "Paraguay",
+      "iso3": "PRY",
+      "region": "Latin America & Caribbean",
+      "u5mr": 16.3,
+      "uhc_index": 79.0,
+      "health_spend_pc": 526.5098877,
+      "gdp_pc": 6456.60723068562,
+      "physicians": 3.893,
+      "u5_deaths": 2227.0
+    },
+    {
+      "country": "West Bank and Gaza",
+      "iso3": "PSE",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 37.9,
+      "uhc_index": 65.0,
+      "health_spend_pc": 345.67965698,
+      "gdp_pc": 3028.25481286981,
+      "physicians": 2.168,
+      "u5_deaths": 5544.0
+    },
+    {
+      "country": "Qatar",
+      "iso3": "QAT",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 5.9,
+      "uhc_index": 84.0,
+      "health_spend_pc": 1804.35424805,
+      "gdp_pc": 75685.0865779973,
+      "physicians": 3.022,
+      "u5_deaths": 171.0
+    },
+    {
+      "country": "Romania",
+      "iso3": "ROU",
+      "region": "Europe & Central Asia",
+      "u5mr": 7.3,
+      "uhc_index": 77.0,
+      "health_spend_pc": 1050.99755859,
+      "gdp_pc": 20080.2096215595,
+      "physicians": 3.625,
+      "u5_deaths": 1340.0
+    },
+    {
+      "country": "Russian Federation",
+      "iso3": "RUS",
+      "region": "Europe & Central Asia",
+      "u5mr": 5.2,
+      "uhc_index": 81.0,
+      "health_spend_pc": 1003.33166504,
+      "gdp_pc": 14961.8974609375,
+      "physicians": 5.111,
+      "u5_deaths": 6759.0
+    },
+    {
+      "country": "Rwanda",
+      "iso3": "RWA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 37.7,
+      "uhc_index": 59.0,
+      "health_spend_pc": 52.65630722,
+      "gdp_pc": 1059.93709298801,
+      "physicians": 0.09,
+      "u5_deaths": 14910.0
+    },
+    {
+      "country": "Saudi Arabia",
+      "iso3": "SAU",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 6.0,
+      "uhc_index": 83.0,
+      "health_spend_pc": 1825.2545166,
+      "gdp_pc": 35527.786181866,
+      "physicians": 3.406,
+      "u5_deaths": 3241.0
+    },
+    {
+      "country": "Sudan",
+      "iso3": "SDN",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 61.6,
+      "uhc_index": 48.0,
+      "health_spend_pc": 21.0830822,
+      "gdp_pc": 984.607666015625,
+      "physicians": 0.25,
+      "u5_deaths": 101879.0
+    },
+    {
+      "country": "Senegal",
+      "iso3": "SEN",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 36.5,
+      "uhc_index": 48.0,
+      "health_spend_pc": 73.22670746,
+      "gdp_pc": 1738.73223822106,
+      "physicians": 0.109,
+      "u5_deaths": 19308.0
+    },
+    {
+      "country": "Singapore",
+      "iso3": "SGP",
+      "region": "East Asia & Pacific",
+      "u5mr": 2.7,
+      "uhc_index": 88.0,
+      "health_spend_pc": 3921.60253906,
+      "gdp_pc": 94896.5621495988,
+      "physicians": 2.834,
+      "u5_deaths": 128.0
+    },
+    {
+      "country": "Solomon Islands",
+      "iso3": "SLB",
+      "region": "East Asia & Pacific",
+      "u5mr": 20.0,
+      "uhc_index": 47.0,
+      "health_spend_pc": 111.35532379,
+      "gdp_pc": 1933.55538435227,
+      "physicians": 0.238,
+      "u5_deaths": 431.0
+    },
+    {
+      "country": "Sierra Leone",
+      "iso3": "SLE",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 90.5,
+      "uhc_index": 48.0,
+      "health_spend_pc": 35.76205063,
+      "gdp_pc": 806.654650274255,
+      "physicians": 0.134,
+      "u5_deaths": 23171.0
+    },
+    {
+      "country": "El Salvador",
+      "iso3": "SLV",
+      "region": "Latin America & Caribbean",
+      "u5mr": 10.0,
+      "uhc_index": 79.0,
+      "health_spend_pc": 500.69497681,
+      "gdp_pc": 5503.10317151907,
+      "physicians": 1.616,
+      "u5_deaths": 997.0
+    },
+    {
+      "country": "San Marino",
+      "iso3": "SMR",
+      "region": "Europe & Central Asia",
+      "u5mr": 1.3,
+      "uhc_index": 74.0,
+      "health_spend_pc": 3923.5234375,
+      "gdp_pc": 59871.3288101478,
+      "physicians": 4.629,
+      "u5_deaths": 0.0
+    },
+    {
+      "country": "Somalia, Fed. Rep.",
+      "iso3": "SOM",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 101.1,
+      "uhc_index": 30.0,
+      "health_spend_pc": 22.37065506,
+      "gdp_pc": 629.538899449007,
+      "physicians": 0.048,
+      "u5_deaths": 78271.0
+    },
+    {
+      "country": "Serbia",
+      "iso3": "SRB",
+      "region": "Europe & Central Asia",
+      "u5mr": 5.4,
+      "uhc_index": 73.0,
+      "health_spend_pc": 983.69372559,
+      "gdp_pc": 13677.7794863909,
+      "physicians": 3.099,
+      "u5_deaths": 323.0
+    },
+    {
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 96.7,
+      "uhc_index": 41.0,
+      "health_spend_pc": 72.75582886,
+      "gdp_pc": 1080.14718624765,
+      "physicians": 0.041,
+      "u5_deaths": 31993.0
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "iso3": "STP",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 13.6,
+      "uhc_index": 60.0,
+      "health_spend_pc": 171.05166626,
+      "gdp_pc": 3502.6176807171,
+      "physicians": 0.464,
+      "u5_deaths": 88.0
+    },
+    {
+      "country": "Suriname",
+      "iso3": "SUR",
+      "region": "Latin America & Caribbean",
+      "u5mr": 15.8,
+      "uhc_index": 74.0,
+      "health_spend_pc": 297.04589844,
+      "gdp_pc": 6961.78956060258,
+      "physicians": 1.355,
+      "u5_deaths": 171.0
+    },
+    {
+      "country": "Slovak Republic",
+      "iso3": "SVK",
+      "region": "Europe & Central Asia",
+      "u5mr": 6.3,
+      "uhc_index": 78.0,
+      "health_spend_pc": 1813.46618652,
+      "gdp_pc": 25992.6748502048,
+      "physicians": 3.697,
+      "u5_deaths": 328.0
+    },
+    {
+      "country": "Slovenia",
+      "iso3": "SVN",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.3,
+      "uhc_index": 84.0,
+      "health_spend_pc": 3370.53076172,
+      "gdp_pc": 34301.0318686594,
+      "physicians": 3.367,
+      "u5_deaths": 40.0
+    },
+    {
+      "country": "Sweden",
+      "iso3": "SWE",
+      "region": "Europe & Central Asia",
+      "u5mr": 2.4,
+      "uhc_index": 85.0,
+      "health_spend_pc": 6484.76464844,
+      "gdp_pc": 57222.7100565003,
+      "physicians": 4.408,
+      "u5_deaths": 240.0
+    },
+    {
+      "country": "Eswatini",
+      "iso3": "SWZ",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 45.1,
+      "uhc_index": 72.0,
+      "health_spend_pc": 296.04562378,
+      "gdp_pc": 3909.55892378182,
+      "physicians": 0.557,
+      "u5_deaths": 1323.0
+    },
+    {
+      "country": "Seychelles",
+      "iso3": "SYC",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 14.0,
+      "uhc_index": 80.0,
+      "health_spend_pc": 766.28778076,
+      "gdp_pc": 18364.5259678223,
+      "physicians": 6.598,
+      "u5_deaths": 24.0
+    },
+    {
+      "country": "Syrian Arab Republic",
+      "iso3": "SYR",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 18.4,
+      "uhc_index": 70.0,
+      "health_spend_pc": 33.34017944,
+      "gdp_pc": 1056.78264718197,
+      "physicians": 1.521,
+      "u5_deaths": 9991.0
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 97.3,
+      "uhc_index": 26.0,
+      "health_spend_pc": 47.43893051,
+      "gdp_pc": 980.668312111718,
+      "physicians": 0.085,
+      "u5_deaths": 78958.0
+    },
+    {
+      "country": "Togo",
+      "iso3": "TGO",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 56.1,
+      "uhc_index": 42.0,
+      "health_spend_pc": 59.60503769,
+      "gdp_pc": 1266.08777721447,
+      "physicians": 0.08,
+      "u5_deaths": 16109.0
+    },
+    {
+      "country": "Thailand",
+      "iso3": "THA",
+      "region": "East Asia & Pacific",
+      "u5mr": 9.0,
+      "uhc_index": 82.0,
+      "health_spend_pc": 326.50482178,
+      "gdp_pc": 7386.63615126055,
+      "physicians": 0.541,
+      "u5_deaths": 5285.0
+    },
+    {
+      "country": "Tajikistan",
+      "iso3": "TJK",
+      "region": "Europe & Central Asia",
+      "u5mr": 28.1,
+      "uhc_index": 72.0,
+      "health_spend_pc": 85.14702606,
+      "gdp_pc": 1362.02559981695,
+      "physicians": 1.87,
+      "u5_deaths": 7590.0
+    },
+    {
+      "country": "Turkmenistan",
+      "iso3": "TKM",
+      "region": "Europe & Central Asia",
+      "u5mr": 39.0,
+      "uhc_index": 81.0,
+      "health_spend_pc": 581.38220215,
+      "gdp_pc": 5904.25772576512,
+      "physicians": 1.93,
+      "u5_deaths": 6208.0
+    },
+    {
+      "country": "Timor-Leste",
+      "iso3": "TLS",
+      "region": "East Asia & Pacific",
+      "u5mr": 47.6,
+      "uhc_index": 48.0,
+      "health_spend_pc": 144.21452332,
+      "gdp_pc": 1331.9705130185,
+      "physicians": 0.752,
+      "u5_deaths": 1449.0
+    },
+    {
+      "country": "Tonga",
+      "iso3": "TON",
+      "region": "East Asia & Pacific",
+      "u5mr": 9.5,
+      "uhc_index": 71.0,
+      "health_spend_pc": 357.54415894,
+      "gdp_pc": 6215.38990974121,
+      "physicians": 1.014,
+      "u5_deaths": 23.0
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "iso3": "TTO",
+      "region": "Latin America & Caribbean",
+      "u5mr": 18.8,
+      "uhc_index": 75.0,
+      "health_spend_pc": 1276.33862305,
+      "gdp_pc": 18733.4110406494,
+      "physicians": 4.157,
+      "u5_deaths": 301.0
+    },
+    {
+      "country": "Tunisia",
+      "iso3": "TUN",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 12.1,
+      "uhc_index": 76.0,
+      "health_spend_pc": 317.70983887,
+      "gdp_pc": 4187.64079392362,
+      "physicians": 1.315,
+      "u5_deaths": 2027.0
+    },
+    {
+      "country": "Turkiye",
+      "iso3": "TUR",
+      "region": "Europe & Central Asia",
+      "u5mr": 9.6,
+      "uhc_index": 77.0,
+      "health_spend_pc": 547.8145752,
+      "gdp_pc": 15892.7157287241,
+      "physicians": 2.236,
+      "u5_deaths": 10356.0
+    },
+    {
+      "country": "Tuvalu",
+      "iso3": "TUV",
+      "region": "East Asia & Pacific",
+      "u5mr": 19.2,
+      "uhc_index": 65.0,
+      "health_spend_pc": 1723.56542969,
+      "gdp_pc": 5883.50257114002,
+      "physicians": 1.346,
+      "u5_deaths": 4.0
+    },
+    {
+      "country": "Tanzania",
+      "iso3": "TZA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 37.0,
+      "uhc_index": 49.0,
+      "health_spend_pc": 36.25619888,
+      "gdp_pc": 1192.60668945313,
+      "physicians": 0.134,
+      "u5_deaths": 86317.0
+    },
+    {
+      "country": "Uganda",
+      "iso3": "UGA",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 48.7,
+      "uhc_index": 54.0,
+      "health_spend_pc": 45.21318436,
+      "gdp_pc": 1077.91278438613,
+      "physicians": 0.191,
+      "u5_deaths": 82589.0
+    },
+    {
+      "country": "Ukraine",
+      "iso3": "UKR",
+      "region": "Europe & Central Asia",
+      "u5mr": 7.9,
+      "uhc_index": 80.0,
+      "health_spend_pc": 369.90487671,
+      "gdp_pc": 5391.62255859375,
+      "physicians": 3.531,
+      "u5_deaths": 1672.0
+    },
+    {
+      "country": "Uruguay",
+      "iso3": "URY",
+      "region": "Latin America & Caribbean",
+      "u5mr": 7.4,
+      "uhc_index": 85.0,
+      "health_spend_pc": 2076.09423828,
+      "gdp_pc": 24308.4954958447,
+      "physicians": 4.674,
+      "u5_deaths": 250.0
+    },
+    {
+      "country": "United States",
+      "iso3": "USA",
+      "region": "North America",
+      "u5mr": 6.5,
+      "uhc_index": 88.0,
+      "health_spend_pc": 13473.19335938,
+      "gdp_pc": 86169.6641581917,
+      "physicians": 3.681,
+      "u5_deaths": 23685.0
+    },
+    {
+      "country": "Uzbekistan",
+      "iso3": "UZB",
+      "region": "Europe & Central Asia",
+      "u5mr": 13.4,
+      "uhc_index": 79.0,
+      "health_spend_pc": 192.11869812,
+      "gdp_pc": 3337.45492058664,
+      "physicians": 2.805,
+      "u5_deaths": 12452.0
+    },
+    {
+      "country": "St. Vincent and the Grenadines",
+      "iso3": "VCT",
+      "region": "Latin America & Caribbean",
+      "u5mr": 11.3,
+      "uhc_index": 80.0,
+      "health_spend_pc": 469.20709229,
+      "gdp_pc": 11501.2265187188,
+      "physicians": 0.938,
+      "u5_deaths": 14.0
+    },
+    {
+      "country": "Venezuela, RB",
+      "iso3": "VEN",
+      "region": "Latin America & Caribbean",
+      "u5mr": 24.2,
+      "uhc_index": 75.0,
+      "health_spend_pc": 185.99124146,
+      "gdp_pc": 4244.45723136019,
+      "physicians": 1.664,
+      "u5_deaths": 10390.0
+    },
+    {
+      "country": "Viet Nam",
+      "iso3": "VNM",
+      "region": "East Asia & Pacific",
+      "u5mr": 17.3,
+      "uhc_index": 71.0,
+      "health_spend_pc": 197.19210815,
+      "gdp_pc": 4716.6599379632,
+      "physicians": 1.107,
+      "u5_deaths": 24085.0
+    },
+    {
+      "country": "Vanuatu",
+      "iso3": "VUT",
+      "region": "East Asia & Pacific",
+      "u5mr": 17.1,
+      "uhc_index": 52.0,
+      "health_spend_pc": 143.43753052,
+      "gdp_pc": 3959.87703462363,
+      "physicians": 0.164,
+      "u5_deaths": 154.0
+    },
+    {
+      "country": "Samoa",
+      "iso3": "WSM",
+      "region": "East Asia & Pacific",
+      "u5mr": 14.9,
+      "uhc_index": 62.0,
+      "health_spend_pc": 292.81085205,
+      "gdp_pc": 5392.87761915762,
+      "physicians": 0.561,
+      "u5_deaths": 82.0
+    },
+    {
+      "country": "Yemen, Rep.",
+      "iso3": "YEM",
+      "region": "Middle East, North Africa, Afghanistan & Pakistan",
+      "u5mr": 38.1,
+      "uhc_index": 43.0,
+      "health_spend_pc": 47.78109741,
+      "gdp_pc": 633.887202451545,
+      "physicians": 0.098,
+      "u5_deaths": 52477.0
+    },
+    {
+      "country": "South Africa",
+      "iso3": "ZAF",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 35.1,
+      "uhc_index": 74.0,
+      "health_spend_pc": 536.58843994,
+      "gdp_pc": 6267.186814093,
+      "physicians": 0.794,
+      "u5_deaths": 41435.0
+    },
+    {
+      "country": "Zambia",
+      "iso3": "ZMB",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 48.4,
+      "uhc_index": 62.0,
+      "health_spend_pc": 79.55635071,
+      "gdp_pc": 1187.10943350064,
+      "physicians": 0.324,
+      "u5_deaths": 32949.0
+    },
+    {
+      "country": "Zimbabwe",
+      "iso3": "ZWE",
+      "region": "Sub-Saharan Africa",
+      "u5mr": 64.7,
+      "uhc_index": 59.0,
+      "health_spend_pc": 62.92946243,
+      "gdp_pc": 2496.15514995576,
+      "physicians": 0.136,
+      "u5_deaths": 31802.0
+    }
+  ],
+  "uhc_u5mr_corr": -0.826,
+  "uhc_u5mr_pval": 0.0,
+  "uhc_partial_corr": -0.355,
+  "uhc_partial_pval": "4.35e-07",
+  "uhc_partial_n": 192,
+  "regression": {
+    "r_squared": 0.778,
+    "adj_r_squared": 0.776,
+    "n": 192,
+    "uhc_coef": -0.02357,
+    "uhc_pval": "4.67e-07",
+    "gdp_coef": -0.4324,
+    "gdp_pval": "2.94e-16"
+  },
+  "access_verdict": "Yes -- UHC coverage remains a statistically significant predictor of child mortality even after controlling for national income.",
+  "hspend_u5mr_corr": -0.866,
+  "hspend_u5mr_pval": 0.0,
+  "improvers": [
+    {
+      "country": "North Macedonia",
+      "iso3": "MKD",
+      "u5mr_2015": 11.1,
+      "u5mr_latest": 2.8,
+      "pct_decline": -74.77477477477478
+    },
+    {
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "u5mr_2015": 240.8,
+      "u5mr_latest": 96.7,
+      "pct_decline": -59.84219269102991
+    },
+    {
+      "country": "Naoero",
+      "iso3": "NRU",
+      "u5mr_2015": 17.5,
+      "u5mr_latest": 8.3,
+      "pct_decline": -52.57142857142857
+    },
+    {
+      "country": "Latvia",
+      "iso3": "LVA",
+      "u5mr_2015": 5.1,
+      "u5mr_latest": 2.5,
+      "pct_decline": -50.98039215686274
+    },
+    {
+      "country": "Syrian Arab Republic",
+      "iso3": "SYR",
+      "u5mr_2015": 37.1,
+      "u5mr_latest": 18.4,
+      "pct_decline": -50.40431266846361
+    },
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "u5mr_2015": 10.7,
+      "u5mr_latest": 5.7,
+      "pct_decline": -46.72897196261682
+    },
+    {
+      "country": "Maldives",
+      "iso3": "MDV",
+      "u5mr_2015": 9.9,
+      "u5mr_latest": 5.4,
+      "pct_decline": -45.45454545454545
+    },
+    {
+      "country": "Belarus",
+      "iso3": "BLR",
+      "u5mr_2015": 4.1,
+      "u5mr_latest": 2.3,
+      "pct_decline": -43.90243902439025
+    },
+    {
+      "country": "Montenegro",
+      "iso3": "MNE",
+      "u5mr_2015": 4.2,
+      "u5mr_latest": 2.4,
+      "pct_decline": -42.85714285714286
+    },
+    {
+      "country": "Cabo Verde",
+      "iso3": "CPV",
+      "u5mr_2015": 19.2,
+      "u5mr_latest": 11.1,
+      "pct_decline": -42.1875
+    }
+  ],
+  "furthest": [
+    {
+      "country": "Nigeria",
+      "iso3": "NGA",
+      "u5mr_2015": 117.8,
+      "u5mr_latest": 115.6,
+      "projected_2030": 114.2,
+      "latest_year": 2024
+    },
+    {
+      "country": "Niger",
+      "iso3": "NER",
+      "u5mr_2015": 125.4,
+      "u5mr_latest": 110.7,
+      "projected_2030": 101.9,
+      "latest_year": 2024
+    },
+    {
+      "country": "Somalia, Fed. Rep.",
+      "iso3": "SOM",
+      "u5mr_2015": 134.3,
+      "u5mr_latest": 101.1,
+      "projected_2030": 83.7,
+      "latest_year": 2024
+    },
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "u5mr_2015": 128.7,
+      "u5mr_latest": 97.3,
+      "projected_2030": 80.7,
+      "latest_year": 2024
+    },
+    {
+      "country": "South Sudan",
+      "iso3": "SSD",
+      "u5mr_2015": 240.8,
+      "u5mr_latest": 96.7,
+      "projected_2030": 52.6,
+      "latest_year": 2024
+    },
+    {
+      "country": "Guinea",
+      "iso3": "GIN",
+      "u5mr_2015": 113.7,
+      "u5mr_latest": 92.1,
+      "projected_2030": 80.0,
+      "latest_year": 2024
+    },
+    {
+      "country": "Sierra Leone",
+      "iso3": "SLE",
+      "u5mr_2015": 136.8,
+      "u5mr_latest": 90.5,
+      "projected_2030": 68.7,
+      "latest_year": 2024
+    },
+    {
+      "country": "Central African Republic",
+      "iso3": "CAF",
+      "u5mr_2015": 113.7,
+      "u5mr_latest": 89.7,
+      "projected_2030": 76.6,
+      "latest_year": 2024
+    },
+    {
+      "country": "Congo, Dem. Rep.",
+      "iso3": "COD",
+      "u5mr_2015": 91.9,
+      "u5mr_latest": 89.7,
+      "projected_2030": 88.3,
+      "latest_year": 2024
+    },
+    {
+      "country": "Liberia",
+      "iso3": "LBR",
+      "u5mr_2015": 93.2,
+      "u5mr_latest": 86.4,
+      "projected_2030": 82.1,
+      "latest_year": 2024
+    },
+    {
+      "country": "Burkina Faso",
+      "iso3": "BFA",
+      "u5mr_2015": 100.8,
+      "u5mr_latest": 74.9,
+      "projected_2030": 61.4,
+      "latest_year": 2024
+    },
+    {
+      "country": "Benin",
+      "iso3": "BEN",
+      "u5mr_2015": 96.1,
+      "u5mr_latest": 74.7,
+      "projected_2030": 63.2,
+      "latest_year": 2024
+    },
+    {
+      "country": "Mali",
+      "iso3": "MLI",
+      "u5mr_2015": 109.7,
+      "u5mr_latest": 73.0,
+      "projected_2030": 55.6,
+      "latest_year": 2024
+    },
+    {
+      "country": "Equatorial Guinea",
+      "iso3": "GNQ",
+      "u5mr_2015": 92.1,
+      "u5mr_latest": 68.0,
+      "projected_2030": 55.5,
+      "latest_year": 2024
+    },
+    {
+      "country": "Guinea-Bissau",
+      "iso3": "GNB",
+      "u5mr_2015": 91.6,
+      "u5mr_latest": 67.3,
+      "projected_2030": 54.8,
+      "latest_year": 2024
+    }
+  ],
+  "sex_gap": [
+    {
+      "year": 2000,
+      "female": 74.6,
+      "male": 78.6,
+      "gap": 4.0
+    },
+    {
+      "year": 2001,
+      "female": 72.3,
+      "male": 76.2,
+      "gap": 3.9
+    },
+    {
+      "year": 2002,
+      "female": 69.3,
+      "male": 73.2,
+      "gap": 3.9
+    },
+    {
+      "year": 2003,
+      "female": 66.3,
+      "male": 70.2,
+      "gap": 3.9
+    },
+    {
+      "year": 2004,
+      "female": 63.6,
+      "male": 67.9,
+      "gap": 4.3
+    },
+    {
+      "year": 2005,
+      "female": 60.1,
+      "male": 64.3,
+      "gap": 4.2
+    },
+    {
+      "year": 2006,
+      "female": 57.3,
+      "male": 61.6,
+      "gap": 4.3
+    },
+    {
+      "year": 2007,
+      "female": 54.8,
+      "male": 59.0,
+      "gap": 4.2
+    },
+    {
+      "year": 2008,
+      "female": 52.5,
+      "male": 56.7,
+      "gap": 4.2
+    },
+    {
+      "year": 2009,
+      "female": 50.7,
+      "male": 54.9,
+      "gap": 4.2
+    },
+    {
+      "year": 2010,
+      "female": 48.4,
+      "male": 52.6,
+      "gap": 4.2
+    },
+    {
+      "year": 2011,
+      "female": 47.3,
+      "male": 51.5,
+      "gap": 4.2
+    },
+    {
+      "year": 2012,
+      "female": 44.5,
+      "male": 48.7,
+      "gap": 4.2
+    },
+    {
+      "year": 2013,
+      "female": 42.8,
+      "male": 47.1,
+      "gap": 4.3
+    },
+    {
+      "year": 2014,
+      "female": 41.7,
+      "male": 45.9,
+      "gap": 4.2
+    },
+    {
+      "year": 2015,
+      "female": 40.6,
+      "male": 44.9,
+      "gap": 4.3
+    },
+    {
+      "year": 2016,
+      "female": 39.5,
+      "male": 43.8,
+      "gap": 4.3
+    },
+    {
+      "year": 2017,
+      "female": 38.6,
+      "male": 43.0,
+      "gap": 4.4
+    },
+    {
+      "year": 2018,
+      "female": 37.6,
+      "male": 42.1,
+      "gap": 4.5
+    },
+    {
+      "year": 2019,
+      "female": 37.2,
+      "male": 41.7,
+      "gap": 4.5
+    },
+    {
+      "year": 2020,
+      "female": 36.7,
+      "male": 41.4,
+      "gap": 4.7
+    },
+    {
+      "year": 2021,
+      "female": 37.1,
+      "male": 41.9,
+      "gap": 4.8
+    },
+    {
+      "year": 2022,
+      "female": 37.5,
+      "male": 42.3,
+      "gap": 4.8
+    },
+    {
+      "year": 2023,
+      "female": 35.8,
+      "male": 40.7,
+      "gap": 4.9
+    },
+    {
+      "year": 2024,
+      "female": 34.9,
+      "male": 39.7,
+      "gap": 4.8
+    }
+  ]
+}

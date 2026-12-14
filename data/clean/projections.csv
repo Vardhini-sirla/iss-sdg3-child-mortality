@@ -1,0 +1,197 @@
+country,iso3,region,income_level,u5mr_2015,u5mr_latest,latest_year,arr_pct,projected_2030,u5_deaths,status
+Afghanistan,AFG,"Middle East, North Africa, Afghanistan & Pakistan",Low income,71.9,53.0,2024,3.33,43.2,77768.0,Off track
+Angola,AGO,Sub-Saharan Africa,Lower middle income,61.8,49.0,2024,2.55,42.0,67003.0,Off track
+Albania,ALB,Europe & Central Asia,Upper middle income,9.6,9.2,2024,0.47,8.9,264.0,Achieved
+Andorra,AND,Europe & Central Asia,High income,3.5,2.5,2024,3.67,2.0,1.0,Achieved
+United Arab Emirates,ARE,"Middle East, North Africa, Afghanistan & Pakistan",High income,7.6,4.8,2024,4.98,3.5,498.0,Achieved
+Argentina,ARG,Latin America & Caribbean,Upper middle income,11.7,9.5,2024,2.29,8.3,4839.0,Achieved
+Armenia,ARM,Europe & Central Asia,Upper middle income,14.7,9.6,2024,4.62,7.2,339.0,Achieved
+Antigua and Barbuda,ATG,Latin America & Caribbean,High income,11.0,9.1,2024,2.08,8.0,10.0,Achieved
+Australia,AUS,East Asia & Pacific,High income,3.9,3.6,2024,0.89,3.4,1097.0,Achieved
+Austria,AUT,Europe & Central Asia,High income,3.7,3.3,2024,1.26,3.1,258.0,Achieved
+Azerbaijan,AZE,Europe & Central Asia,Upper middle income,27.9,17.9,2024,4.81,13.3,2272.0,Achieved
+Burundi,BDI,Sub-Saharan Africa,Low income,66.9,47.1,2024,3.82,37.3,21573.0,Off track
+Belgium,BEL,Europe & Central Asia,High income,4.1,3.7,2024,1.13,3.5,385.0,Achieved
+Benin,BEN,Sub-Saharan Africa,Lower middle income,96.1,74.7,2024,2.76,63.2,35304.0,Off track
+Burkina Faso,BFA,Sub-Saharan Africa,Low income,100.8,74.9,2024,3.25,61.4,54009.0,Off track
+Bangladesh,BGD,South Asia,Lower middle income,38.5,30.5,2024,2.55,26.1,105414.0,Off track
+Bulgaria,BGR,Europe & Central Asia,High income,8.2,5.7,2024,3.96,4.5,354.0,Achieved
+Bahrain,BHR,"Middle East, North Africa, Afghanistan & Pakistan",High income,7.7,8.8,2024,-1.49,9.6,171.0,Achieved
+"Bahamas, The",BHS,Latin America & Caribbean,High income,14.0,12.4,2024,1.34,11.4,54.0,Achieved
+Bosnia and Herzegovina,BIH,Europe & Central Asia,Upper middle income,6.7,6.9,2024,-0.33,7.0,172.0,Achieved
+Belarus,BLR,Europe & Central Asia,Upper middle income,4.1,2.3,2024,6.22,1.6,157.0,Achieved
+Belize,BLZ,Latin America & Caribbean,Upper middle income,15.6,12.7,2024,2.26,11.1,94.0,Achieved
+Bolivia,BOL,Latin America & Caribbean,Lower middle income,26.7,15.7,2024,5.73,11.0,4080.0,Achieved
+Brazil,BRA,Latin America & Caribbean,Upper middle income,16.0,14.2,2024,1.32,13.1,36892.0,Achieved
+Barbados,BRB,Latin America & Caribbean,High income,12.8,9.8,2024,2.92,8.2,31.0,Achieved
+Brunei Darussalam,BRN,East Asia & Pacific,High income,10.7,9.9,2024,0.86,9.4,62.0,Achieved
+Bhutan,BTN,South Asia,Lower middle income,29.2,17.2,2024,5.71,12.1,170.0,Achieved
+Botswana,BWA,Sub-Saharan Africa,Upper middle income,46.7,33.3,2024,3.69,26.6,2032.0,Off track
+Central African Republic,CAF,Sub-Saharan Africa,Low income,113.7,89.7,2024,2.6,76.6,20555.0,Off track
+Canada,CAN,North America,High income,5.3,5.4,2024,-0.21,5.5,1949.0,Achieved
+Switzerland,CHE,Europe & Central Asia,High income,4.3,3.9,2024,1.08,3.7,323.0,Achieved
+Chile,CHL,Latin America & Caribbean,High income,7.9,6.8,2024,1.65,6.2,1189.0,Achieved
+China,CHN,East Asia & Pacific,Upper middle income,10.7,5.7,2024,6.76,3.7,53968.0,Achieved
+Cote d'Ivoire,CIV,Sub-Saharan Africa,Lower middle income,85.5,64.5,2024,3.08,53.5,63784.0,Off track
+Cameroon,CMR,Sub-Saharan Africa,Lower middle income,88.5,64.8,2024,3.4,52.6,61508.0,Off track
+"Congo, Dem. Rep.",COD,Sub-Saharan Africa,Low income,91.9,89.7,2024,0.27,88.3,385039.0,Off track
+"Congo, Rep.",COG,Sub-Saharan Africa,Lower middle income,52.7,39.1,2024,3.26,32.0,7367.0,Off track
+Colombia,COL,Latin America & Caribbean,Upper middle income,15.5,11.5,2024,3.26,9.4,8107.0,Achieved
+Comoros,COM,Sub-Saharan Africa,Lower middle income,48.9,39.0,2024,2.48,33.5,945.0,Off track
+Cabo Verde,CPV,Sub-Saharan Africa,Upper middle income,19.2,11.1,2024,5.91,7.7,72.0,Achieved
+Costa Rica,CRI,Latin America & Caribbean,High income,9.0,10.4,2024,-1.62,11.5,541.0,Achieved
+Cuba,CUB,Latin America & Caribbean,Upper middle income,6.1,8.6,2024,-3.89,10.8,823.0,Achieved
+Cyprus,CYP,Europe & Central Asia,High income,2.5,5.0,2024,-8.01,7.9,72.0,Achieved
+Czechia,CZE,Europe & Central Asia,High income,3.2,2.6,2024,2.28,2.3,243.0,Achieved
+Germany,DEU,Europe & Central Asia,High income,3.9,3.7,2024,0.58,3.6,2691.0,Achieved
+Djibouti,DJI,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,65.2,48.9,2024,3.15,40.4,1173.0,Off track
+Dominica,DMA,Latin America & Caribbean,Upper middle income,29.2,35.7,2024,-2.26,40.8,26.0,Off track
+Denmark,DNK,Europe & Central Asia,High income,4.1,4.0,2024,0.27,3.9,231.0,Achieved
+Dominican Republic,DOM,Latin America & Caribbean,Upper middle income,34.9,30.6,2024,1.45,28.0,6181.0,Off track
+Algeria,DZA,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,24.9,21.6,2024,1.57,19.6,19422.0,Achieved
+Ecuador,ECU,Latin America & Caribbean,Upper middle income,15.3,12.9,2024,1.88,11.5,3489.0,Achieved
+"Egypt, Arab Rep.",EGY,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,26.5,22.4,2024,1.85,20.0,53943.0,Achieved
+Eritrea,ERI,Sub-Saharan Africa,Low income,46.4,34.3,2024,3.3,28.0,3392.0,Off track
+Spain,ESP,Europe & Central Asia,High income,3.3,3.2,2024,0.34,3.1,1073.0,Achieved
+Estonia,EST,Europe & Central Asia,High income,3.2,2.0,2024,5.09,1.5,23.0,Achieved
+Ethiopia,ETH,Sub-Saharan Africa,Low income,64.4,44.5,2024,4.02,34.8,181228.0,Off track
+Finland,FIN,Europe & Central Asia,High income,2.5,2.4,2024,0.45,2.3,104.0,Achieved
+Fiji,FJI,East Asia & Pacific,Upper middle income,20.9,29.1,2024,-3.75,36.3,485.0,Off track
+France,FRA,Europe & Central Asia,High income,4.2,4.3,2024,-0.26,4.4,2815.0,Achieved
+"Micronesia, Fed. Sts.",FSM,East Asia & Pacific,Upper middle income,29.8,22.4,2024,3.12,18.5,56.0,Achieved
+Gabon,GAB,Sub-Saharan Africa,Upper middle income,44.4,32.6,2024,3.37,26.5,2235.0,Off track
+United Kingdom,GBR,Europe & Central Asia,High income,4.5,4.7,2024,-0.48,4.8,3213.0,Achieved
+Georgia,GEO,Europe & Central Asia,Upper middle income,10.6,8.6,2024,2.3,7.5,377.0,Achieved
+Ghana,GHA,Sub-Saharan Africa,Lower middle income,52.5,35.9,2024,4.14,27.9,31720.0,Off track
+Guinea,GIN,Sub-Saharan Africa,Lower middle income,113.7,92.1,2024,2.31,80.0,44394.0,Off track
+"Gambia, The",GMB,Sub-Saharan Africa,Low income,58.9,42.4,2024,3.59,34.1,3451.0,Off track
+Guinea-Bissau,GNB,Sub-Saharan Africa,Low income,91.6,67.3,2024,3.37,54.8,4312.0,Off track
+Equatorial Guinea,GNQ,Sub-Saharan Africa,Upper middle income,92.1,68.0,2024,3.31,55.5,3727.0,Off track
+Greece,GRC,Europe & Central Asia,High income,4.3,3.8,2024,1.36,3.5,282.0,Achieved
+Grenada,GRD,Latin America & Caribbean,Upper middle income,17.5,18.0,2024,-0.31,18.3,24.0,Achieved
+Guatemala,GTM,Latin America & Caribbean,Upper middle income,28.1,20.5,2024,3.44,16.6,7745.0,Achieved
+Guyana,GUY,Latin America & Caribbean,High income,33.3,25.2,2024,3.05,20.9,419.0,On track
+Honduras,HND,Latin America & Caribbean,Lower middle income,20.3,15.0,2024,3.31,12.3,3489.0,Achieved
+Croatia,HRV,Europe & Central Asia,High income,4.9,5.6,2024,-1.49,6.1,181.0,Achieved
+Haiti,HTI,Latin America & Caribbean,Lower middle income,69.1,52.8,2024,2.95,44.1,13583.0,Off track
+Hungary,HUN,Europe & Central Asia,High income,5.1,3.7,2024,3.5,3.0,319.0,Achieved
+Indonesia,IDN,East Asia & Pacific,Upper middle income,26.1,17.7,2024,4.22,13.7,79142.0,Achieved
+India,IND,South Asia,Lower middle income,43.7,26.6,2024,5.37,19.1,615030.0,On track
+Ireland,IRL,Europe & Central Asia,High income,3.7,3.9,2024,-0.59,4.0,206.0,Achieved
+"Iran, Islamic Rep.",IRN,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,15.5,11.3,2024,3.45,9.2,13192.0,Achieved
+Iraq,IRQ,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,29.3,21.8,2024,3.23,17.9,25396.0,Achieved
+Iceland,ISL,Europe & Central Asia,High income,2.6,2.8,2024,-0.83,2.9,12.0,Achieved
+Israel,ISR,"Middle East, North Africa, Afghanistan & Pakistan",High income,3.9,3.3,2024,1.84,3.0,576.0,Achieved
+Italy,ITA,Europe & Central Asia,High income,3.5,2.7,2024,2.84,2.3,1047.0,Achieved
+Jamaica,JAM,Latin America & Caribbean,Upper middle income,18.7,17.8,2024,0.55,17.2,583.0,Achieved
+Jordan,JOR,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,16.5,12.9,2024,2.7,10.9,3048.0,Achieved
+Japan,JPN,East Asia & Pacific,High income,2.8,2.4,2024,1.7,2.2,1863.0,Achieved
+Kazakhstan,KAZ,Europe & Central Asia,Upper middle income,11.9,9.4,2024,2.59,8.0,3876.0,Achieved
+Kenya,KEN,Sub-Saharan Africa,Lower middle income,46.8,38.8,2024,2.06,34.2,58200.0,Off track
+Kyrgyz Republic,KGZ,Europe & Central Asia,Lower middle income,22.3,16.8,2024,3.1,13.9,2532.0,Achieved
+Cambodia,KHM,East Asia & Pacific,Lower middle income,29.6,18.4,2024,5.15,13.4,6629.0,Achieved
+Kiribati,KIR,East Asia & Pacific,Lower middle income,58.6,53.1,2024,1.09,49.7,181.0,Off track
+St. Kitts and Nevis,KNA,Latin America & Caribbean,High income,19.4,15.9,2024,2.19,13.9,9.0,Achieved
+"Korea, Rep.",KOR,East Asia & Pacific,High income,3.5,2.8,2024,2.45,2.4,679.0,Achieved
+Kuwait,KWT,"Middle East, North Africa, Afghanistan & Pakistan",High income,9.1,8.1,2024,1.29,7.5,395.0,Achieved
+Lao PDR,LAO,East Asia & Pacific,Lower middle income,44.4,29.4,2024,4.48,22.3,4762.0,On track
+Lebanon,LBN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,12.9,17.6,2024,-3.51,21.7,1639.0,Achieved
+Liberia,LBR,Sub-Saharan Africa,Low income,93.2,86.4,2024,0.84,82.1,14534.0,Off track
+Libya,LBY,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,13.3,9.8,2024,3.34,8.0,1209.0,Achieved
+St. Lucia,LCA,Latin America & Caribbean,Upper middle income,18.7,17.2,2024,0.92,16.3,35.0,Achieved
+Sri Lanka,LKA,South Asia,Upper middle income,8.7,5.9,2024,4.22,4.6,1898.0,Achieved
+Lesotho,LSO,Sub-Saharan Africa,Lower middle income,75.1,60.0,2024,2.46,51.7,3308.0,Off track
+Lithuania,LTU,Europe & Central Asia,High income,5.0,3.4,2024,4.19,2.6,75.0,Achieved
+Luxembourg,LUX,Europe & Central Asia,High income,2.5,2.2,2024,1.41,2.0,15.0,Achieved
+Latvia,LVA,Europe & Central Asia,High income,5.1,2.5,2024,7.62,1.6,36.0,Achieved
+Morocco,MAR,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,23.1,15.7,2024,4.2,12.1,9859.0,Achieved
+Monaco,MCO,Europe & Central Asia,High income,3.5,2.7,2024,2.84,2.3,1.0,Achieved
+Moldova,MDA,Europe & Central Asia,Upper middle income,15.6,16.5,2024,-0.63,17.1,538.0,Achieved
+Madagascar,MDG,Sub-Saharan Africa,Low income,65.3,62.4,2024,0.5,60.5,61923.0,Off track
+Maldives,MDV,South Asia,Upper middle income,9.9,5.4,2024,6.51,3.6,31.0,Achieved
+Mexico,MEX,Latin America & Caribbean,Upper middle income,16.6,13.1,2024,2.6,11.2,26500.0,Achieved
+Marshall Islands,MHL,East Asia & Pacific,Upper middle income,35.2,26.7,2024,3.02,22.2,22.0,On track
+North Macedonia,MKD,Europe & Central Asia,Upper middle income,11.1,2.8,2024,14.19,1.1,48.0,Achieved
+Mali,MLI,Sub-Saharan Africa,Low income,109.7,73.0,2024,4.42,55.6,68264.0,Off track
+Malta,MLT,"Middle East, North Africa, Afghanistan & Pakistan",High income,6.6,5.3,2024,2.41,4.6,23.0,Achieved
+Myanmar,MMR,East Asia & Pacific,Lower middle income,50.5,36.9,2024,3.43,29.9,33151.0,Off track
+Montenegro,MNE,Europe & Central Asia,Upper middle income,4.2,2.4,2024,6.03,1.7,17.0,Achieved
+Mongolia,MNG,East Asia & Pacific,Upper middle income,19.4,13.4,2024,4.03,10.5,872.0,Achieved
+Mozambique,MOZ,Sub-Saharan Africa,Low income,75.8,59.4,2024,2.67,50.5,74215.0,Off track
+Mauritania,MRT,Sub-Saharan Africa,Lower middle income,49.1,36.9,2024,3.12,30.5,6361.0,Off track
+Mauritius,MUS,Sub-Saharan Africa,Upper middle income,14.5,15.4,2024,-0.67,16.0,181.0,Achieved
+Malawi,MWI,Sub-Saharan Africa,Low income,57.4,48.8,2024,1.79,43.8,32177.0,Off track
+Malaysia,MYS,East Asia & Pacific,Upper middle income,8.2,8.3,2024,-0.13,8.4,3638.0,Achieved
+Namibia,NAM,Sub-Saharan Africa,Lower middle income,51.8,39.5,2024,2.97,33.0,3038.0,Off track
+Niger,NER,Sub-Saharan Africa,Low income,125.4,110.7,2024,1.38,101.9,118445.0,Off track
+Nigeria,NGA,Sub-Saharan Africa,Lower middle income,117.8,115.6,2024,0.21,114.2,855676.0,Off track
+Nicaragua,NIC,Latin America & Caribbean,Lower middle income,17.2,11.2,2024,4.65,8.4,1486.0,Achieved
+Netherlands,NLD,Europe & Central Asia,High income,4.1,3.9,2024,0.55,3.8,661.0,Achieved
+Norway,NOR,Europe & Central Asia,High income,2.7,2.5,2024,0.85,2.4,130.0,Achieved
+Nepal,NPL,South Asia,Lower middle income,37.8,25.1,2024,4.45,19.1,14257.0,On track
+Naoero,NRU,East Asia & Pacific,High income,17.5,8.3,2024,7.95,5.0,2.0,Achieved
+New Zealand,NZL,East Asia & Pacific,High income,5.6,4.7,2024,1.93,4.2,280.0,Achieved
+Oman,OMN,"Middle East, North Africa, Afghanistan & Pakistan",High income,11.1,10.3,2024,0.83,9.8,884.0,Achieved
+Pakistan,PAK,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,74.8,56.0,2024,3.17,46.2,381586.0,Off track
+Panama,PAN,Latin America & Caribbean,High income,17.1,15.3,2024,1.23,14.2,1092.0,Achieved
+Peru,PER,Latin America & Caribbean,Upper middle income,16.6,12.9,2024,2.76,10.9,6955.0,Achieved
+Philippines,PHL,East Asia & Pacific,Upper middle income,27.9,26.5,2024,0.57,25.6,48685.0,Off track
+Palau,PLW,East Asia & Pacific,High income,21.3,21.4,2024,-0.05,21.5,4.0,Achieved
+Papua New Guinea,PNG,East Asia & Pacific,Lower middle income,57.3,39.4,2024,4.08,30.7,10037.0,Off track
+Poland,POL,Europe & Central Asia,High income,4.9,4.2,2024,1.7,3.8,1338.0,Achieved
+"Korea, Dem. People's Rep.",PRK,East Asia & Pacific,Low income,21.4,16.7,2024,2.72,14.2,5697.0,Achieved
+Portugal,PRT,Europe & Central Asia,High income,3.6,3.2,2024,1.3,3.0,277.0,Achieved
+Paraguay,PRY,Latin America & Caribbean,Upper middle income,21.9,16.3,2024,3.23,13.4,2227.0,Achieved
+West Bank and Gaza,PSE,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,18.2,37.9,2024,-8.49,61.8,5544.0,Off track
+Qatar,QAT,"Middle East, North Africa, Afghanistan & Pakistan",High income,7.8,5.9,2024,3.05,4.9,171.0,Achieved
+Romania,ROU,Europe & Central Asia,High income,9.2,7.3,2024,2.54,6.3,1340.0,Achieved
+Russian Federation,RUS,Europe & Central Asia,High income,8.2,5.2,2024,4.93,3.8,6759.0,Achieved
+Rwanda,RWA,Sub-Saharan Africa,Low income,47.3,37.7,2024,2.49,32.4,14910.0,Off track
+Saudi Arabia,SAU,"Middle East, North Africa, Afghanistan & Pakistan",High income,9.0,6.0,2024,4.41,4.6,3241.0,Achieved
+Sudan,SDN,Sub-Saharan Africa,Low income,63.5,61.6,2024,0.34,60.4,101879.0,Off track
+Senegal,SEN,Sub-Saharan Africa,Lower middle income,52.2,36.5,2024,3.9,28.8,19308.0,Off track
+Singapore,SGP,East Asia & Pacific,High income,2.7,2.7,2024,0.0,2.7,128.0,Achieved
+Solomon Islands,SLB,East Asia & Pacific,Lower middle income,25.0,20.0,2024,2.45,17.2,431.0,Achieved
+Sierra Leone,SLE,Sub-Saharan Africa,Low income,136.8,90.5,2024,4.49,68.7,23171.0,Off track
+El Salvador,SLV,Latin America & Caribbean,Upper middle income,14.6,10.0,2024,4.12,7.8,997.0,Achieved
+San Marino,SMR,Europe & Central Asia,High income,1.9,1.3,2024,4.13,1.0,0.0,Achieved
+"Somalia, Fed. Rep.",SOM,Sub-Saharan Africa,Low income,134.3,101.1,2024,3.11,83.7,78271.0,Off track
+Serbia,SRB,Europe & Central Asia,Upper middle income,6.3,5.4,2024,1.7,4.9,323.0,Achieved
+South Sudan,SSD,Sub-Saharan Africa,Low income,240.8,96.7,2024,9.64,52.6,31993.0,Off track
+Sao Tome and Principe,STP,Sub-Saharan Africa,Lower middle income,23.3,13.6,2024,5.81,9.5,88.0,Achieved
+Suriname,SUR,Latin America & Caribbean,Upper middle income,20.6,15.8,2024,2.9,13.2,171.0,Achieved
+Slovak Republic,SVK,Europe & Central Asia,High income,6.2,6.3,2024,-0.18,6.4,328.0,Achieved
+Slovenia,SVN,Europe & Central Asia,High income,2.6,2.3,2024,1.35,2.1,40.0,Achieved
+Sweden,SWE,Europe & Central Asia,High income,2.9,2.4,2024,2.08,2.1,240.0,Achieved
+Eswatini,SWZ,Sub-Saharan Africa,Lower middle income,57.5,45.1,2024,2.66,38.4,1323.0,Off track
+Seychelles,SYC,Sub-Saharan Africa,High income,14.6,14.0,2024,0.47,13.6,24.0,Achieved
+Syrian Arab Republic,SYR,"Middle East, North Africa, Afghanistan & Pakistan",Low income,37.1,18.4,2024,7.5,11.5,9991.0,Achieved
+Turks and Caicos Islands,TCA,Latin America & Caribbean,High income,6.2,4.7,2024,3.03,3.9,2.0,Achieved
+Chad,TCD,Sub-Saharan Africa,Low income,128.7,97.3,2024,3.06,80.7,78958.0,Off track
+Togo,TGO,Sub-Saharan Africa,Lower middle income,75.2,56.1,2024,3.2,46.1,16109.0,Off track
+Thailand,THA,East Asia & Pacific,Upper middle income,11.9,9.0,2024,3.06,7.5,5285.0,Achieved
+Tajikistan,TJK,Europe & Central Asia,Lower middle income,32.2,28.1,2024,1.5,25.7,7590.0,Off track
+Turkmenistan,TKM,Europe & Central Asia,Upper middle income,43.2,39.0,2024,1.13,36.4,6208.0,Off track
+Timor-Leste,TLS,East Asia & Pacific,Lower middle income,60.2,47.6,2024,2.58,40.7,1449.0,Off track
+Tonga,TON,East Asia & Pacific,Upper middle income,11.9,9.5,2024,2.47,8.2,23.0,Achieved
+Trinidad and Tobago,TTO,Latin America & Caribbean,High income,22.7,18.8,2024,2.07,16.6,301.0,Achieved
+Tunisia,TUN,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,18.2,12.1,2024,4.43,9.2,2027.0,Achieved
+Turkiye,TUR,Europe & Central Asia,Upper middle income,13.3,9.6,2024,3.56,7.7,10356.0,Achieved
+Tuvalu,TUV,East Asia & Pacific,Upper middle income,26.0,19.2,2024,3.31,15.7,4.0,Achieved
+Tanzania,TZA,Sub-Saharan Africa,Lower middle income,54.3,37.0,2024,4.17,28.7,86317.0,Off track
+Uganda,UGA,Sub-Saharan Africa,Low income,57.9,48.7,2024,1.9,43.4,82589.0,Off track
+Ukraine,UKR,Europe & Central Asia,Upper middle income,9.5,7.9,2024,2.03,7.0,1672.0,Achieved
+Uruguay,URY,Latin America & Caribbean,High income,8.9,7.4,2024,2.03,6.5,250.0,Achieved
+United States,USA,North America,High income,6.8,6.5,2024,0.5,6.3,23685.0,Achieved
+Uzbekistan,UZB,Europe & Central Asia,Lower middle income,19.7,13.4,2024,4.19,10.4,12452.0,Achieved
+St. Vincent and the Grenadines,VCT,Latin America & Caribbean,Upper middle income,17.4,11.3,2024,4.68,8.5,14.0,Achieved
+"Venezuela, RB",VEN,Latin America & Caribbean,Lower middle income,19.1,24.2,2024,-2.66,28.3,10390.0,Achieved
+British Virgin Islands,VGB,Latin America & Caribbean,High income,15.5,12.4,2024,2.45,10.7,4.0,Achieved
+Viet Nam,VNM,East Asia & Pacific,Upper middle income,21.6,17.3,2024,2.44,14.9,24085.0,Achieved
+Vanuatu,VUT,East Asia & Pacific,Lower middle income,18.6,17.1,2024,0.93,16.2,154.0,Achieved
+Samoa,WSM,East Asia & Pacific,Upper middle income,18.3,14.9,2024,2.26,13.0,82.0,Achieved
+Kosovo,XKX,Europe & Central Asia,Upper middle income,14.3,8.7,2024,5.37,6.2,177.0,Achieved
+"Yemen, Rep.",YEM,"Middle East, North Africa, Afghanistan & Pakistan",Low income,49.3,38.1,2024,2.82,32.1,52477.0,Off track
+South Africa,ZAF,Sub-Saharan Africa,Upper middle income,38.2,35.1,2024,0.94,33.2,41435.0,Off track
+Zambia,ZMB,Sub-Saharan Africa,Lower middle income,60.2,48.4,2024,2.39,41.8,32949.0,Off track
+Zimbabwe,ZWE,Sub-Saharan Africa,Lower middle income,59.2,64.7,2024,-0.99,68.6,31802.0,Off track
