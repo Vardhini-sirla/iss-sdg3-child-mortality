@@ -18,7 +18,7 @@ Target: all countries at or below **25 per 1,000** by 2030.
 
 5. **Health spending (secondary)**: Log health expenditure per capita also correlates with log(U5MR) at **r = -0.866**, but spending and national income are highly collinear, so this largely reflects GDP rather than independent policy effort.
 
-6. **Top improvers**: Countries with the fastest recent declines include North Macedonia (-75%), South Sudan (-60%), Naoero (-53%). Targeted investment in maternal and child health drove many of these gains.
+6. **Top improvers**: Countries with the fastest recent declines include North Macedonia (-75%), South Sudan (-60%), Nauru (-53%). Targeted investment in maternal and child health drove many of these gains.
 
 7. **Furthest from target**: The countries with the highest current U5MR include Nigeria (116), Niger (111), Somalia, Fed. Rep. (101). These nations face compounding challenges of poverty, conflict, and weak health infrastructure.
 
@@ -80,9 +80,21 @@ Target: all countries at or below **25 per 1,000** by 2030.
 
 ### Q1. Newborns vs preventable disease: is the neonatal share rising?
 
-Neonatal mortality data unavailable.
+World 2000: NMR = 30.3, U5MR = 76.7, neonatal share = 40%
+World 2024: NMR = 17.2, U5MR = 37.4, neonatal share = 46%
+Neonatal share is rising: 40% -> 46%
 
-The neonatal share of under-5 deaths is **unknown** globally. As post-neonatal causes (pneumonia, diarrhoea, malaria) have been tackled more effectively, the first 28 days of life now account for a larger fraction of child deaths. This shifts the policy priority toward skilled birth attendance, neonatal intensive care, and early postnatal visits.
+| Region | 2000 neo share | Latest neo share | Latest year |
+|--------|---------------|-----------------|-------------|
+| Aggregates | 50% | 51% | 2024 |
+| Aggregates | 49% | 53% | 2024 |
+| Aggregates | 48% | 54% | 2024 |
+| Aggregates | 51% | 62% | 2024 |
+| Aggregates | 55% | 56% | 2024 |
+| Aggregates | 48% | 62% | 2024 |
+| Aggregates | 26% | 37% | 2024 |
+
+The neonatal share of under-5 deaths is **rising** globally. As post-neonatal causes (pneumonia, diarrhoea, malaria) have been tackled more effectively, the first 28 days of life now account for a larger fraction of child deaths. This shifts the policy priority toward skilled birth attendance, neonatal intensive care, and early postnatal visits.
 
 ### Q2. Focus countries: where are the most child deaths?
 
@@ -113,16 +125,16 @@ Latest values for the top 10 countries by under-5 deaths:
 
 | Country | Births attended by skilled staff (%) | DTP3 immunisation (%) | Measles immunisation (%) |
 |---------|-------:|-------:|-------:|
-| Nigeria | ? | ? | ? |
-| India | ? | ? | ? |
-| Congo, Dem. Rep. | ? | ? | ? |
-| Pakistan | ? | ? | ? |
-| Ethiopia | ? | ? | ? |
-| Niger | ? | ? | ? |
-| Bangladesh | ? | ? | ? |
-| Sudan | ? | ? | ? |
-| Tanzania | ? | ? | ? |
-| Uganda | ? | ? | ? |
+| Nigeria | 51 | 67 | 57 |
+| India | 89 | 94 | 97 |
+| Congo, Dem. Rep. | 85 | 65 | 55 |
+| Pakistan | 68 | 87 | 86 |
+| Ethiopia | 50 | 73 | 72 |
+| Niger | 44 | 86 | 81 |
+| Bangladesh | 59 | 97 | 96 |
+| Sudan | 78 | 39 | 46 |
+| Tanzania | 64 | 83 | 84 |
+| Uganda | 74 | 91 | 90 |
 
 A kiosk pilot would measure changes in these coverage rates in the pilot area vs a control area over 12-24 months. A statistically significant improvement in any of these indicators in the pilot district -- especially skilled birth attendance and immunisation uptake -- would constitute evidence that kiosks improve access.
 

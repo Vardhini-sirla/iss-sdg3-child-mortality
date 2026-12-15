@@ -6,7 +6,7 @@
 ![statsmodels](https://img.shields.io/badge/statsmodels-0.15-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 
-End-to-end data pipeline that fetches World Bank and WHO data, projects every country's under-5 mortality rate to 2030, and tests whether healthcare access reduces child deaths independently of national income.
+End-to-end data pipeline that fetches World Bank and WHO data, projects every country's under-5 mortality rate to 2030, and tests whether healthcare access reduces child deaths independently of national income. Includes 10 decision-focused analyses: prioritization, impact sizing, bootstrap forecasting, shift-share decomposition and regression with controls.
 
 **[Live dashboard](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/)**
 
@@ -50,6 +50,49 @@ Male U5MR (39.7) exceeds female (34.9) by **4.8 per 1,000** in the latest year �
 
 ---
 
+## 10 Decision Stories
+
+| # | Decision question | Key finding | Method | Links |
+|---|---|---|---|---|
+| 1 | If ISS can fund kiosks in only 5 countries, which 5? | Niger, Nigeria, Congo DR, Chad, India rank top 5 under 3+ weighting schemes | Composite score (burden 50%, access gap 30%, trajectory 20%), min-max normalised, 4 robustness checks | [story](stories/01_prioritization/story.md) · [article](stories/01_prioritization/article.md) |
+| 2 | How many deaths avoidable 2025–2030? | **12.2M** under-5 deaths avoidable if off-track countries reach 25/1,000; top 10 hold 75% | ARR projection, births held constant, sensitivity ±10% | [story](stories/02_impact_sizing/story.md) · [article](stories/02_impact_sizing/article.md) |
+| 3 | Which countries beat expectations given income? | Income explains 75% of U5MR variation (R²=0.75); over-performers have higher UHC and physician density | OLS log U5MR ~ log GDP pc, residual ranking | [story](stories/03_positive_deviance/story.md) · [article](stories/03_positive_deviance/article.md) |
+| 4 | Which countries risk missing 25/1,000 by 2030? | **59** countries have >90% probability of missing the target | Log-linear trend, 2,000 bootstrap draws per country | [story](stories/04_forecast_risk/story.md) · [article](stories/04_forecast_risk/article.md) |
+| 5 | Why did SSA's death share rise? | Slower decline (+9.5 pp) and birth growth (+10.2 pp) both contributed to SSA's rise from 41% to 60% | Shift-share decomposition with 2 counterfactuals | [story](stories/05_root_cause/story.md) · [article](stories/05_root_cause/article.md) |
+| 6 | Should kiosks focus on newborns or older children? | Neonatal share rose from **48.6% to 53.1%**; first 28 days now the dominant risk window | NMR/U5MR ratio by region and income group, 2000 vs 2024 | [story](stories/06_targeting/story.md) · [article](stories/06_targeting/article.md) |
+| 7 | Which services predict lower mortality after income control? | **UHC index** strongest predictor (coef=−0.365, p<0.001, n=192) | OLS with standardised coefficients, robust SEs, individual + combined models | [story](stories/07_access_matters/story.md) · [article](stories/07_access_matters/article.md) |
+| 8 | Are high-mortality countries catching up? | Yes: beta convergence slope=0.49 (p=0.002), sigma narrowing at 0.0021/yr | Beta + sigma convergence tests | [story](stories/08_convergence/story.md) · [article](stories/08_convergence/article.md) |
+| 9 | Where are girls dying at unexpectedly high rates? | 1 country with F/M ratio ≥1.0; **8 total flagged** for possible excess female mortality | F/M U5MR ratio vs biological expected range (0.83–0.91) | [story](stories/09_girls_vs_boys/story.md) · [article](stories/09_girls_vs_boys/article.md) |
+| 10 | Did COVID disrupt vaccination, and has it recovered? | 162/237 countries saw DTP3 drop; only **41% recovered** by 2023; 31 off-track countries still below | Balanced panel 2019/2021/2023, recovery analysis | [story](stories/10_vaccination_shock/story.md) · [article](stories/10_vaccination_shock/article.md) |
+
+![Top 15 kiosk priority countries](stories/01_prioritization/prioritization.png)
+
+![Avoidable deaths by country](stories/02_impact_sizing/impact_sizing.png)
+
+![Bootstrap forecast risk](stories/04_forecast_risk/forecast_risk.png)
+
+---
+
+## Visual Gallery
+
+Five interactive visualization stories exploring the data from different angles.
+
+| # | Visualization | Key insight | Links |
+|---|---|---|---|
+| 11 | Animated choropleth map | 96% of 196 countries improved U5MR since 2000; median fell 31→15/1,000 | [story](stories/11_animated_map/story.md) · [live](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/viz/11_animated_map.html) |
+| 12 | Gapminder bubble chart | 63/188 countries still above 25/1,000 target in 2024 | [story](stories/12_gapminder/story.md) · [live](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/viz/12_gapminder.html) |
+| 13 | Progress dot plot | 96% improved but 61 remain off track | [story](stories/13_progress_dots/story.md) · [live](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/viz/13_progress_dots.html) |
+| 14 | Regional bump chart | Sub-Saharan Africa held rank 1 (highest mortality) throughout 2000–2024 | [story](stories/14_bump_chart/story.md) · [live](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/viz/14_bump_chart.html) |
+| 15 | Where children die (waffle) | SSA's share rose 41%→60% even as total deaths halved (10.1M→4.9M) | [story](stories/15_where_children_die/story.md) · [live](https://vardhini-sirla.github.io/iss-sdg3-child-mortality/viz/15_where_children_die.html) |
+
+![Animated map (static)](stories/11_animated_map/animated_map.png)
+![Gapminder snapshot](stories/12_gapminder/gapminder.png)
+![Progress dots](stories/13_progress_dots/progress_dots.png)
+![Bump chart](stories/14_bump_chart/bump_chart.png)
+![Where children die](stories/15_where_children_die/where_children_die.png)
+
+---
+
 ## Methods
 
 | Item | Detail |
@@ -82,7 +125,12 @@ iss-sdg3-child-mortality/
 │   ├── export.py         # Tableau CSV + Excel workbook
 │   ├── summary.py        # Generate summary.md with key findings
 │   ├── audience_qa.py    # Audience Q&A + focus-country chart
-│   └── run_all.py        # Pipeline orchestrator (runs all steps)
+│   ├── story_common.py   # Shared helpers for decision stories
+│   └── run_all.py        # Pipeline orchestrator (runs all steps + stories)
+├── stories/
+│   ├── 01_prioritization/  # 10 decision stories + 5 viz stories
+│   ├── ...                 # Each with analysis.py, story.md, article.md,
+│   └── 15_where_children_die/  # chart PNGs, and medium_cover.png
 ├── data/
 │   ├── raw/              # API downloads (git-ignored, re-fetch with fetch.py)
 │   └── clean/            # Processed CSVs
@@ -93,7 +141,9 @@ iss-sdg3-child-mortality/
 │   ├── sdg3_workbook.xlsx
 │   └── tableau_export.csv
 ├── docs/
-│   └── index.html        # GitHub Pages (copy of dashboard)
+│   ├── index.html        # GitHub Pages (copy of dashboard)
+│   └── viz/              # Interactive HTML visualizations (stories 11-15)
+├── STORIES_PLAN.md
 ├── requirements.txt
 ├── LICENSE
 └── README.md
