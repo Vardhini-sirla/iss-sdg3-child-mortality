@@ -1,7 +1,13 @@
 """
-Story 04 -- Forecast Risk: Per country, log-linear trend 2010-2024,
-bootstrap residuals (2,000 draws) for a 2030 interval; P(miss 25).
+Story 04 -- Forecast Risk: Per country, sample from that country's own
+rolling 5-year ARRs (2000-2024, >=3 windows required) and project
+2024->2030 with 2,000 draws.
+
 Classes: almost certain miss (>90%), at risk (50-90%), likely on track (<50%).
+Countries already below 25 are reported separately as "already achieved".
+
+The old residual-bootstrap method is documented in the story as a lesson
+in why smoothed UN IGME series produce overconfident intervals.
 """
 
 import sys, pathlib
@@ -25,53 +31,74 @@ print("Story 04: Forecast Risk")
 wide = load_wide()
 countries = load_countries()
 
-MIN_POINTS = 3
-MIN_SPAN = 4
-N_BOOT = 2000
 TARGET = 25
+N_DRAWS = 2000
+WINDOW = 5          # 5-year rolling windows
+MIN_WINDOWS = 3     # need at least 3 ARR observations per country
 
-# -- 2. Bootstrap forecast per country -------------------------------------
+# -- 2. Compute rolling 5-year ARRs per country ----------------------------
+def rolling_arrs(sub, window=WINDOW):
+    """Compute rolling 5-year ARRs from a sorted country series."""
+    sub = sub.sort_values("year").reset_index(drop=True)
+    arrs = []
+    years = sub["year"].values
+    rates = sub["u5mr_total"].values
+    for i in range(len(sub)):
+        for j in range(i + 1, len(sub)):
+            span = years[j] - years[i]
+            if span == window:
+                r0, r1 = rates[i], rates[j]
+                if r0 > 0 and r1 > 0:
+                    arr = 1 - (r1 / r0) ** (1 / span)
+                    arrs.append(arr)
+    return np.array(arrs)
+
+# -- 3. Forecast per country -----------------------------------------------
 results = []
+already_achieved = []
 
 for iso, grp in wide.groupby("iso3"):
-    sub = grp[(grp["u5mr_total"].notna()) & (grp["year"] >= 2010)].sort_values("year")
-    if len(sub) < MIN_POINTS:
-        continue
-    span = sub["year"].max() - sub["year"].min()
-    if span < MIN_SPAN:
+    sub = grp[(grp["u5mr_total"].notna()) & (grp["year"] >= 2000)].sort_values("year")
+    if len(sub) < 2:
         continue
 
-    y = np.log(sub["u5mr_total"].values)
-    x = sub["year"].values - 2010
-    n = len(x)
+    latest_rate = sub.iloc[-1]["u5mr_total"]
+    latest_year = int(sub.iloc[-1]["year"])
+    country_name = sub["country"].iloc[0] if "country" in sub.columns else iso
 
-    # OLS fit
-    slope, intercept = np.polyfit(x, y, 1)
-    fitted = intercept + slope * x
-    resid = y - fitted
-    x_2030 = 2030 - 2010
+    # Countries already below 25 — report separately
+    if latest_rate <= TARGET:
+        already_achieved.append({
+            "iso3": iso,
+            "country": country_name,
+            "latest_u5mr": latest_rate,
+        })
+        continue
 
-    # Bootstrap residuals
-    boot_2030 = []
-    for _ in range(N_BOOT):
-        boot_resid = np.random.choice(resid, size=n, replace=True)
-        boot_y = fitted + boot_resid
-        b_slope, b_intercept = np.polyfit(x, boot_y, 1)
-        pred = np.exp(b_intercept + b_slope * x_2030)
-        boot_2030.append(pred)
+    # Compute rolling ARRs
+    arrs = rolling_arrs(sub, WINDOW)
+    if len(arrs) < MIN_WINDOWS:
+        continue
 
-    boot_2030 = np.array(boot_2030)
+    # Monte Carlo: sample ARR from this country's own distribution, project forward
+    years_to_2030 = 2030 - latest_year
+    boot_2030 = np.empty(N_DRAWS)
+    for d in range(N_DRAWS):
+        sampled_arr = np.random.choice(arrs)
+        boot_2030[d] = latest_rate * (1 - sampled_arr) ** years_to_2030
+
     p_miss = np.mean(boot_2030 > TARGET)
     median_pred = np.median(boot_2030)
     ci80 = np.percentile(boot_2030, [10, 90])
     ci95 = np.percentile(boot_2030, [2.5, 97.5])
 
-    country_name = sub["country"].iloc[0] if "country" in sub.columns else iso
-
     results.append({
         "iso3": iso,
         "country": country_name,
-        "latest_u5mr": sub["u5mr_total"].iloc[-1],
+        "latest_u5mr": latest_rate,
+        "n_arr_windows": len(arrs),
+        "arr_median": np.median(arrs),
+        "arr_sd": np.std(arrs),
         "median_2030": median_pred,
         "ci80_lo": ci80[0],
         "ci80_hi": ci80[1],
@@ -87,27 +114,25 @@ rdf["risk_class"] = pd.cut(rdf["p_miss"], bins=[-0.01, 0.50, 0.90, 1.01],
 n_certain = (rdf["risk_class"] == "Almost certain miss").sum()
 n_at_risk = (rdf["risk_class"] == "At risk").sum()
 n_on_track = (rdf["risk_class"] == "Likely on track").sum()
+n_already = len(already_achieved)
 
-print(f"  Countries analysed: {len(rdf)}")
-print(f"  Almost certain miss (>90%): {n_certain}")
-print(f"  At risk (50-90%): {n_at_risk}")
-print(f"  Likely on track (<50%): {n_on_track}")
+print(f"  Countries analysed (above 25): {len(rdf)}")
+print(f"  Already achieved (<=25):       {n_already}")
+print(f"  Almost certain miss (>90%):    {n_certain}")
+print(f"  At risk (50-90%):              {n_at_risk}")
+print(f"  Likely on track (<50%):        {n_on_track}")
 
-# -- 3. Chart: interval plot for 20 closest calls --------------------------
-# "Closest calls" = countries with p_miss closest to 0.5
+# -- 4. Chart: interval plot for 20 closest calls --------------------------
 rdf["dist_to_half"] = abs(rdf["p_miss"] - 0.5)
 closest = rdf.nsmallest(20, "dist_to_half").sort_values("median_2030", ascending=True)
 
 fig, ax = plt.subplots(figsize=FIGSIZE)
 y_pos = range(len(closest))
 
-# 95% CI (thin line)
 for i, (_, row) in enumerate(closest.iterrows()):
     color = C["worsen"] if row["p_miss"] > 0.5 else C["improve"]
     ax.plot([row["ci95_lo"], row["ci95_hi"]], [i, i], color=color, linewidth=1, alpha=0.5)
-    # 80% CI (thick line)
     ax.plot([row["ci80_lo"], row["ci80_hi"]], [i, i], color=color, linewidth=3, alpha=0.7)
-    # Median dot
     ax.scatter(row["median_2030"], i, s=50, color=color, zorder=5, edgecolors="white")
 
 ax.axvline(TARGET, color=C["dark"], linewidth=2, linestyle="--", alpha=0.7, zorder=1)
@@ -119,26 +144,30 @@ ax.set_yticklabels([f"{row['country'][:20]} ({row['p_miss']*100:.0f}%)"
                     for _, row in closest.iterrows()], fontsize=8)
 ax.set_xlabel("Projected 2030 U5MR (per 1,000 live births)")
 
-style_ax(ax, "20 Closest-Call Countries: Bootstrapped 2030 U5MR Forecast\n"
+style_ax(ax, "20 Closest-Call Countries: Rolling-ARR Monte Carlo 2030 Forecast\n"
              "(median + 80%/95% intervals; red = P(miss) > 50%)")
 add_source(fig)
 save_chart(fig, OUT / "forecast_risk.png")
 
-# -- 4. Cover & key finding ------------------------------------------------
+# -- 5. Cover & key finding ------------------------------------------------
 make_cover(
     f"{n_certain}",
-    f"countries have >90% probability of missing the 25/1,000 target by 2030",
+    f"countries have >90% probability of missing the 25/1,000 target by 2030\n"
+    f"({n_already} already below 25; {n_at_risk} at risk)",
     OUT / "medium_cover.png"
 )
 
 key_finding = (
-    f"Of {len(rdf)} countries with sufficient trend data, {n_certain} have a >90% probability "
-    f"of missing the SDG 25/1,000 target by 2030, {n_at_risk} are at risk (50-90%), "
-    f"and {n_on_track} are likely on track (<50%)."
+    f"Of {len(rdf)} countries above 25/1,000 with sufficient rolling-ARR data, "
+    f"{n_certain} have a >90% probability of missing the SDG target by 2030, "
+    f"{n_at_risk} are at risk (50-90%), and {n_on_track} are likely on track (<50%). "
+    f"An additional {n_already} countries have already achieved the target (latest U5MR <= 25). "
+    f"Method: for each country, 2,000 draws sampled from its own rolling 5-year ARRs "
+    f"(2000-2024, >= {MIN_WINDOWS} windows required), projected to 2030."
 )
 print(f"\n  KEY FINDING: {key_finding}")
 
-# -- 5. story.md -----------------------------------------------------------
+# -- 6. story.md -----------------------------------------------------------
 story_md = f"""# Story 04 -- Forecast Risk
 
 ## Decision question
@@ -148,16 +177,18 @@ Which countries risk missing the SDG 25/1,000 target by 2030?
 Identifying countries with the highest probability of missing the target helps ISS and partners prioritise resources where the gap is largest and intervention is most urgent.
 
 ## Data
-- Under-5 mortality rate (SH.DYN.MORT), 2010-2024
-- {len(rdf)} countries with {MIN_POINTS}+ data points spanning {MIN_SPAN}+ years
+- Under-5 mortality rate (SH.DYN.MORT), 2000-2024
+- {len(rdf)} countries above 25/1,000 with {MIN_WINDOWS}+ rolling-ARR windows
+- {n_already} countries already below 25/1,000 (reported separately)
 
 ## Method
-Per country:
-1. Fit a log-linear trend: log(U5MR) = a + b * year, using data from 2010 to latest.
-2. Bootstrap residuals ({N_BOOT:,} draws) to generate a distribution of 2030 projections.
-3. P(miss) = share of bootstrap draws where projected 2030 U5MR > {TARGET}.
-4. Classify: almost certain miss (P > 90%), at risk (50-90%), likely on track (P < 50%).
-5. Trend requires {MIN_POINTS}+ observations spanning {MIN_SPAN}+ years; countries with less are excluded.
+Per country (latest U5MR > 25):
+1. Compute all rolling {WINDOW}-year annual rates of reduction (ARR) from the 2000-2024 series.
+2. Require >= {MIN_WINDOWS} valid ARR windows (ensures enough variation to sample from).
+3. For each of {N_DRAWS:,} Monte Carlo draws, sample one ARR from that country's own distribution and project forward to 2030.
+4. P(miss) = share of draws where projected 2030 U5MR > {TARGET}.
+5. Classify: almost certain miss (P > 90%), at risk (50-90%), likely on track (P < 50%).
+6. Countries already at or below 25/1,000 are excluded from the risk classification and reported as "already achieved".
 
 ## Key finding
 {key_finding}
@@ -169,37 +200,44 @@ Per country:
 | Almost certain miss (>90%) | {n_certain} |
 | At risk (50-90%) | {n_at_risk} |
 | Likely on track (<50%) | {n_on_track} |
+| Already achieved (<=25) | {n_already} |
+
+## Why we changed from residual bootstrap
+
+An earlier version of this analysis used residual bootstrap on a log-linear trend (2010-2024). That method understated uncertainty because UN IGME mortality series are smoothed (model-based estimates, not raw vital registration). Resampling residuals from a smooth series produces artificially narrow confidence intervals, making the forecast appear more certain than it is.
+
+The rolling-ARR method captures genuine variation in the pace of improvement across different periods within each country's history, producing wider and more honest intervals.
 
 ## So what / recommendation
 Focus intensive support on the {n_certain} "almost certain miss" countries. The {n_at_risk} "at risk" countries represent the swing group where targeted intervention (including AI health kiosks) could tip the balance.
 
 ## Limitations
-- Log-linear extrapolation assumes a steady trend; actual progress may accelerate or stall.
-- Bootstrap residuals assume independent, identically distributed errors; autocorrelation may understate uncertainty.
-- Countries with fewer than {MIN_POINTS} data points are excluded, which may omit some fragile states.
-- Under-5 mortality data are modelled estimates in many countries, adding uncertainty not captured by the bootstrap.
+- Rolling ARRs assume that the range of past improvement rates is representative of future possibilities; structural breaks (conflict, pandemic) may fall outside this range.
+- Countries with fewer than {MIN_WINDOWS} rolling windows are excluded, which may omit some fragile states with sparse data.
+- Under-5 mortality data are modelled estimates in many countries, adding uncertainty not fully captured by this method.
+- Countries already below 25 could regress, but this analysis does not model backsliding.
 """
 
 with open(OUT / "story.md", "w", encoding="utf-8") as f:
     f.write(story_md)
 print("  Saved: story.md")
 
-# -- 6. article.md ---------------------------------------------------------
+# -- 7. article.md ---------------------------------------------------------
 article_md = f"""---
-title: "Which Countries Will Miss the Child Mortality Target? A Bootstrap Forecast"
-subtitle: "2,000 simulations per country reveal the probability landscape for SDG 3.2.1"
-tags: [Child Mortality, SDG 3, Forecasting, Bootstrap, International Development]
+title: "Which Countries Will Miss the Child Mortality Target? A Rolling-ARR Forecast"
+subtitle: "{N_DRAWS:,} simulations per country reveal the probability landscape for SDG 3.2.1"
+tags: [Child Mortality, SDG 3, Forecasting, Monte Carlo, International Development]
 ---
 
 The SDG target is clear: no country should have an under-5 mortality rate above 25 per 1,000 live births by 2030. But how likely is each country to miss it?
 
-I built a bootstrap forecasting model during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS). For each of {len(rdf)} countries, I fit a log-linear trend to mortality data from 2010 onward, then resampled the residuals {N_BOOT:,} times to generate a distribution of possible 2030 outcomes.
+I built a Monte Carlo forecasting model during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS). For each of {len(rdf)} countries currently above 25/1,000, I sampled from that country's own history to generate a distribution of possible 2030 outcomes.
 
 ## The approach
 
-A log-linear model assumes that mortality declines at a roughly constant percentage rate each year -- a reasonable first approximation supported by the global trend. The bootstrap adds uncertainty by reshuffling the year-to-year noise, producing not a single point forecast but a range.
+For each country, I computed all rolling {WINDOW}-year annual rates of reduction (ARR) from the 2000-2024 mortality series. This gives a distribution of improvement speeds that the country has actually demonstrated. Then for each of {N_DRAWS:,} draws, I sampled one ARR and projected the current rate forward to 2030.
 
-For each draw, I ask: does the projected 2030 rate exceed 25? The share of draws that say "yes" is the probability of missing the target.
+This replaced an earlier residual-bootstrap method that produced overconfident intervals. The problem: UN IGME mortality series are smoothed model estimates, not raw data. Resampling residuals from a smooth curve produces artificially tight bands. The rolling-ARR approach captures genuine variation in improvement pace across different periods.
 
 ## What I found
 
@@ -211,11 +249,11 @@ The chart shows the 20 countries with probabilities closest to 50% -- the swing 
 
 ## What it means for ISS
 
-The {n_certain} "almost certain miss" countries need structural change, not marginal acceleration. The {n_at_risk} "at risk" countries are where targeted intervention -- including AI health kiosks -- could tip the balance. These are the countries where the investment case is strongest, because a modest improvement in the rate of decline could move them from miss to hit.
+The {n_certain} "almost certain miss" countries need structural change, not marginal acceleration. The {n_at_risk} "at risk" countries are where targeted intervention -- including AI health kiosks -- could tip the balance. The {n_already} countries already below 25 show that the target is achievable.
 
 ## What I am unsure about
 
-Log-linear extrapolation assumes a steady trend, but pandemics, conflicts, and policy changes can cause sharp breaks. Bootstrap residuals assume independent errors, so autocorrelation (momentum in improvements or stalls) may be underestimated. And the underlying mortality data are modelled estimates for many countries, adding a layer of uncertainty the bootstrap does not capture.
+Rolling ARRs assume that a country's past range of improvement speeds bounds its future. But conflicts, pandemics, or policy breakthroughs can produce rates of change outside the historical range. Countries with sparse data (fewer than {MIN_WINDOWS} rolling windows) are excluded, which may omit some of the most fragile states.
 
 The full analysis, code, and data are available in [the GitHub repository](https://github.com/vardhini-sirla/iss-sdg3-child-mortality/tree/main/stories/04_forecast_risk).
 """

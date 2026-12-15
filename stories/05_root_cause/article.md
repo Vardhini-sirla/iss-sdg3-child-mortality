@@ -10,24 +10,25 @@ But why? Is it because SSA has more births, or because mortality is declining mo
 
 ## The approach
 
-I built two counterfactual scenarios:
+I built two counterfactual scenarios, plus an interaction term:
 
-1. **Hold births constant**: What if SSA's births had stayed at their 2000 level, but mortality declined as it actually did? This isolates the rate-of-decline effect.
-2. **Match the rest of the world's pace**: What if SSA's mortality rate had declined at the same percentage as non-SSA regions? This isolates the gap in progress.
+1. **Hold births constant**: What if SSA's births had stayed at their 2000 level, but mortality declined as it actually did? This isolates the rate-of-decline effect (+9.5 pp).
+2. **Hold rate constant**: What if SSA's mortality rate had stayed at its 2000 level, but births grew as they actually did? This isolates the birth-growth effect (+35.6 pp).
+3. **Interaction**: The two effects are not independent -- rising births amplify the impact of slower decline and vice versa. This interaction term (-25.4 pp) ensures the components sum exactly to the total change of +19.7 pp.
 
 ## What I found
 
 ![Waterfall decomposition](root_cause.png)
 
-The waterfall shows the two components. The slower rate of mortality decline contributed 9.5 pp to the share increase, while birth growth contributed 10.2 pp.
+The waterfall shows all three components. The slower rate of mortality decline contributed +9.5 pp, birth growth contributed +35.6 pp, and the interaction of the two added -25.4 pp.
 
 SSA's mortality rate fell by 52.7% between 2000 and 2024, while the rest of the world managed 62.4%. That gap, compounded over decades, is the primary driver.
 
 ## What it means for ISS
 
-If the goal is to reduce SSA's outsized share of child deaths, health interventions that accelerate the rate of decline are more important than demographic interventions. AI health kiosks positioned to improve immunization, prenatal care, and newborn screening could directly target this rate gap.
+If the goal is to reduce SSA's outsized share of child deaths, health interventions that accelerate the rate of decline are most important. AI health kiosks positioned to improve immunization, prenatal care, and newborn screening could directly target this rate gap.
 
-That said, birth growth is not negligible. Reproductive health services and family planning remain important complements to child survival programmes.
+That said, birth growth and its interaction with the rate gap are not negligible. Reproductive health services and family planning remain important complements to child survival programmes.
 
 ## What I am unsure about
 

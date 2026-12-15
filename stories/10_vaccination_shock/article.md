@@ -1,20 +1,20 @@
 ---
 title: "Did COVID Break Childhood Vaccination? And Has It Recovered?"
-subtitle: "A balanced-panel analysis of DTP3 and measles coverage across 237 countries"
+subtitle: "A balanced-panel analysis of DTP3 and measles coverage across 193 countries"
 tags: [Child Mortality, SDG 3, Vaccination, COVID-19, International Development]
 ---
 
 When COVID-19 hit, health systems pivoted to pandemic response. Routine childhood vaccination -- the kind that prevents diphtheria, pertussis, tetanus, and measles -- took a back seat. The question now is whether the damage has been repaired.
 
-I analysed this during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS), using three snapshot years: 2019 (pre-COVID baseline), 2021 (expected trough), and 2023 (latest available).
+I analysed this during my work as a Data Analytics & Research Intern at the International Sibling Society (ISS), using three snapshot years: 2019 (pre-COVID baseline), 2021 (expected trough), and 2023 (latest available). All counts below reflect sovereign countries only -- World Bank aggregates (regions, income groups, "World") are excluded.
 
 ## The drop
 
-Of 237 countries in the balanced DTP3 panel, 162 saw coverage fall between 2019 and 2021. For measles, 164 out of 237 dropped.
+Of 193 countries in the balanced DTP3 panel, 119 saw coverage fall between 2019 and 2021. For measles, 124 out of 193 dropped.
 
 ## The recovery
 
-By 2023, 41% of countries had recovered their DTP3 coverage to at least the 2019 level. For measles, the recovery rate was 34%.
+By 2023, 47% of countries had recovered their DTP3 coverage to at least the 2019 level. For measles, the recovery rate was 38%.
 
 ![Vaccination shock and recovery](vaccination_shock.png)
 

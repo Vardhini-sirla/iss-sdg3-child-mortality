@@ -13,16 +13,16 @@ The SDG 3.2.1 target is 25 per 1,000 live births by 2030. Knowing the total avoi
 
 ## Method
 1. Compute annual rate of reduction (ARR) from 2015 to latest year per country (requires 3+ observations spanning 4+ years).
-2. Project forward each year 2025-2030 using ARR.
+2. Compute the 75th-percentile ARR across all 196 countries with data: **3.5%/yr**.
 3. Births = crude birth rate / 1,000 x population (latest year, held constant).
-4. Avoided deaths per year = max(0, projected_rate - 25) / 1,000 x births.
-5. Total = sum across all years and off-track countries.
+4. **Scenario A (upper bound)**: every off-track country at 25/1,000 from 2025. Avoided deaths = sum(max(0, projected - 25)/1,000 x births) across years.
+5. **Scenario B (realistic)**: off-track countries accelerate to the p75 ARR. Avoided deaths = improvement vs own trajectory, floored at 25.
 6. Sensitivity: births +/-10%.
 
 ## Key finding
-An estimated 12.2 million under-5 deaths could be avoided between 2025 and 2030 if every off-track country reached 25 per 1,000 live births. The top 10 countries account for 75% of the total. Sensitivity: 11.0M to 13.5M under births +/-10%.
+Upper bound: 12.2M under-5 deaths avoidable 2025-2030 if every off-track country instantly reached 25/1,000 (top 10 hold 75%). Realistic scenario: 1.2M avoidable if off-track countries accelerated to the 75th-percentile ARR (3.5%/yr). Sensitivity (births +/-10%): upper bound 11.0M-13.5M, realistic 1.1M-1.4M.
 
-## Supporting results
+## Supporting results (upper bound, top 10)
 
 | Country            |   Latest U5MR |   Births (M) |   Avoided Deaths (thousands) |
 |:-------------------|--------------:|-------------:|-----------------------------:|
@@ -37,14 +37,19 @@ An estimated 12.2 million under-5 deaths could be avoided between 2025 and 2030 
 | Mozambique         |          59.4 |         1.28 |                        223.8 |
 | Madagascar         |          62.4 |         1.01 |                        220.9 |
 
-## Sensitivity analysis
-Under a +/-10% change in births (the main demographic uncertainty), the total ranges from 11.0M to 13.5M.
+## Scenario comparison
+
+| Scenario | Total avoidable deaths | Sensitivity (births +/-10%) |
+|----------|----------------------:|----------------------------|
+| A: Upper bound (at 25 from 2025) | 12.2M | 11.0M - 13.5M |
+| B: Realistic (p75 ARR = 3.5%/yr) | 1.2M | 1.1M - 1.4M |
 
 ## So what / recommendation
-The avoidable burden is concentrated: the top 10 countries account for 75% of avoidable deaths. Targeting kiosk deployment and health interventions in these countries would maximise impact per dollar.
+The upper bound (12.2M) represents the maximum prize; the realistic scenario (1.2M) shows what is achievable by bringing lagging countries up to what good performers already manage. Even the realistic estimate is in the millions, confirming that targeted intervention in off-track countries offers enormous impact.
 
 ## Limitations
 - Birth rates and population are held constant at their latest values; in reality both are changing.
 - ARR extrapolation assumes a constant rate of decline; actual progress may accelerate or stall.
 - Under-5 death counts are modelled estimates (UN IGME), not vital registration, in most high-burden countries.
-- The 25/1,000 target is treated as achievable for all countries; some may face structural barriers that make this unrealistic without sustained investment.
+- The 25/1,000 target is treated as achievable for all countries; some may face structural barriers.
+- The p75 ARR benchmark assumes off-track countries can match the pace of better-performing peers, which may be optimistic for some fragile states.

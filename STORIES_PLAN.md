@@ -33,17 +33,18 @@ Shared helpers: `src/story_common.py`
 
 ## Session log
 
-- **Session 1** (2026-12-14): Stories 1-15 complete. Key findings:
+- **Session 1** (2026-12-14): Stories 1-15 complete.
+- **Session 2** (2026-12-15): Fixed stories 02, 04, 05, 10. Key findings (updated):
   1. Niger, Nigeria, Congo DR, Chad, India rank top 5 for kiosk deployment under 3+ weighting schemes
-  2. 12.2M under-5 deaths avoidable 2025-2030 if off-track countries reach 25/1,000; top 10 countries hold 75%
+  2. 1.2M-12.2M under-5 deaths avoidable 2025-2030 (realistic p75-ARR to upper bound); top 10 hold 75%
   3. Income explains 75% of U5MR variation (R²=0.75); over-performers have higher UHC and physician density
-  4. 59 countries have >90% probability of missing the 25/1,000 target by 2030
-  5. SSA's death share rose 40.7% to 60.3%; slower decline (+9.5 pp) and birth growth (+10.2 pp) both contributed
+  4. 53 countries >90% probability of missing target; 130 already achieved; 5 at risk (rolling-ARR method)
+  5. SSA's death share rose 40.7% to 60.3%; slower decline (+9.5 pp), birth growth (+35.6 pp), interaction (-25.4 pp)
   6. Neonatal share rose from 48.6% to 53.1%; first 28 days becoming dominant risk window
   7. UHC index is strongest predictor of lower mortality after controlling for income (coef=-0.365, p<0.001)
   8. Beta convergence confirmed (slope=0.49, p=0.002); sigma narrowing at 0.0021/yr
   9. 1 country with F/M ratio >= 1.0; 8 total flagged for possible excess female mortality
-  10. 162/237 countries saw DTP3 drop by 2021; only 41% recovered by 2023; 31 off-track countries still below
+  10. 119/193 countries saw DTP3 drop by 2021; only 47% recovered by 2023; 31 off-track still below (aggregates excluded)
   11. Animated map: 96% of 196 countries improved U5MR since 2000; median fell 31 to 15/1,000
   12. Gapminder: 63/188 countries still above 25/1,000 target in 2024
   13. Progress dots: 96% improved but 61 remain off track

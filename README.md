@@ -55,21 +55,21 @@ Male U5MR (39.7) exceeds female (34.9) by **4.8 per 1,000** in the latest year �
 | # | Decision question | Key finding | Method | Links |
 |---|---|---|---|---|
 | 1 | If ISS can fund kiosks in only 5 countries, which 5? | Niger, Nigeria, Congo DR, Chad, India rank top 5 under 3+ weighting schemes | Composite score (burden 50%, access gap 30%, trajectory 20%), min-max normalised, 4 robustness checks | [story](stories/01_prioritization/story.md) · [article](stories/01_prioritization/article.md) |
-| 2 | How many deaths avoidable 2025–2030? | **12.2M** under-5 deaths avoidable if off-track countries reach 25/1,000; top 10 hold 75% | ARR projection, births held constant, sensitivity ±10% | [story](stories/02_impact_sizing/story.md) · [article](stories/02_impact_sizing/article.md) |
+| 2 | How many deaths avoidable 2025–2030? | **1.2M–12.2M** avoidable (realistic p75-ARR to upper bound); top 10 hold 75% | Two scenarios: upper bound (all at 25) + realistic (p75 ARR = 3.5%/yr) | [story](stories/02_impact_sizing/story.md) · [article](stories/02_impact_sizing/article.md) |
 | 3 | Which countries beat expectations given income? | Income explains 75% of U5MR variation (R²=0.75); over-performers have higher UHC and physician density | OLS log U5MR ~ log GDP pc, residual ranking | [story](stories/03_positive_deviance/story.md) · [article](stories/03_positive_deviance/article.md) |
-| 4 | Which countries risk missing 25/1,000 by 2030? | **59** countries have >90% probability of missing the target | Log-linear trend, 2,000 bootstrap draws per country | [story](stories/04_forecast_risk/story.md) · [article](stories/04_forecast_risk/article.md) |
-| 5 | Why did SSA's death share rise? | Slower decline (+9.5 pp) and birth growth (+10.2 pp) both contributed to SSA's rise from 41% to 60% | Shift-share decomposition with 2 counterfactuals | [story](stories/05_root_cause/story.md) · [article](stories/05_root_cause/article.md) |
+| 4 | Which countries risk missing 25/1,000 by 2030? | **53** countries >90% probability of missing; 130 already achieved; 5 at risk | Rolling 5-yr ARR Monte Carlo, 2,000 draws per country | [story](stories/04_forecast_risk/story.md) · [article](stories/04_forecast_risk/article.md) |
+| 5 | Why did SSA's death share rise? | Slower decline (+9.5 pp), birth growth (+35.6 pp), interaction (−25.4 pp) sum to +19.7 pp | Shift-share decomposition with interaction term | [story](stories/05_root_cause/story.md) · [article](stories/05_root_cause/article.md) |
 | 6 | Should kiosks focus on newborns or older children? | Neonatal share rose from **48.6% to 53.1%**; first 28 days now the dominant risk window | NMR/U5MR ratio by region and income group, 2000 vs 2024 | [story](stories/06_targeting/story.md) · [article](stories/06_targeting/article.md) |
 | 7 | Which services predict lower mortality after income control? | **UHC index** strongest predictor (coef=−0.365, p<0.001, n=192) | OLS with standardised coefficients, robust SEs, individual + combined models | [story](stories/07_access_matters/story.md) · [article](stories/07_access_matters/article.md) |
 | 8 | Are high-mortality countries catching up? | Yes: beta convergence slope=0.49 (p=0.002), sigma narrowing at 0.0021/yr | Beta + sigma convergence tests | [story](stories/08_convergence/story.md) · [article](stories/08_convergence/article.md) |
 | 9 | Where are girls dying at unexpectedly high rates? | 1 country with F/M ratio ≥1.0; **8 total flagged** for possible excess female mortality | F/M U5MR ratio vs biological expected range (0.83–0.91) | [story](stories/09_girls_vs_boys/story.md) · [article](stories/09_girls_vs_boys/article.md) |
-| 10 | Did COVID disrupt vaccination, and has it recovered? | 162/237 countries saw DTP3 drop; only **41% recovered** by 2023; 31 off-track countries still below | Balanced panel 2019/2021/2023, recovery analysis | [story](stories/10_vaccination_shock/story.md) · [article](stories/10_vaccination_shock/article.md) |
+| 10 | Did COVID disrupt vaccination, and has it recovered? | 119/193 countries saw DTP3 drop; only **47% recovered** by 2023; 31 off-track still below (countries only, aggregates excluded) | Balanced panel 2019/2021/2023, country metadata filter | [story](stories/10_vaccination_shock/story.md) · [article](stories/10_vaccination_shock/article.md) |
 
 ![Top 15 kiosk priority countries](stories/01_prioritization/prioritization.png)
 
 ![Avoidable deaths by country](stories/02_impact_sizing/impact_sizing.png)
 
-![Bootstrap forecast risk](stories/04_forecast_risk/forecast_risk.png)
+![Rolling-ARR forecast risk](stories/04_forecast_risk/forecast_risk.png)
 
 ---
 

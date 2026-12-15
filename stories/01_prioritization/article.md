@@ -22,7 +22,7 @@ Each dimension was min-max normalised to a 0-1 scale, then combined with weights
 
 ![Top 15 countries by priority score](prioritization.png)
 
-Under 3 of 4 weighting schemes, Nigeria, Niger, Congo, Dem. Rep., Chad, India consistently rank in the top 5 priority countries for AI Health Kiosk deployment.
+Under 3 of 4 weighting schemes, Congo, Dem. Rep., Nigeria, Niger, Chad, India consistently rank in the top 5 priority countries for AI Health Kiosk deployment.
 
 The chart shows the top 15 countries by baseline score, with the robust top 5 highlighted in orange. The inset table shows how often each country appears in the top 5 across all four weighting schemes.
 
@@ -30,9 +30,9 @@ What makes this list robust is that the same countries keep surfacing regardless
 
 ## Why each country is here
 
+- **Congo, Dem. Rep.**: large access gap (59); off-track trajectory (proj. 88.3/1,000 by 2030)
 - **Nigeria**: high burden (855676 deaths); large access gap (53); off-track trajectory (proj. 114.2/1,000 by 2030)
 - **Niger**: large access gap (61); off-track trajectory (proj. 101.9/1,000 by 2030)
-- **Congo, Dem. Rep.**: large access gap (59); off-track trajectory (proj. 88.3/1,000 by 2030)
 - **Chad**: large access gap (74); off-track trajectory (proj. 80.7/1,000 by 2030)
 - **India**: high burden (615030 deaths)
 
